@@ -82,6 +82,29 @@
   .hack-caution { background: #fef3c7; color: #92400e; border-radius: 10px; padding: 10px 12px; font-size: 13px; line-height: 1.45; margin: 10px 0 4px; flex: none; }
   .hack-panel .linux-item .li-cat { white-space: normal; overflow: visible; text-overflow: clip; text-transform: none; letter-spacing: 0; font-size: 12px; line-height: 1.35; color: #4b5563; }
   .hack-panel .linux-item .li-name { white-space: normal; overflow: visible; text-overflow: clip; }
+  .chrome-menu { position: relative; }
+  .chrome-btn { background: linear-gradient(180deg, rgba(255,255,255,.96), rgba(255,255,255,.82)); -webkit-backdrop-filter: blur(8px); backdrop-filter: blur(8px); border: 1.5px solid rgba(255,255,255,.9); border-radius: 999px; padding: 6px 8px 6px 6px; font-weight: 750; font-size: 15.5px; line-height: 1.2; letter-spacing: -.01em; display: inline-flex; align-items: center; gap: 9px; white-space: nowrap; box-shadow: 0 6px 18px rgba(23,52,42,.14), inset 0 1px 0 #fff; color: #166534; transition: transform .14s ease, box-shadow .14s ease, border-color .14s ease, background .14s ease; }
+  .chrome-btn:hover { transform: translateY(-1px); background: #fff; box-shadow: 0 10px 24px rgba(23,52,42,.18), inset 0 1px 0 #fff; }
+  .chrome-btn:hover, .chrome-menu.open .chrome-btn { border-color: #86efac; }
+  .chrome-btn:active { transform: scale(.98); }
+  .chrome-btn .os-badge { background: radial-gradient(circle at 35% 30%, #fff, #f0fdf4 72%); box-shadow: inset 0 0 0 1.5px #bbf7d0, 0 2px 6px rgba(22,101,52,.16); }
+  .chrome-btn .chev-d { width: 27px; height: 27px; border-radius: 50%; flex: none; display: grid; place-items: center; background: #dcfce7; color: #15803d; transition: transform .18s ease, background .14s ease; }
+  .chrome-btn:hover .chev-d { background: #bbf7d0; }
+  .chrome-menu.open .chev-d { transform: rotate(180deg); }
+  .chrome-panel { display: none; position: absolute; top: calc(100% + 8px); left: auto; right: 0; width: min(92vw, 400px); max-height: calc(100dvh - 84px); background: #fff; border: 1px solid #e5e7eb; border-radius: 12px; box-shadow: 0 18px 45px rgba(15,23,42,.22); padding: 12px; overflow: hidden; flex-direction: column; }
+  .chrome-menu.open .chrome-panel { display: flex; }
+  .linux-guide.chrome-guide { background: linear-gradient(135deg, #16a34a, #0284c7); }
+  .linux-guide.chrome-guide:hover { background: linear-gradient(135deg, #15803d, #0369a1); }
+  .chrome-panel .linux-item .li-cat { white-space: normal; overflow: visible; text-overflow: clip; text-transform: none; letter-spacing: 0; font-size: 12px; line-height: 1.35; color: #4b5563; }
+  .chrome-panel .linux-item .li-name { white-space: normal; overflow: visible; text-overflow: clip; }
+  .chrome-group { font-size: 12px; font-weight: 800; letter-spacing: .06em; text-transform: uppercase; color: #15803d; margin: 14px 6px 4px; }
+  .chrome-group:first-child { margin-top: 2px; }
+  @media (max-width: 640px) {
+    .chrome-menu { position: static; }
+    .chrome-panel { left: 0; right: 0; width: auto; }
+    .chrome-btn { padding: 5px 7px 5px 5px; gap: 7px; font-size: 14.5px; }
+    .chrome-btn .chev-d { width: 24px; height: 24px; }
+  }
   .linux-item .li-cat.legacy { color: #b45309; }
   .windows-panel .linux-item .li-cat { white-space: normal; overflow: visible; text-overflow: clip; text-transform: none; letter-spacing: 0; font-size: 12px; line-height: 1.35; }
   .windows-panel .linux-item .li-name { white-space: normal; overflow: visible; text-overflow: clip; }
@@ -415,6 +438,40 @@
         </div>
       </div>
     </div>
+    <div class="chrome-menu" id="chrome-menu">
+      <button type="button" class="chrome-btn" id="chrome-btn" aria-haspopup="dialog" aria-expanded="false" aria-controls="chrome-panel"><span class="os-badge" aria-hidden="true"><svg width="24" height="24" viewBox="0 0 48 48" role="img" aria-label="Google Chrome logo"><path d="M24 4a20 20 0 0 1 17.3 10H24a10 10 0 0 0-8.7 5L8.9 8.4A20 20 0 0 1 24 4Z" fill="#ea4335"/><path d="M41.3 14A20 20 0 0 1 24 44c-3.4 0-6.6-.9-9.4-2.4l6.4-11A10 10 0 0 0 24 34a10 10 0 0 0 10-10c0-1.6-.4-3.2-1.1-4.6L41.3 14Z" fill="#34a853" transform="rotate(0 24 24)"/><path d="M8.9 8.4 15.3 19A10 10 0 0 0 14 24c0 2.4.9 4.7 2.4 6.4L10 41.6A20 20 0 0 1 8.9 8.4Z" fill="#fbbc05"/><circle cx="24" cy="24" r="8.6" fill="#4285f4" stroke="#fff" stroke-width="2.4"/></svg></span><span>Google OS</span><span class="chev-d" aria-hidden="true"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="m5 9 7 7 7-7"/></svg></span></button>
+      <div class="chrome-panel" id="chrome-panel" role="dialog" aria-label="Google OS — ChromeOS and Android operating systems">
+        <a class="linux-guide chrome-guide" href="https://support.google.com/chromeosflex/answer/11541904" target="_blank" rel="noopener">Get ChromeOS Flex free from Google →</a>
+        <p class="linux-count"><strong>All free.</strong> Tap a PC option to add it to your build at £0, or use its official download link. Android app support varies: ChromeOS Flex has no Play Store, FydeOS/Bliss/PrimeOS include Android app support, and old/legacy builds get no security updates — best on spare or older hardware, not for banking.</p>
+        <div class="linux-list" id="chrome-list">
+          <p class="chrome-group">ChromeOS for PCs — free, tap to add to build</p>
+          <div class="linux-item" data-chrome-os="ChromeOS Flex"><button type="button" class="li-pick" aria-label="Add ChromeOS Flex to your build free"><span class="li-logo" style="--logo-bg:#4285f4" aria-hidden="true">C</span><span class="li-main"><span class="li-name">ChromeOS Flex</span><span class="li-cat">Free · official Google · for older PCs &amp; Macs · certified models best · web apps, no Android Play Store on Flex</span></span></button><a class="li-dl" href="https://support.google.com/chromeosflex/answer/11541904" target="_blank" rel="noopener" aria-label="ChromeOS Flex official link (opens in a new tab)">Google</a></div>
+          <div class="linux-item" data-chrome-os="FydeOS"><button type="button" class="li-pick" aria-label="Add FydeOS to your build free"><span class="li-logo" style="--logo-bg:#0ea5e9" aria-hidden="true">F</span><span class="li-main"><span class="li-name">FydeOS</span><span class="li-cat">Free for personal use · ChromiumOS-based · Android + Linux subsystems · pick Intel/AMD build for your CPU · Play Store via its Android setup</span></span></button><a class="li-dl" href="https://fydeos.io/download/" target="_blank" rel="noopener" aria-label="FydeOS official link (opens in a new tab)">Download</a></div>
+          <div class="linux-item" data-chrome-os="openFyde"><button type="button" class="li-pick" aria-label="Add openFyde to your build free"><span class="li-logo" style="--logo-bg:#0284c7" aria-hidden="true">oF</span><span class="li-main"><span class="li-name">openFyde</span><span class="li-cat">Free &amp; open source · ChromiumOS-based · mainly supported boards/SBCs &amp; VM images, check device list first</span></span></button><a class="li-dl" href="https://openfyde.io/" target="_blank" rel="noopener" aria-label="openFyde official link (opens in a new tab)">Official</a></div>
+          <div class="linux-item"><button type="button" class="li-pick" aria-label="Open the official Brunch (full ChromeOS) page"><span class="li-logo" style="--logo-bg:#ea4335" aria-hidden="true">B</span><span class="li-main"><span class="li-name">Brunch (full ChromeOS)</span><span class="li-cat">Free framework · boots a Google ChromeOS recovery image on Intel 10th-gen+/Ryzen PCs · unofficial, updates can break it — ask Paul first</span></span></button><a class="li-dl" href="https://github.com/sebanc/brunch" target="_blank" rel="noopener" aria-label="Brunch (full ChromeOS) official link (opens in a new tab)">GitHub</a></div>
+          <p class="chrome-group">Android on a PC — free, tap to add to build</p>
+          <div class="linux-item" data-chrome-os="Android-x86"><button type="button" class="li-pick" aria-label="Add Android-x86 to your build free"><span class="li-logo" style="--logo-bg:#3ddc84" aria-hidden="true">A</span><span class="li-main"><span class="li-name">Android-x86</span><span class="li-cat">Free · original Android-for-PC port · old Android 9 base, best for reviving old hardware · Play Store included in builds</span></span></button><a class="li-dl" href="https://www.android-x86.org/releases/releasenote-9-0-r1.html" target="_blank" rel="noopener" aria-label="Android-x86 official link (opens in a new tab)">Download</a></div>
+          <div class="linux-item" data-chrome-os="Bliss OS"><button type="button" class="li-pick" aria-label="Add Bliss OS to your build free"><span class="li-logo" style="--logo-bg:#7c3aed" aria-hidden="true">Bl</span><span class="li-main"><span class="li-name">Bliss OS</span><span class="li-cat">Free · Android for x86_64 PCs, desktop-style · public builds are archived snapshots just now, no updates — check status first</span></span></button><a class="li-dl" href="https://blissos.org/download.html" target="_blank" rel="noopener" aria-label="Bliss OS official link (opens in a new tab)">Download</a></div>
+          <div class="linux-item" data-chrome-os="PrimeOS"><button type="button" class="li-pick" aria-label="Add PrimeOS to your build free"><span class="li-logo" style="--logo-bg:#f59e0b" aria-hidden="true">P</span><span class="li-main"><span class="li-name">PrimeOS</span><span class="li-cat">Free legacy PC build (Android 11) · desktop UI + game keymapping · no longer updated for generic PCs, newer version is Primebook-only</span></span></button><a class="li-dl" href="https://www.primeos.in/download/" target="_blank" rel="noopener" aria-label="PrimeOS official link (opens in a new tab)">Download</a></div>
+          <div class="linux-item" data-chrome-os="Phoenix OS (legacy)"><button type="button" class="li-pick" aria-label="Add Phoenix OS to your build free"><span class="li-logo" style="--logo-bg:#dc2626" aria-hidden="true">Ph</span><span class="li-main"><span class="li-name">Phoenix OS</span><span class="li-cat">Legacy · discontinued, Android 7.1-era · no verified official download any more — archive copy only, spare hardware / offline use</span></span></button><a class="li-dl" href="https://archive.org/details/phoenixosinstallerv3.6.1-x64" target="_blank" rel="noopener" aria-label="Phoenix OS official link (opens in a new tab)">Archive</a></div>
+          <div class="linux-item" data-chrome-os="Android TV x86 (community)"><button type="button" class="li-pick" aria-label="Add Android TV x86 (community) to your build free"><span class="li-logo" style="--logo-bg:#111827" aria-hidden="true">TV</span><span class="li-main"><span class="li-name">Android TV x86 (community)</span><span class="li-cat">Free community builds · TV-style Android for a PC/media box · experimental, hardware support varies</span></span></button><a class="li-dl" href="https://www.android-x86.org/releases/releasenote-9-0-r1.html" target="_blank" rel="noopener" aria-label="Android TV x86 (community) official link (opens in a new tab)">Project</a></div>
+          <div class="linux-item"><button type="button" class="li-pick" aria-label="Open the official OpenThos page"><span class="li-logo" style="--logo-bg:#475569" aria-hidden="true">OT</span><span class="li-main"><span class="li-name">OpenThos</span><span class="li-cat">Legacy · discontinued Android-x86 desktop project · historical/experimental only</span></span></button><a class="li-dl" href="https://github.com/openthos/openthos/wiki/" target="_blank" rel="noopener" aria-label="OpenThos official link (opens in a new tab)">GitHub</a></div>
+          <p class="chrome-group">Android apps without replacing your OS</p>
+          <div class="linux-item"><button type="button" class="li-pick" aria-label="Open the official Waydroid page"><span class="li-logo" style="--logo-bg:#16a34a" aria-hidden="true">W</span><span class="li-main"><span class="li-name">Waydroid</span><span class="li-cat">Free · runs Android apps in a container on Linux (Wayland) · pair it with a Linux distro in your build · Play Store optional (GAPPS image)</span></span></button><a class="li-dl" href="https://www.waydroid.org/" target="_blank" rel="noopener" aria-label="Waydroid official link (opens in a new tab)">Official</a></div>
+          <div class="linux-item"><button type="button" class="li-pick" aria-label="Open the official WSA alternatives (Windows) page"><span class="li-logo" style="--logo-bg:#2563eb" aria-hidden="true">⊞</span><span class="li-main"><span class="li-name">WSA alternatives (Windows)</span><span class="li-cat">Windows Subsystem for Android ended 5 Mar 2025 · use Phone Link, Google Play Games on PC, an emulator, or dual-boot Android/ChromeOS instead — ask Paul</span></span></button><a class="li-dl" href="https://learn.microsoft.com/en-gb/previous-versions/windows/android/wsa/" target="_blank" rel="noopener" aria-label="Microsoft Windows Subsystem for Android end of support page (opens in a new tab)">Microsoft</a></div>
+          <p class="chrome-group">Custom Android ROMs — phones &amp; tablets, not PCs</p>
+          <div class="linux-item"><button type="button" class="li-pick" aria-label="Open the official LineageOS page"><span class="li-logo" style="--logo-bg:#167c80" aria-hidden="true">L</span><span class="li-main"><span class="li-name">LineageOS</span><span class="li-cat">Free · most popular custom Android · phones, tablets &amp; handhelds only — no official generic PC/x86 build (use Android-x86/Bliss/Waydroid on a PC)</span></span></button><a class="li-dl" href="https://lineageos.org/" target="_blank" rel="noopener" aria-label="LineageOS official link (opens in a new tab)">Official</a></div>
+          <div class="linux-item"><button type="button" class="li-pick" aria-label="Open the official GrapheneOS page"><span class="li-logo" style="--logo-bg:#111827" aria-hidden="true">G</span><span class="li-main"><span class="li-name">GrapheneOS</span><span class="li-cat">Free · privacy/security Android · Google Pixel phones/tablet only, not for PCs · sandboxed Play Store optional</span></span></button><a class="li-dl" href="https://grapheneos.org/" target="_blank" rel="noopener" aria-label="GrapheneOS official link (opens in a new tab)">Official</a></div>
+          <div class="linux-item"><button type="button" class="li-pick" aria-label="Open the official /e/OS page"><span class="li-logo" style="--logo-bg:#2563eb" aria-hidden="true">e</span><span class="li-main"><span class="li-name">/e/OS</span><span class="li-cat">Free · de-Googled Android for privacy · supported phones only, microG instead of Play Services</span></span></button><a class="li-dl" href="https://e.foundation/e-os/" target="_blank" rel="noopener" aria-label="/e/OS official link (opens in a new tab)">Official</a></div>
+          <div class="linux-item"><button type="button" class="li-pick" aria-label="Open the official CalyxOS page"><span class="li-logo" style="--logo-bg:#0f766e" aria-hidden="true">Ca</span><span class="li-main"><span class="li-name">CalyxOS</span><span class="li-cat">Free · privacy Android · selected Pixel/Fairphone/Motorola phones only, optional microG</span></span></button><a class="li-dl" href="https://calyxos.org/" target="_blank" rel="noopener" aria-label="CalyxOS official link (opens in a new tab)">Official</a></div>
+          <div class="linux-item"><button type="button" class="li-pick" aria-label="Open the official iodéOS page"><span class="li-logo" style="--logo-bg:#0891b2" aria-hidden="true">io</span><span class="li-main"><span class="li-name">iodéOS</span><span class="li-cat">Free · privacy Android with built-in ad/tracker blocker · supported phones only</span></span></button><a class="li-dl" href="https://iode.tech/" target="_blank" rel="noopener" aria-label="iodéOS official link (opens in a new tab)">Official</a></div>
+          <div class="linux-item"><button type="button" class="li-pick" aria-label="Open the official crDroid page"><span class="li-logo" style="--logo-bg:#dc2626" aria-hidden="true">cr</span><span class="li-main"><span class="li-name">crDroid</span><span class="li-cat">Free · customisable LineageOS-based ROM · supported phones only</span></span></button><a class="li-dl" href="https://crdroid.net/" target="_blank" rel="noopener" aria-label="crDroid official link (opens in a new tab)">Official</a></div>
+          <div class="linux-item"><button type="button" class="li-pick" aria-label="Open the official Evolution X page"><span class="li-logo" style="--logo-bg:#7c3aed" aria-hidden="true">EX</span><span class="li-main"><span class="li-name">Evolution X</span><span class="li-cat">Free · Pixel-style Android with extra features · supported phones only</span></span></button><a class="li-dl" href="https://evolution-x.org/" target="_blank" rel="noopener" aria-label="Evolution X official link (opens in a new tab)">Official</a></div>
+          <div class="linux-item"><button type="button" class="li-pick" aria-label="Open the official PixelOS page"><span class="li-logo" style="--logo-bg:#4285f4" aria-hidden="true">Px</span><span class="li-main"><span class="li-name">PixelOS</span><span class="li-cat">Free · clean Pixel experience with Google apps · supported phones only</span></span></button><a class="li-dl" href="https://pixelos.net/" target="_blank" rel="noopener" aria-label="PixelOS official link (opens in a new tab)">Official</a></div>
+          <div class="linux-item"><button type="button" class="li-pick" aria-label="Open the official Book Google OS help page"><span class="li-logo" style="--logo-bg:#166534" aria-hidden="true">✓</span><span class="li-main"><span class="li-name">Book Google OS help</span><span class="li-cat">Not sure what fits your hardware? Send Paul your PC/phone model and we'll check compatibility and set it up in Renfrew</span></span></button><a class="li-dl" href="https://www.itrepairall.co.uk/book-online" target="_blank" rel="noopener" aria-label="Book Google OS help official link (opens in a new tab)">Book</a></div>
+        </div>
+      </div>
+    </div>
   </div>
 
   <!-- Hero -->
@@ -439,7 +496,7 @@
         <li>Compatibility checked live</li>
         <li>Photo for every part</li>
         <li>Buy links to UK retailers</li>
-        <li>Windows or free Linux</li>
+        <li>Windows, free Linux, ChromeOS or Android</li>
         <li>12-month warranty</li>
       </ul>
     </div>
@@ -588,7 +645,7 @@
     { id: "keyboard", label: "Keyboard", short: "Keyboard", choose: "Add a keyboard (optional)" },
     { id: "mouse", label: "Mouse", short: "Mouse", choose: "Add a mouse (optional)" },
     { id: "headset", label: "Headset", short: "Headset", choose: "Add a headset (optional)" },
-    { id: "os", label: "Operating system — Windows & Linux", short: "Windows / Linux", choose: "Add Windows or Linux (optional)" }
+    { id: "os", label: "Operating system — Windows, Linux, Chrome & Android", short: "Windows / Linux / Chrome / Android", choose: "Add Windows, Linux, ChromeOS or Android (optional)" }
   ];
   var CORE = CATS.filter(function (c) { return c.core; });
 
@@ -1072,7 +1129,15 @@
     ["Nobara Linux","Fedora tuned for gaming and streaming, drivers ready · free · we can install or dual-boot it for you",0,"https://nobaraproject.org/download.html","linux"],
     ["Bazzite Linux (gaming)","SteamOS-style gaming, console-like on a desktop · free · we can install it for you",0,"https://bazzite.gg/#image-picker","linux"],
     ["SteamOS / HoloISO Linux","Valve's Steam Deck OS — officially for Steam Deck and supported handhelds; HoloISO is the community PC build, ask us first · free",0,"https://store.steampowered.com/steamos/","linux"],
-    ["Kali Linux","Security and penetration-testing distro — for learning ethical hacking · free · we can install it for you",0,"https://www.kali.org/get-kali/","linux"]
+    ["Kali Linux","Security and penetration-testing distro — for learning ethical hacking · free · we can install it for you",0,"https://www.kali.org/get-kali/","linux"],
+    ["ChromeOS Flex","Official Google ChromeOS for older PCs & Macs · free · certified models work best · web apps, no Android Play Store on Flex · we can install it for you",0,"https://support.google.com/chromeosflex/answer/11541904","chrome"],
+    ["FydeOS","ChromiumOS-based with Android + Linux subsystems · free for personal use · pick the Intel/AMD build matching your CPU · we can install or dual-boot it for you",0,"https://fydeos.io/download/","chrome"],
+    ["openFyde","Open-source ChromiumOS-based OS · free · mainly supported boards/SBCs and VM images — check the device list before choosing",0,"https://openfyde.io/","chrome"],
+    ["Android-x86","Original Android-for-PC port · free · old Android 9 base, best for reviving older hardware · we can install or dual-boot it for you",0,"https://www.android-x86.org/releases/releasenote-9-0-r1.html","android"],
+    ["Bliss OS","Android for x86_64 PCs with a desktop feel · free · public builds are archived snapshots just now with no updates — ask Paul first",0,"https://blissos.org/download.html","android"],
+    ["PrimeOS","Android desktop OS with game keymapping · free legacy Android 11 PC build, no longer updated for generic PCs · we can install it on suitable older hardware",0,"https://www.primeos.in/download/","android"],
+    ["Phoenix OS (legacy)","Discontinued Android 7.1-era desktop OS · free archive copy only, no security updates — spare hardware / offline use only",0,"https://archive.org/details/phoenixosinstallerv3.6.1-x64","android"],
+    ["Android TV x86 (community)","Community TV-style Android for a PC/media box · free · experimental, hardware support varies — ask Paul first",0,"https://www.android-x86.org/releases/releasenote-9-0-r1.html","android"]
   ];
 
   function slug(s) {
@@ -1565,6 +1630,8 @@
       if (/SteamOS/.test(osPart.name))
         warnings.push("SteamOS is officially for Steam Deck and supported handhelds; on a desktop we'd usually recommend Bazzite or Nobara instead, or ask Paul about HoloISO.");
     }
+    if (osPart && (osPart.osKind === "chrome" || osPart.osKind === "android"))
+      warnings.push("Google OS note: these are great for web, Android apps and reviving older PCs, but they won't run Windows PC games or most desktop software — for gaming keep Windows or Linux (dual-boot covers both). Check Wi-Fi, graphics and Play Store support for your exact hardware before installing; legacy Android builds get no security updates.");
     if (mobo && !mobo.wifi && cpu)
       warnings.push("This motherboard has no Wi-Fi — fine on a wired connection, or ask us about adding a Wi-Fi card.");
     return { errors: errors, warnings: warnings };
@@ -1650,6 +1717,8 @@
     if (cat === "mouse") b.push("≈" + opt.weight + "g", opt.connection);
     if (cat === "headset") b.push(opt.connection);
     if (cat === "os" && opt.osKind === "linux") b.push("Linux", "Free", "Install / dual-boot by us");
+    if (cat === "os" && opt.osKind === "chrome") b.push("ChromeOS", "Free", "Install by us");
+    if (cat === "os" && opt.osKind === "android") b.push("Android", "Free", "Install / dual-boot by us");
     if (cat === "os" && opt.osKind === "windows") b.push("Windows");
     return b;
   }
@@ -1685,7 +1754,7 @@
         ? '<span class="badge fit">✓ Compatible</span>'
         : '<span class="badge nofit">✕ ' + esc(fit.reason) + "</span>";
       var buy;
-      if (cat === "os" && opt.osKind === "linux") {
+      if (cat === "os" && (opt.osKind === "linux" || opt.osKind === "chrome" || opt.osKind === "android")) {
         buy = '<span class="buy-lbl">Free download:</span>' +
           '<a class="buy-link" href="' + opt.download + '" target="_blank" rel="noopener" aria-label="Download ' + esc(opt.name) + ' from the official site (opens in new tab)">Official download ↗</a>' +
           '<span class="buy-lbl">or we install / dual-boot it for you</span>';
@@ -1817,7 +1886,7 @@
       var p = chosen(c.id);
       if (!p && !c.core) return;
       lines.push(c.label + ": " + (p ? p.name + " (" + (p.price ? money(p.price) + (p.used ? " used guide, secondhand" : " guide") : c.id === "os" ? "Free" : "£0") + ")" : "not chosen yet — please advise"));
-      if (p && c.id === "os" && p.osKind === "linux") {
+      if (p && c.id === "os" && (p.osKind === "linux" || p.osKind === "chrome" || p.osKind === "android")) {
         lines.push("  Official download: " + p.download);
         lines.push("  Please install / dual-boot this for me if possible.");
       } else if (p && p.price > 0) {
@@ -1873,7 +1942,7 @@
       if (!c.core && CATS[idx - 1].core) rows += '<li class="sum-group">Extras</li>';
       var p = chosen(c.id);
       var buy = "";
-      if (p && c.id === "os" && p.osKind === "linux")
+      if (p && c.id === "os" && (p.osKind === "linux" || p.osKind === "chrome" || p.osKind === "android"))
         buy = '<span class="sum-buy"><a href="' + p.download + '" target="_blank" rel="noopener">Official download ↗</a></span>';
       else if (p && p.price > 0)
         buy = '<span class="sum-buy">' + buyLinks(c.id, p, "", 3) + "</span>";
@@ -1988,6 +2057,10 @@
       var hb = document.getElementById("hack-btn");
       if (hm) hm.classList.remove("open");
       if (hb) hb.setAttribute("aria-expanded", "false");
+      var cm = document.getElementById("chrome-menu");
+      var cb = document.getElementById("chrome-btn");
+      if (cm) cm.classList.remove("open");
+      if (cb) cb.setAttribute("aria-expanded", "false");
     }
     if (open) {
       window.setTimeout(function () {
@@ -2053,7 +2126,7 @@
   function setWindowsOpen(open) {
     windowsMenu.classList.toggle("open", open);
     windowsBtn.setAttribute("aria-expanded", String(open));
-    if (open) { setLinuxOpen(false); setHackOpen(false); }
+    if (open) { setLinuxOpen(false); setHackOpen(false); setChromeOpen(false); }
   }
   windowsBtn.addEventListener("click", function (e) {
     e.stopPropagation();
@@ -2115,7 +2188,7 @@
   function setHackOpen(open) {
     hackMenu.classList.toggle("open", open);
     hackBtn.setAttribute("aria-expanded", String(open));
-    if (open) { setLinuxOpen(false); setWindowsOpen(false); }
+    if (open) { setLinuxOpen(false); setWindowsOpen(false); setChromeOpen(false); }
   }
   hackBtn.addEventListener("click", function (e) {
     e.stopPropagation();
@@ -2136,6 +2209,52 @@
       var dl = item.querySelector(".li-dl");
       setHackOpen(false);
       if (dl) window.open(dl.href, "_blank", "noopener");
+    }
+    item.addEventListener("click", pick);
+    item.addEventListener("keydown", function (e) {
+      if (e.key === "Enter" || e.key === " ") { e.preventDefault(); pick(e); }
+    });
+  });
+
+
+  /* Chrome / Android OS dropdown (top bar, right of Hackintosh) */
+  var chromeMenu = document.getElementById("chrome-menu");
+  var chromeBtn = document.getElementById("chrome-btn");
+  function setChromeOpen(open) {
+    if (!chromeMenu || !chromeBtn) return;
+    chromeMenu.classList.toggle("open", open);
+    chromeBtn.setAttribute("aria-expanded", String(open));
+    if (open) { setLinuxOpen(false); setWindowsOpen(false); setHackOpen(false); }
+  }
+  chromeBtn.addEventListener("click", function (e) {
+    e.stopPropagation();
+    setChromeOpen(!chromeMenu.classList.contains("open"));
+  });
+  document.addEventListener("click", function (e) {
+    if (!chromeMenu.contains(e.target)) setChromeOpen(false);
+  });
+  document.addEventListener("keydown", function (e) {
+    if (e.key === "Escape" && chromeMenu.classList.contains("open")) {
+      setChromeOpen(false);
+      chromeBtn.focus();
+    }
+  });
+  Array.prototype.forEach.call(chromeMenu.querySelectorAll(".linux-item"), function (item) {
+    function pick(e) {
+      if (e.target.closest && e.target.closest("a")) return; /* official link */
+      var name = item.getAttribute("data-chrome-os");
+      var found = name && PARTS.os.filter(function (o) { return o.name === name; })[0];
+      setChromeOpen(false);
+      if (found) {
+        sel.os = found.id;
+        openCat = "os";
+        renderAll();
+        var el = document.getElementById("cat-os");
+        if (el) el.scrollIntoView({ behavior: "smooth", block: "start" });
+      } else {
+        var dl = item.querySelector(".li-dl");
+        if (dl) window.open(dl.href, "_blank", "noopener");
+      }
     }
     item.addEventListener("click", pick);
     item.addEventListener("keydown", function (e) {
