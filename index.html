@@ -164,6 +164,57 @@
   .preset .load { background: #0b100e; color: #fff; border-radius: 999px; padding: 11px 18px; font-weight: 700; font-size: 15px; white-space: nowrap; }
   .preset.active .load { background: #0e7a3d; }
 
+  /* ---------- Recommended secondhand builds carousel ---------- */
+  .used-builds { margin-top: 26px; }
+  .used-builds-head { display: flex; align-items: flex-end; justify-content: space-between; gap: 14px; flex-wrap: wrap; }
+  .used-builds-head h3 { font-size: clamp(21px, 3.6vw, 27px); letter-spacing: -.015em; margin: 0 0 5px; font-weight: 800; }
+  .used-builds-head .section-sub { margin-bottom: 0; max-width: 52em; }
+  .carousel-nav { display: flex; gap: 8px; flex: none; }
+  .carousel-nav button { width: 46px; height: 46px; border-radius: 50%; border: 2px solid #0b100e; background: #fff; color: #0b100e; font-size: 20px; font-weight: 800; display: grid; place-items: center; line-height: 1; }
+  .carousel-nav button:hover { background: #0b100e; color: #fff; }
+  .carousel-nav button:disabled { opacity: .35; cursor: default; }
+  .carousel-nav button:disabled:hover { background: #fff; color: #0b100e; }
+  .carousel { display: flex; gap: 14px; overflow-x: auto; scroll-snap-type: x mandatory; -webkit-overflow-scrolling: touch; padding: 16px 2px 10px; scrollbar-width: thin; scrollbar-color: #9db0a7 transparent; }
+  .used-build { flex: 0 0 min(88vw, 372px); scroll-snap-align: start; overflow: hidden; display: flex; flex-direction: column; border: 3px solid transparent; }
+  .used-build.active { border-color: #0b100e; }
+  .used-build .ub-photo { position: relative; height: 168px; background: #eef4f1; flex: none; }
+  .used-build .ub-photo img { width: 100%; height: 100%; object-fit: cover; display: block; }
+  .ub-badges { position: absolute; left: 12px; top: 12px; display: flex; flex-wrap: wrap; gap: 6px; max-width: calc(100% - 24px); }
+  .ub-badge { font-size: 12px; font-weight: 800; padding: 5px 10px; border-radius: 999px; }
+  .ub-badge.used { background: #fef9c3; color: #713f12; box-shadow: inset 0 0 0 1.5px #eab308; }
+  .ub-badge.new { background: #dcf5e3; color: #0b5c2e; box-shadow: inset 0 0 0 1.5px #22c55e; }
+  .ub-body { padding: 16px 18px 18px; display: flex; flex-direction: column; flex: 1; }
+  .ub-budget { font-size: 12.5px; font-weight: 800; letter-spacing: .06em; text-transform: uppercase; color: #a16207; }
+  .ub-body h4 { margin: 3px 0 4px; font-size: 21px; letter-spacing: -.01em; }
+  .ub-fps { margin: 0 0 12px; color: #0b5c2e; font-weight: 750; font-size: 14.5px; line-height: 1.4; }
+  .ub-parts { margin: 0 0 14px; padding: 0; list-style: none; font-size: 13.5px; line-height: 1.35; }
+  .ub-parts li { display: grid; grid-template-columns: 74px minmax(0, 1fr) auto; gap: 8px; align-items: baseline; padding: 6px 0; border-bottom: 1px solid #edf2ef; }
+  .ub-parts .k { color: #7a8a84; font-weight: 800; font-size: 11.5px; letter-spacing: .04em; text-transform: uppercase; }
+  .ub-parts .v { font-weight: 650; color: #22302a; min-width: 0; overflow-wrap: anywhere; }
+  .ub-parts .cond { font-size: 11px; font-weight: 800; padding: 2px 7px; border-radius: 999px; white-space: nowrap; }
+  .ub-parts .cond.used { background: #fef9c3; color: #713f12; }
+  .ub-parts .cond.new { background: #dcf5e3; color: #0b5c2e; }
+  .ub-parts .pr { font-weight: 800; white-space: nowrap; text-align: right; }
+  .ub-parts .pr a { display: block; font-size: 12px; font-weight: 750; color: #0b5c2e; margin-top: 2px; }
+  .ub-note { margin: auto 0 14px; background: #f7faf8; border-radius: 14px; padding: 11px 13px; color: #54655f; font-size: 13px; line-height: 1.5; }
+  .ub-foot { display: flex; align-items: center; justify-content: space-between; gap: 12px; }
+  .ub-total { font-size: 26px; font-weight: 800; letter-spacing: -.01em; line-height: 1.05; }
+  .ub-total small { display: block; font-size: 12px; font-weight: 600; color: #7a8a84; margin-top: 3px; }
+  .ub-load { background: #0b100e; color: #fff; border: 2px solid #0b100e; border-radius: 999px; padding: 12px 18px; font-weight: 750; font-size: 15px; white-space: nowrap; }
+  .ub-load:hover { background: #0e7a3d; border-color: #0e7a3d; }
+  .used-build.active .ub-load { background: #0e7a3d; border-color: #0e7a3d; }
+  .carousel-dots { display: flex; justify-content: center; gap: 7px; padding: 4px 0 2px; }
+  .carousel-dots button { width: 28px; height: 28px; min-height: 28px; border: 0; background: none; display: grid; place-items: center; padding: 0; }
+  .carousel-dots button::before { content: ""; width: 9px; height: 9px; border-radius: 999px; background: #b9ccc3; transition: width .15s ease, background .15s ease; }
+  .carousel-dots button[aria-current="true"]::before { width: 24px; background: #0b100e; }
+  .used-builds .fine { margin-top: 8px; }
+  @media (max-width: 560px) {
+    .used-build { flex-basis: min(88vw, 340px); }
+    .ub-parts li { grid-template-columns: 62px minmax(0, 1fr) auto; gap: 6px; }
+    .ub-foot { flex-wrap: wrap; }
+    .ub-load { flex: 1; }
+  }
+
   /* ---------- Builder layout ---------- */
   .builder-grid { display: grid; grid-template-columns: minmax(0, 1fr); gap: 16px; align-items: start; }
   .toolbar { padding: 16px 18px; display: flex; flex-wrap: wrap; align-items: center; gap: 10px; margin-bottom: 14px; }
@@ -507,6 +558,23 @@
     <h2 id="presets-h">Start from a ready-made build</h2>
     <p class="section-sub">Three balanced builds picked by us. Load one, then swap any part you like — the compatibility checker and total update as you go.</p>
     <div class="presets" id="presets"></div>
+
+    <!-- Recommended secondhand builds: used core parts, NEW case & PSU -->
+    <div class="used-builds" aria-labelledby="used-builds-h">
+      <div class="used-builds-head">
+        <div>
+          <h3 id="used-builds-h">Recommended secondhand builds — new case &amp; PSU</h3>
+          <p class="section-sub">Custom builds put together from secondhand parts in our database (CPU, graphics card, motherboard, RAM, storage and cooler), finished with a <strong>brand-new case and brand-new power supply</strong> every time — the two parts we never recommend buying used. Swipe or use the arrows, check the eBay used links, then load a build into the builder and swap anything you like.</p>
+        </div>
+        <div class="carousel-nav">
+          <button type="button" id="used-prev" aria-label="Previous secondhand build">‹</button>
+          <button type="button" id="used-next" aria-label="Next secondhand build">›</button>
+        </div>
+      </div>
+      <div class="carousel" id="used-carousel" role="region" aria-roledescription="carousel" aria-label="Recommended secondhand builds" tabindex="0"></div>
+      <div class="carousel-dots" id="used-dots" aria-label="Choose a secondhand build"></div>
+      <p class="fine">Totals are guide prices from the database (used-market guides for secondhand parts, new guide prices for the case and PSU) — check the actual eBay listing, seller feedback and returns before buying. FPS figures are typical targets and vary by game and settings. Every secondhand part can be <strong>tested and fitted by I.T Repair All in Renfrew</strong> before it goes in, and the <strong>new case and PSU carry their manufacturer warranty</strong> (plus our 12-month build warranty when we build it for you).</p>
+    </div>
   </section>
 
   <!-- Builder -->
@@ -1517,6 +1585,19 @@
     for (var i = 0; i < list.length; i++) if (list[i].name === name) return list[i].id;
     return null;
   }
+  /* Condition-aware lookup: used builds must resolve to the secondhand
+     entry, and their case/PSU must resolve to a NEW entry. */
+  function byNameCond(cat, name, used) {
+    var list = PARTS[cat];
+    for (var i = 0; i < list.length; i++)
+      if (list[i].name === name && !!list[i].used === used) return list[i].id;
+    return byName(cat, name);
+  }
+  function usedBuildParts(map) {
+    var out = {};
+    for (var cat in map) out[cat] = byNameCond(cat, map[cat], cat !== "case" && cat !== "psu");
+    return out;
+  }
   function presetParts(map) {
     var out = {};
     for (var cat in map) out[cat] = byName(cat, map[cat]);
@@ -1538,6 +1619,41 @@
       parts: presetParts({ cpu: "AMD Ryzen 7 9800X3D", motherboard: "ASUS ROG Strix B850-E Gaming WiFi", gpu: "NVIDIA GeForce RTX 5080 16GB",
         ram: "Corsair Vengeance 64GB DDR5-6000 (2x32GB)", storage: "Samsung 990 Pro 2TB NVMe SSD with Heatsink",
         cooler: "ARCTIC Liquid Freezer III 360", case: "Lian Li Lancool 216", psu: "Corsair RM1000x 1000W" }) }
+  ];
+
+  /* Recommended secondhand builds: used CPU/GPU/motherboard/RAM/storage/
+     cooler from the database + NEW case & NEW PSU in every build. */
+  var USED_BUILDS = [
+    { id: "used-350", budget: "Around £350", name: "1080p Secondhand Starter",
+      fps: "1080p gaming · esports titles 100–144fps · AAA games ~45–60fps on medium",
+      parts: usedBuildParts({ cpu: "AMD Ryzen 5 2600", motherboard: "MSI B450M Mortar Max", gpu: "NVIDIA GeForce GTX 1060 6GB",
+        ram: "G.Skill Aegis 16GB DDR4-3200 (2x8GB)", storage: "Kingston A400 480GB SATA SSD",
+        cooler: "Cooler Master Hyper 212 Evo", case: "Montech Air 903 Base", psu: "MSI MAG A550BN 550W" }) },
+    { id: "used-500", budget: "Around £500", name: "1080p High-Refresh",
+      fps: "1080p high settings · ~80–120fps · esports titles 144fps+",
+      parts: usedBuildParts({ cpu: "AMD Ryzen 5 3600X", motherboard: "MSI B450 Tomahawk Max", gpu: "NVIDIA GeForce RTX 2060 6GB",
+        ram: "ADATA XPG Gammix D10 16GB DDR4-3200 (2x8GB)", storage: "Samsung 970 Evo 500GB NVMe SSD",
+        cooler: "ARCTIC Freezer 34 eSports Duo", case: "Montech XR", psu: "MSI MAG A650BN 650W" }) },
+    { id: "used-650", budget: "Around £650", name: "1440p Value Build",
+      fps: "1440p medium–high · ~60–90fps · 1080p 120fps+",
+      parts: usedBuildParts({ cpu: "AMD Ryzen 7 3700X", motherboard: "MSI B450 Tomahawk Max", gpu: "NVIDIA GeForce RTX 3060 Ti 8GB",
+        ram: "TeamGroup Dark Z 32GB DDR4-3600 (2x16GB)", storage: "WD Black SN750 1TB NVMe SSD",
+        cooler: "ARCTIC Freezer 34 eSports Duo", case: "Montech Air 903 Base", psu: "MSI MAG A750BN 750W" }) },
+    { id: "used-800", budget: "Around £800", name: "1440p Smooth Operator",
+      fps: "1440p high settings · ~80–120fps in most AAA games",
+      parts: usedBuildParts({ cpu: "Intel Core i5-12600", motherboard: "MSI Pro B660M-A DDR4", gpu: "NVIDIA GeForce RTX 3070 8GB",
+        ram: "TeamGroup Dark Z 32GB DDR4-3600 (2x16GB)", storage: "WD Black SN750 1TB NVMe SSD",
+        cooler: "Noctua NH-U12S", case: "NZXT H5 Flow", psu: "MSI MAG A750GL 750W" }) },
+    { id: "used-1000", budget: "Around £1,000", name: "1440p Esports Beast",
+      fps: "1440p high/ultra · 100fps+ · 1080p esports up to ~240fps (Ryzen 7 5800X3D)",
+      parts: usedBuildParts({ cpu: "AMD Ryzen 7 5800X3D", motherboard: "ASUS ROG Strix B550-F Gaming WiFi", gpu: "NVIDIA GeForce RTX 3070 Ti 8GB",
+        ram: "TeamGroup Dark Z 32GB DDR4-3600 (2x16GB)", storage: "ADATA XPG SX8200 Pro 1TB NVMe SSD",
+        cooler: "Scythe Fuma 2", case: "Montech XR", psu: "MSI MAG A750GL 750W" }) },
+    { id: "used-1250", budget: "Around £1,250", name: "1440p Ultra / 4K Ready",
+      fps: "1440p ultra · 100fps+ · 4K medium–high around 60fps",
+      parts: usedBuildParts({ cpu: "Intel Core i7-12700", motherboard: "MSI MAG B660 Tomahawk WiFi DDR4", gpu: "NVIDIA GeForce RTX 3080 Ti 12GB",
+        ram: "G.Skill Trident Z Neo 32GB DDR4-3600 (2x16GB)", storage: "WD Black SN750 1TB NVMe SSD",
+        cooler: "Noctua NH-D14", case: "Fractal Design North", psu: "Corsair RM1000e 1000W" }) }
   ];
 
   var sel = {};            // catId -> partId
@@ -1699,6 +1815,94 @@
         document.getElementById("builder").scrollIntoView({ behavior: "smooth", block: "start" });
       });
     });
+  }
+
+  var usedCarouselBuilt = false;
+  function syncUsedBuilds() {
+    var car = document.getElementById("used-carousel");
+    if (!car) return;
+    USED_BUILDS.forEach(function (b) {
+      var card = car.querySelector('[data-used-build="' + b.id + '"]');
+      if (!card) return;
+      var active = CORE.every(function (c) { return sel[c.id] === b.parts[c.id]; });
+      card.classList.toggle("active", active);
+      var btn = card.querySelector(".ub-load");
+      if (btn) { btn.textContent = active ? "Loaded in builder ✓" : "Load this build →"; btn.setAttribute("aria-pressed", String(active)); }
+    });
+  }
+  function renderUsedBuilds() {
+    var car = document.getElementById("used-carousel");
+    if (!car) return;
+    if (usedCarouselBuilt) { syncUsedBuilds(); return; }
+    usedCarouselBuilt = true;
+    var labels = { cpu: "CPU", motherboard: "Board", gpu: "GPU", ram: "RAM", storage: "Storage", cooler: "Cooler", case: "Case", psu: "PSU" };
+    car.innerHTML = USED_BUILDS.map(function (b, idx) {
+      var kase = part("case", b.parts.case), gpu = part("gpu", b.parts.gpu);
+      var rows = CORE.map(function (c) {
+        var p = part(c.id, b.parts[c.id]);
+        if (!p) return "";
+        var isNew = c.id === "case" || c.id === "psu";
+        var link = isNew
+          ? '<a href="' + RETAILERS.scan.url(searchQuery(p)) + '" target="_blank" rel="noopener" aria-label="Buy new ' + esc(p.name) + ' at Scan (retailer search, opens in new tab)">Buy new ↗</a>'
+          : '<a href="' + ebayUsedUrl(p) + '" target="_blank" rel="noopener" aria-label="Search eBay UK for a used ' + esc(p.name) + ' (used condition, UK sellers only, sorted by price plus postage; opens in new tab)">eBay used ↗</a>';
+        return '<li><span class="k">' + labels[c.id] + '</span><span class="v">' + esc(p.name) +
+          ' <span class="cond ' + (isNew ? "new" : "used") + '">' + (isNew ? "NEW" : "Used") + "</span></span>" +
+          '<span class="pr">' + money(p.price) + link + "</span></li>";
+      }).join("");
+      return '<article class="card used-build" data-used-build="' + b.id + '" role="group" aria-roledescription="slide" aria-label="' + (idx + 1) + " of " + USED_BUILDS.length + ": " + esc(b.name) + '">' +
+        '<div class="ub-photo"><img src="assets/parts/' + partImageKey("case", kase) + '.webp" alt="Representative photo of the new ' + esc(kase.name) + ' case" loading="lazy" decoding="async" />' +
+        '<span class="ub-badges"><span class="ub-badge used">Secondhand core parts</span><span class="ub-badge new">NEW case &amp; PSU</span></span></div>' +
+        '<div class="ub-body"><span class="ub-budget">' + b.budget + " · " + esc(gpu.name.replace("NVIDIA GeForce ", "").replace("AMD Radeon ", "")) + "</span>" +
+        "<h4>" + b.name + "</h4>" +
+        '<p class="ub-fps">' + b.fps + "</p>" +
+        '<ul class="ub-parts">' + rows + "</ul>" +
+        '<p class="ub-note">Secondhand parts tested &amp; fitted by I.T Repair All in Renfrew. New case &amp; PSU with manufacturer warranty.</p>' +
+        '<div class="ub-foot"><span class="ub-total">' + money(total(b.parts, CORE)) + "<small>guide total, core parts</small></span>" +
+        '<button type="button" class="ub-load" data-load-used="' + b.id + '" aria-pressed="false">Load this build →</button></div>' +
+        "</div></article>";
+    }).join("");
+    var dots = document.getElementById("used-dots");
+    dots.innerHTML = USED_BUILDS.map(function (b, i) {
+      return '<button type="button" data-used-dot="' + i + '" aria-label="Go to ' + esc(b.name) + ' (' + b.budget + ')" aria-current="' + (i === 0) + '"></button>';
+    }).join("");
+    function cardStep() {
+      var first = car.querySelector(".used-build");
+      return first ? first.getBoundingClientRect().width + 14 : car.clientWidth;
+    }
+    function goTo(i) {
+      car.scrollTo({ left: i * cardStep(), behavior: "smooth" });
+    }
+    function syncNav() {
+      var i = Math.round(car.scrollLeft / cardStep());
+      i = Math.max(0, Math.min(USED_BUILDS.length - 1, i));
+      Array.prototype.forEach.call(dots.querySelectorAll("[data-used-dot]"), function (d, di) {
+        d.setAttribute("aria-current", String(di === i));
+      });
+      document.getElementById("used-prev").disabled = car.scrollLeft <= 4;
+      document.getElementById("used-next").disabled = car.scrollLeft >= car.scrollWidth - car.clientWidth - 4;
+    }
+    document.getElementById("used-prev").addEventListener("click", function () { car.scrollBy({ left: -cardStep(), behavior: "smooth" }); });
+    document.getElementById("used-next").addEventListener("click", function () { car.scrollBy({ left: cardStep(), behavior: "smooth" }); });
+    Array.prototype.forEach.call(dots.querySelectorAll("[data-used-dot]"), function (d) {
+      d.addEventListener("click", function () { goTo(+d.getAttribute("data-used-dot")); });
+    });
+    var ticking = false;
+    car.addEventListener("scroll", function () {
+      if (ticking) return; ticking = true;
+      window.requestAnimationFrame(function () { ticking = false; syncNav(); });
+    }, { passive: true });
+    window.addEventListener("resize", syncNav);
+    Array.prototype.forEach.call(car.querySelectorAll("[data-load-used]"), function (btn) {
+      btn.addEventListener("click", function () {
+        var b = USED_BUILDS.filter(function (x) { return x.id === btn.getAttribute("data-load-used"); })[0];
+        if (!b) return;
+        CORE.forEach(function (c) { sel[c.id] = b.parts[c.id]; });
+        renderAll();
+        document.getElementById("builder").scrollIntoView({ behavior: "smooth", block: "start" });
+      });
+    });
+    syncNav();
+    syncUsedBuilds();
   }
 
   function badgesFor(cat, opt) {
@@ -1998,6 +2202,7 @@
 
   function renderAll() {
     renderPresets();
+    renderUsedBuilds();
     renderCats();
     renderSummary();
   }
