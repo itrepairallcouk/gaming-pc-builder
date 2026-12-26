@@ -138,6 +138,57 @@
   .linux-none { color: #475569; font-size: 14px; line-height: 1.45; padding: 14px 6px; margin: 0; }
   .os-catalogue { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; background: #eef4f1; border-radius: 16px; padding: 13px 15px; margin-bottom: 12px; font-size: 14.5px; line-height: 1.4; }
   .os-catalogue a { font-weight: 800; color: #0b5c2e; }
+
+  /* ---------- OS choice step (during the build) ---------- */
+  .os-wizard { padding: 20px; margin-bottom: 16px; scroll-margin-top: 16px; }
+  .os-wizard .osw-step { font-size: 12.5px; font-weight: 800; letter-spacing: .06em; text-transform: uppercase; color: #0e7a3d; margin: 0 0 4px; }
+  .os-wizard h3 { font-size: clamp(22px, 4vw, 28px); letter-spacing: -.015em; margin: 0 0 6px; font-weight: 800; }
+  .os-wizard .osw-sub { color: #54655f; font-size: 15px; line-height: 1.5; margin: 0 0 16px; max-width: 62em; }
+  .osw-families { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
+  .osw-family { text-align: left; background: #f7faf8; border: 2.5px solid #d7e2dd; border-radius: 20px; padding: 14px; display: flex; flex-direction: column; gap: 8px; min-height: 118px; transition: border-color .14s ease, background .14s ease, transform .14s ease; }
+  .osw-family:hover { background: #fff; transform: translateY(-1px); }
+  .osw-family:active { transform: scale(.99); }
+  .osw-family .os-badge { width: 44px; height: 44px; }
+  .osw-family .fam-name { font-weight: 800; font-size: 17.5px; letter-spacing: -.01em; line-height: 1.15; display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
+  .osw-family .fam-desc { color: #54655f; font-size: 13.5px; line-height: 1.4; }
+  .osw-family .fam-price { font-weight: 800; font-size: 13.5px; margin-top: auto; }
+  .osw-family[data-os-family="windows"] { color: #1d4ed8; }
+  .osw-family[data-os-family="windows"] .os-badge { background: radial-gradient(circle at 35% 30%, #fff, #eff6ff 72%); box-shadow: inset 0 0 0 1.5px #bfdbfe, 0 2px 6px rgba(29,78,216,.16); }
+  .osw-family[data-os-family="windows"]:hover, .osw-family[data-os-family="windows"].open { border-color: #2563eb; }
+  .osw-family[data-os-family="linux"] { color: #9a3412; }
+  .osw-family[data-os-family="linux"] .os-badge { background: radial-gradient(circle at 35% 30%, #fff, #fff7ed 72%); box-shadow: inset 0 0 0 1.5px #fed7aa, 0 2px 6px rgba(154,52,18,.16); }
+  .osw-family[data-os-family="linux"]:hover, .osw-family[data-os-family="linux"].open { border-color: #ea580c; }
+  .osw-family[data-os-family="hackintosh"] { color: #111827; }
+  .osw-family[data-os-family="hackintosh"] .os-badge { background: radial-gradient(circle at 35% 30%, #fff, #f3f4f6 72%); box-shadow: inset 0 0 0 1.5px #d1d5db, 0 2px 6px rgba(17,24,39,.16); }
+  .osw-family[data-os-family="hackintosh"]:hover, .osw-family[data-os-family="hackintosh"].open { border-color: #111827; }
+  .osw-family[data-os-family="google"] { color: #166534; }
+  .osw-family[data-os-family="google"] .os-badge { background: radial-gradient(circle at 35% 30%, #fff, #f0fdf4 72%); box-shadow: inset 0 0 0 1.5px #bbf7d0, 0 2px 6px rgba(22,101,52,.16); }
+  .osw-family[data-os-family="google"]:hover, .osw-family[data-os-family="google"].open { border-color: #16a34a; }
+  .osw-family.open { background: #fff; box-shadow: 0 8px 22px rgba(23,52,42,.12); }
+  .osw-family .fam-desc, .osw-family .fam-price { color: #54655f; }
+  .osw-family .fam-price b { color: #0b100e; }
+  .osw-chosen-tick { display: none; width: 24px; height: 24px; border-radius: 50%; background: #0e7a3d; color: #fff; place-items: center; font-size: 13px; font-weight: 800; flex: none; }
+  .osw-family.has-choice .osw-chosen-tick { display: grid; }
+  .osw-none { margin-top: 10px; width: 100%; text-align: left; background: none; border: 2px dashed #b9ccc3; border-radius: 16px; padding: 12px 15px; font-weight: 700; font-size: 14.5px; color: #33423c; display: flex; flex-wrap: wrap; gap: 6px 10px; align-items: center; justify-content: space-between; }
+  .osw-none:hover { border-color: #0b100e; background: #f7faf8; }
+  .osw-none.selected { border-style: solid; border-color: #0b100e; background: #eef4f1; }
+  .osw-none small { color: #7a8a84; font-weight: 600; }
+  .osw-panel { margin-top: 14px; border-top: 2px solid #edf2ef; padding-top: 14px; }
+  .osw-panel h4 { margin: 0 0 6px; font-size: 18px; letter-spacing: -.01em; }
+  .osw-panel .osw-intro { color: #54655f; font-size: 14.5px; line-height: 1.55; margin: 0 0 12px; }
+  .osw-panel .osw-intro a { font-weight: 800; color: #0b5c2e; }
+  .osw-caution { background: #fef3c7; color: #92400e; border-radius: 14px; padding: 11px 14px; font-size: 13.5px; line-height: 1.5; margin: 0 0 12px; }
+  .osw-group { font-size: 12.5px; font-weight: 800; letter-spacing: .06em; text-transform: uppercase; color: #7a8a84; margin: 16px 2px 8px; }
+  .osw-group:first-of-type { margin-top: 4px; }
+  .osw-rows { display: grid; gap: 8px; }
+  .osw-row { background: #f7faf8; border: 2.5px solid transparent; border-radius: 18px; padding: 6px 8px 10px; }
+  .osw-row:hover { border-color: #c3d6cf; }
+  .osw-row.selected { background: #fff; border-color: #0b100e; }
+  .osw-status { margin: 14px 0 0; background: #dcf5e3; color: #0b5c2e; border-radius: 14px; padding: 12px 15px; font-weight: 700; font-size: 14.5px; line-height: 1.5; display: flex; flex-wrap: wrap; gap: 6px 12px; align-items: center; }
+  .osw-status a { font-weight: 800; color: #0b5c2e; }
+  .osw-status.empty { background: #eef4f1; color: #54655f; }
+  @media (min-width: 760px) { .osw-families { grid-template-columns: repeat(4, minmax(0, 1fr)); } .osw-rows { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+  @media (max-width: 560px) { .os-wizard { padding: 16px 14px; } .osw-family { padding: 12px; min-height: 108px; } .osw-family .fam-name { font-size: 16px; } }
   .btn .arr { width: 26px; height: 26px; border-radius: 50%; background: #fff; color: #0b100e; display: grid; place-items: center; font-size: 15px; flex: none; }
   .hero-points { display: flex; flex-wrap: wrap; gap: 8px 20px; margin: 18px 0 0; padding: 0; list-style: none; color: #33423c; font-size: 14.5px; font-weight: 600; }
   .hero-points li::before { content: "✓"; color: #0e7a3d; font-weight: 800; margin-right: 7px; }
@@ -486,9 +537,9 @@
         <p class="hack-caution"><strong>Please note:</strong> Apple's macOS licence is for Apple hardware, so a Hackintosh is unsupported by Apple. Compatibility varies a lot by CPU, graphics, Wi-Fi and motherboard — there is no guarantee any given PC will run macOS well, or keep working after updates.</p>
         <div class="linux-list" id="hack-list">
           <div class="linux-item"><button type="button" class="li-pick" aria-label="Open the Dortania OpenCore Install Guide"><span class="li-logo" style="--logo-bg:#111827" aria-hidden="true"><svg width="17" height="17" viewBox="0 0 24 24" fill="#fff"><path d="M12.152 6.896c-.948 0-2.415-1.078-3.96-1.04-2.04.027-3.91 1.183-4.961 3.014-2.117 3.675-.546 9.103 1.519 12.09 1.013 1.454 2.208 3.09 3.792 3.03 1.52-.065 2.09-.987 3.935-.987 1.831 0 2.35.987 3.96.948 1.637-.026 2.676-1.48 3.676-2.948 1.156-1.688 1.636-2.47 1.66-2.537-.039-.016-3.182-1.221-3.22-4.857-.026-3.04 2.48-4.494 2.597-4.559-1.429-2.09-3.623-2.324-4.39-2.376-2-.156-3.675 1.09-4.61 1.09zM15.53 3.83c.843-1.012 1.4-2.427 1.245-3.83-1.207.052-2.662.805-3.532 1.818-.78.896-1.454 2.338-1.273 3.714 1.338.104 2.715-.688 3.559-1.701"/></svg></span><span class="li-main"><span class="li-name">OpenCore / Dortania guide</span><span class="li-cat">The standard step-by-step Hackintosh install guide</span></span></button><a class="li-dl" href="https://dortania.github.io/OpenCore-Install-Guide/" target="_blank" rel="noopener" aria-label="Open the Dortania OpenCore Install Guide (opens in a new tab)">Guide</a></div>
-          <div class="linux-item"><button type="button" class="li-pick" aria-label="Check macOS Sequoia compatibility on Apple's site"><span class="li-logo" style="--logo-bg:#111827" aria-hidden="true"><svg width="17" height="17" viewBox="0 0 24 24" fill="#fff"><path d="M12.152 6.896c-.948 0-2.415-1.078-3.96-1.04-2.04.027-3.91 1.183-4.961 3.014-2.117 3.675-.546 9.103 1.519 12.09 1.013 1.454 2.208 3.09 3.792 3.03 1.52-.065 2.09-.987 3.935-.987 1.831 0 2.35.987 3.96.948 1.637-.026 2.676-1.48 3.676-2.948 1.156-1.688 1.636-2.47 1.66-2.537-.039-.016-3.182-1.221-3.22-4.857-.026-3.04 2.48-4.494 2.597-4.559-1.429-2.09-3.623-2.324-4.39-2.376-2-.156-3.675 1.09-4.61 1.09zM15.53 3.83c.843-1.012 1.4-2.427 1.245-3.83-1.207.052-2.662.805-3.532 1.818-.78.896-1.454 2.338-1.273 3.714 1.338.104 2.715-.688 3.559-1.701"/></svg></span><span class="li-main"><span class="li-name">macOS Sequoia compatibility</span><span class="li-cat">macOS 15 · newer Intel-era hardware; check Apple's supported list</span></span></button><a class="li-dl" href="https://support.apple.com/en-gb/120282" target="_blank" rel="noopener" aria-label="Check macOS Sequoia compatibility on Apple's site (opens in a new tab)">Apple</a></div>
-          <div class="linux-item"><button type="button" class="li-pick" aria-label="Check macOS Sonoma compatibility on Apple's site"><span class="li-logo" style="--logo-bg:#111827" aria-hidden="true"><svg width="17" height="17" viewBox="0 0 24 24" fill="#fff"><path d="M12.152 6.896c-.948 0-2.415-1.078-3.96-1.04-2.04.027-3.91 1.183-4.961 3.014-2.117 3.675-.546 9.103 1.519 12.09 1.013 1.454 2.208 3.09 3.792 3.03 1.52-.065 2.09-.987 3.935-.987 1.831 0 2.35.987 3.96.948 1.637-.026 2.676-1.48 3.676-2.948 1.156-1.688 1.636-2.47 1.66-2.537-.039-.016-3.182-1.221-3.22-4.857-.026-3.04 2.48-4.494 2.597-4.559-1.429-2.09-3.623-2.324-4.39-2.376-2-.156-3.675 1.09-4.61 1.09zM15.53 3.83c.843-1.012 1.4-2.427 1.245-3.83-1.207.052-2.662.805-3.532 1.818-.78.896-1.454 2.338-1.273 3.714 1.338.104 2.715-.688 3.559-1.701"/></svg></span><span class="li-main"><span class="li-name">macOS Sonoma compatibility</span><span class="li-cat">macOS 14 · wider Intel support than Sequoia</span></span></button><a class="li-dl" href="https://support.apple.com/en-gb/105113" target="_blank" rel="noopener" aria-label="Check macOS Sonoma compatibility on Apple's site (opens in a new tab)">Apple</a></div>
-          <div class="linux-item"><button type="button" class="li-pick" aria-label="Check macOS Ventura compatibility on Apple's site"><span class="li-logo" style="--logo-bg:#111827" aria-hidden="true"><svg width="17" height="17" viewBox="0 0 24 24" fill="#fff"><path d="M12.152 6.896c-.948 0-2.415-1.078-3.96-1.04-2.04.027-3.91 1.183-4.961 3.014-2.117 3.675-.546 9.103 1.519 12.09 1.013 1.454 2.208 3.09 3.792 3.03 1.52-.065 2.09-.987 3.935-.987 1.831 0 2.35.987 3.96.948 1.637-.026 2.676-1.48 3.676-2.948 1.156-1.688 1.636-2.47 1.66-2.537-.039-.016-3.182-1.221-3.22-4.857-.026-3.04 2.48-4.494 2.597-4.559-1.429-2.09-3.623-2.324-4.39-2.376-2-.156-3.675 1.09-4.61 1.09zM15.53 3.83c.843-1.012 1.4-2.427 1.245-3.83-1.207.052-2.662.805-3.532 1.818-.78.896-1.454 2.338-1.273 3.714 1.338.104 2.715-.688 3.559-1.701"/></svg></span><span class="li-main"><span class="li-name">macOS Ventura compatibility</span><span class="li-cat">macOS 13 · older hardware, fewer security updates</span></span></button><a class="li-dl" href="https://support.apple.com/en-gb/102861" target="_blank" rel="noopener" aria-label="Check macOS Ventura compatibility on Apple's site (opens in a new tab)">Apple</a></div>
+          <div class="linux-item" data-hack-os="macOS Sequoia 15 (Hackintosh)"><button type="button" class="li-pick" aria-label="Add macOS Sequoia 15 (Hackintosh) to your build — check macOS Sequoia compatibility on Apple's site"><span class="li-logo" style="--logo-bg:#111827" aria-hidden="true"><svg width="17" height="17" viewBox="0 0 24 24" fill="#fff"><path d="M12.152 6.896c-.948 0-2.415-1.078-3.96-1.04-2.04.027-3.91 1.183-4.961 3.014-2.117 3.675-.546 9.103 1.519 12.09 1.013 1.454 2.208 3.09 3.792 3.03 1.52-.065 2.09-.987 3.935-.987 1.831 0 2.35.987 3.96.948 1.637-.026 2.676-1.48 3.676-2.948 1.156-1.688 1.636-2.47 1.66-2.537-.039-.016-3.182-1.221-3.22-4.857-.026-3.04 2.48-4.494 2.597-4.559-1.429-2.09-3.623-2.324-4.39-2.376-2-.156-3.675 1.09-4.61 1.09zM15.53 3.83c.843-1.012 1.4-2.427 1.245-3.83-1.207.052-2.662.805-3.532 1.818-.78.896-1.454 2.338-1.273 3.714 1.338.104 2.715-.688 3.559-1.701"/></svg></span><span class="li-main"><span class="li-name">macOS Sequoia compatibility</span><span class="li-cat">macOS 15 · newer Intel-era hardware; check Apple's supported list</span></span></button><a class="li-dl" href="https://support.apple.com/en-gb/120282" target="_blank" rel="noopener" aria-label="Check macOS Sequoia compatibility on Apple's site (opens in a new tab)">Apple</a></div>
+          <div class="linux-item" data-hack-os="macOS Sonoma 14 (Hackintosh)"><button type="button" class="li-pick" aria-label="Add macOS Sonoma 14 (Hackintosh) to your build — check macOS Sonoma compatibility on Apple's site"><span class="li-logo" style="--logo-bg:#111827" aria-hidden="true"><svg width="17" height="17" viewBox="0 0 24 24" fill="#fff"><path d="M12.152 6.896c-.948 0-2.415-1.078-3.96-1.04-2.04.027-3.91 1.183-4.961 3.014-2.117 3.675-.546 9.103 1.519 12.09 1.013 1.454 2.208 3.09 3.792 3.03 1.52-.065 2.09-.987 3.935-.987 1.831 0 2.35.987 3.96.948 1.637-.026 2.676-1.48 3.676-2.948 1.156-1.688 1.636-2.47 1.66-2.537-.039-.016-3.182-1.221-3.22-4.857-.026-3.04 2.48-4.494 2.597-4.559-1.429-2.09-3.623-2.324-4.39-2.376-2-.156-3.675 1.09-4.61 1.09zM15.53 3.83c.843-1.012 1.4-2.427 1.245-3.83-1.207.052-2.662.805-3.532 1.818-.78.896-1.454 2.338-1.273 3.714 1.338.104 2.715-.688 3.559-1.701"/></svg></span><span class="li-main"><span class="li-name">macOS Sonoma compatibility</span><span class="li-cat">macOS 14 · wider Intel support than Sequoia</span></span></button><a class="li-dl" href="https://support.apple.com/en-gb/105113" target="_blank" rel="noopener" aria-label="Check macOS Sonoma compatibility on Apple's site (opens in a new tab)">Apple</a></div>
+          <div class="linux-item" data-hack-os="macOS Ventura 13 (Hackintosh)"><button type="button" class="li-pick" aria-label="Add macOS Ventura 13 (Hackintosh) to your build — check macOS Ventura compatibility on Apple's site"><span class="li-logo" style="--logo-bg:#111827" aria-hidden="true"><svg width="17" height="17" viewBox="0 0 24 24" fill="#fff"><path d="M12.152 6.896c-.948 0-2.415-1.078-3.96-1.04-2.04.027-3.91 1.183-4.961 3.014-2.117 3.675-.546 9.103 1.519 12.09 1.013 1.454 2.208 3.09 3.792 3.03 1.52-.065 2.09-.987 3.935-.987 1.831 0 2.35.987 3.96.948 1.637-.026 2.676-1.48 3.676-2.948 1.156-1.688 1.636-2.47 1.66-2.537-.039-.016-3.182-1.221-3.22-4.857-.026-3.04 2.48-4.494 2.597-4.559-1.429-2.09-3.623-2.324-4.39-2.376-2-.156-3.675 1.09-4.61 1.09zM15.53 3.83c.843-1.012 1.4-2.427 1.245-3.83-1.207.052-2.662.805-3.532 1.818-.78.896-1.454 2.338-1.273 3.714 1.338.104 2.715-.688 3.559-1.701"/></svg></span><span class="li-main"><span class="li-name">macOS Ventura compatibility</span><span class="li-cat">macOS 13 · older hardware, fewer security updates</span></span></button><a class="li-dl" href="https://support.apple.com/en-gb/102861" target="_blank" rel="noopener" aria-label="Check macOS Ventura compatibility on Apple's site (opens in a new tab)">Apple</a></div>
           <div class="linux-item"><button type="button" class="li-pick" aria-label="Check Hackintosh hardware compatibility in the Dortania guide"><span class="li-logo" style="--logo-bg:#111827" aria-hidden="true"><svg width="17" height="17" viewBox="0 0 24 24" fill="#fff"><path d="M12.152 6.896c-.948 0-2.415-1.078-3.96-1.04-2.04.027-3.91 1.183-4.961 3.014-2.117 3.675-.546 9.103 1.519 12.09 1.013 1.454 2.208 3.09 3.792 3.03 1.52-.065 2.09-.987 3.935-.987 1.831 0 2.35.987 3.96.948 1.637-.026 2.676-1.48 3.676-2.948 1.156-1.688 1.636-2.47 1.66-2.537-.039-.016-3.182-1.221-3.22-4.857-.026-3.04 2.48-4.494 2.597-4.559-1.429-2.09-3.623-2.324-4.39-2.376-2-.156-3.675 1.09-4.61 1.09zM15.53 3.83c.843-1.012 1.4-2.427 1.245-3.83-1.207.052-2.662.805-3.532 1.818-.78.896-1.454 2.338-1.273 3.714 1.338.104 2.715-.688 3.559-1.701"/></svg></span><span class="li-main"><span class="li-name">Hardware compatibility check</span><span class="li-cat">Check CPU, GPU, Wi-Fi, audio and storage before you buy — some parts simply won't work</span></span></button><a class="li-dl" href="https://dortania.github.io/OpenCore-Install-Guide/" target="_blank" rel="noopener" aria-label="Check Hackintosh hardware compatibility in the Dortania guide (opens in a new tab)">Check</a></div>
           <div class="linux-item"><button type="button" class="li-pick" aria-label="Book Hackintosh help with I.T Repair All"><span class="li-logo" style="--logo-bg:#111827" aria-hidden="true"><svg width="17" height="17" viewBox="0 0 24 24" fill="#fff"><path d="M12.152 6.896c-.948 0-2.415-1.078-3.96-1.04-2.04.027-3.91 1.183-4.961 3.014-2.117 3.675-.546 9.103 1.519 12.09 1.013 1.454 2.208 3.09 3.792 3.03 1.52-.065 2.09-.987 3.935-.987 1.831 0 2.35.987 3.96.948 1.637-.026 2.676-1.48 3.676-2.948 1.156-1.688 1.636-2.47 1.66-2.537-.039-.016-3.182-1.221-3.22-4.857-.026-3.04 2.48-4.494 2.597-4.559-1.429-2.09-3.623-2.324-4.39-2.376-2-.156-3.675 1.09-4.61 1.09zM15.53 3.83c.843-1.012 1.4-2.427 1.245-3.83-1.207.052-2.662.805-3.532 1.818-.78.896-1.454 2.338-1.273 3.714 1.338.104 2.715-.688 3.559-1.701"/></svg></span><span class="li-main"><span class="li-name">Book Hackintosh help</span><span class="li-cat">Send Paul your parts list and we'll check compatibility and help with setup in Renfrew</span></span></button><a class="li-dl" href="https://www.itrepairall.co.uk/book-online" target="_blank" rel="noopener" aria-label="Book Hackintosh help with I.T Repair All (opens in a new tab)">Book</a></div>
         </div>
@@ -552,7 +603,7 @@
         <li>Compatibility checked live</li>
         <li>Photo for every part</li>
         <li>Buy links to UK retailers</li>
-        <li>Windows, free Linux, ChromeOS or Android</li>
+        <li>Windows, Linux, Hackintosh or Google OS — your choice</li>
         <li>12-month warranty</li>
       </ul>
     </div>
@@ -585,7 +636,9 @@
   <!-- Builder -->
   <section id="builder" aria-labelledby="builder-h">
     <h2 id="builder-h">Build your own</h2>
-    <p class="section-sub">Tap a part to choose it. Parts that clash with what you've already picked are flagged, just like the big PC part-picker sites. Every part has <strong>Buy</strong> buttons that open that exact model on UK retailer sites (Scan, Overclockers UK, Ebuyer, CCL, Amazon UK, Currys, Argos) so you can check the live price and buy it yourself. The database now includes <strong>hundreds of older secondhand parts</strong> (badged “Secondhand / eBay”, with used guide prices) alongside new parts — use the <strong>All / New / Secondhand</strong> filter above the categories. Every part also has an <strong>eBay used</strong> button — an eBay UK search for that exact model, used condition, UK sellers only, sorted by price + postage (see <a href="#ebay-h"><strong>Secondhand parts on eBay</strong></a> below) — or send the whole build to Paul and we'll supply, build and warranty it. Every part shows a representative photo of that part type/series, from the same brand wherever possible (a few show a generic photo of that part type; exact appearance can vary by model — check the retailer listing). Windows licence keys in the operating system section are priced and linked from Gamers-Outlet (checked 26 December 2026), with Microsoft ISO downloads kept separate, alongside free Linux distros with official download links — or <a href="https://www.itrepairall.co.uk/?linux-distros=1" target="_blank" rel="noopener"><strong>Browse all 558 Linux distros</strong></a> in our full catalogue. Prefer to chat it through? <a href="https://discord.gg/kVcKtAXje6" target="_blank" rel="noopener"><strong>Message us on Discord (I.T Game On)</strong></a>.</p>
+    <p class="section-sub">Tap a part to choose it. Parts that clash with what you've already picked are flagged, just like the big PC part-picker sites. Every part has <strong>Buy</strong> buttons that open that exact model on UK retailer sites (Scan, Overclockers UK, Ebuyer, CCL, Amazon UK, Currys, Argos) so you can check the live price and buy it yourself. The database now includes <strong>hundreds of older secondhand parts</strong> (badged “Secondhand / eBay”, with used guide prices) alongside new parts — use the <strong>All / New / Secondhand</strong> filter above the categories. Every part also has an <strong>eBay used</strong> button — an eBay UK search for that exact model, used condition, UK sellers only, sorted by price + postage (see <a href="#ebay-h"><strong>Secondhand parts on eBay</strong></a> below) — or send the whole build to Paul and we'll supply, build and warranty it. Every part shows a representative photo of that part type/series, from the same brand wherever possible (a few show a generic photo of that part type; exact appearance can vary by model — check the retailer listing). First, tell us <strong>what OS you want to install</strong> in the step below — Windows (licence keys priced and linked from Gamers-Outlet, checked 26 December 2026, with Microsoft ISO downloads kept separate), free Linux distros, Hackintosh macOS versions, or free Google OS (ChromeOS Flex &amp; Android), all with official download links — or <a href="https://www.itrepairall.co.uk/?linux-distros=1" target="_blank" rel="noopener"><strong>Browse all 558 Linux distros</strong></a> in our full catalogue. Prefer to chat it through? <a href="https://discord.gg/kVcKtAXje6" target="_blank" rel="noopener"><strong>Message us on Discord (I.T Game On)</strong></a>.</p>
+    <!-- OS choice step: asked during the build, before the parts -->
+    <div class="card os-wizard" id="os-wizard" aria-labelledby="os-wizard-h"></div>
     <div class="builder-grid">
       <div>
         <div class="card db-strip">
@@ -629,7 +682,7 @@
           <button type="button" class="btn btn-white" id="copy-btn">Copy build summary + buy links</button>
         </div>
         <p class="copy-note" id="copy-note" role="status"></p>
-        <p class="fine">Guide prices in GBP as of 26 December 2026; secondhand prices are used-market guides only — check the actual eBay listing, seller feedback and returns before buying. Graphics card, graphics card, memory and SSD prices are moving fast just now, so treat the total as a guide and tap a Buy button for today's live retailer price. Buy buttons open a retailer search for that exact model. Paul confirms the exact price, availability and any better-value swaps before you pay anything. Part photos show the same brand and part type/series wherever possible (a few are generic part-type photos); the exact model's appearance may differ slightly. Windows licence prices are Gamers-Outlet USD prices checked 26 December 2026, shown in build totals as an approx. £ guide — the final £ at Gamers-Outlet checkout may differ with currency conversion. Linux distros are free to download from their official sites — we can install one for you or set it up as a dual-boot alongside Windows. <a href="https://www.itrepairall.co.uk/?linux-distros=1" target="_blank" rel="noopener"><strong>Browse all 558 Linux distros</strong></a> in our full catalogue.</p>
+        <p class="fine">Guide prices in GBP as of 26 December 2026; secondhand prices are used-market guides only — check the actual eBay listing, seller feedback and returns before buying. Graphics card, graphics card, memory and SSD prices are moving fast just now, so treat the total as a guide and tap a Buy button for today's live retailer price. Buy buttons open a retailer search for that exact model. Paul confirms the exact price, availability and any better-value swaps before you pay anything. Part photos show the same brand and part type/series wherever possible (a few are generic part-type photos); the exact model's appearance may differ slightly. Windows licence prices are Gamers-Outlet USD prices checked 26 December 2026, shown in build totals as an approx. £ guide — the final £ at Gamers-Outlet checkout may differ with currency conversion. Linux and Google OS (ChromeOS Flex/Android) are free to download from their official sites — we can install one for you or set it up as a dual-boot alongside Windows. Hackintosh adds £0 (no licence key to buy) but is unsupported by Apple and needs a compatibility check first. <a href="https://www.itrepairall.co.uk/?linux-distros=1" target="_blank" rel="noopener"><strong>Browse all 558 Linux distros</strong></a> in our full catalogue.</p>
       </aside>
     </div>
   </section>
@@ -718,7 +771,7 @@
     { id: "keyboard", label: "Keyboard", short: "Keyboard", choose: "Add a keyboard (optional)" },
     { id: "mouse", label: "Mouse", short: "Mouse", choose: "Add a mouse (optional)" },
     { id: "headset", label: "Headset", short: "Headset", choose: "Add a headset (optional)" },
-    { id: "os", label: "Operating system — Windows, Linux, Chrome & Android", short: "Windows / Linux / Chrome / Android", choose: "Add Windows, Linux, ChromeOS or Android (optional)" }
+    { id: "os", label: "Operating system — Windows, Linux, Hackintosh & Google OS", short: "Operating system", choose: "What OS do you want to install? Choose above ↑" }
   ];
   var CORE = CATS.filter(function (c) { return c.core; });
 
@@ -1212,6 +1265,24 @@
     ["Bazzite Linux (gaming)","SteamOS-style gaming, console-like on a desktop · free · we can install it for you",0,"https://bazzite.gg/#image-picker","linux"],
     ["SteamOS / HoloISO Linux","Valve's Steam Deck OS — officially for Steam Deck and supported handhelds; HoloISO is the community PC build, ask us first · free",0,"https://store.steampowered.com/steamos/","linux"],
     ["Kali Linux","Security and penetration-testing distro — for learning ethical hacking · free · we can install it for you",0,"https://www.kali.org/get-kali/","linux"],
+    ["MX Linux","Lightweight and stable, great on older PCs · free · we can install or dual-boot it for you",0,"https://mxlinux.org/download-links/","linux"],
+    ["CachyOS Linux","Arch-based and tuned for speed and gaming · free · we can install it for you",0,"https://cachyos.org/download","linux"],
+    ["Garuda Linux","Arch-based gaming distro with a striking desktop · free · we can install it for you",0,"https://garudalinux.org/editions","linux"],
+    ["EndeavourOS Linux","Friendly Arch with a simple installer · free · we can install or dual-boot it for you",0,"https://endeavouros.com/","linux"],
+    ["Linux Lite","Simple, familiar and light on older hardware · free · we can install or dual-boot it for you",0,"https://www.linuxliteos.com/download.php","linux"],
+    ["Winux Linux","Windows-like layout for switchers · free edition · we can install or dual-boot it for you",0,"https://www.winux.is/download/","linux"],
+    ["Deepin Linux","Polished, Mac-like desktop · free · we can install it for you",0,"https://www.deepin.org/en/download/","linux"],
+    ["NixOS Linux","Declarative, reproducible system for power users · free · we can install it for you",0,"https://nixos.org/download/#nixos-iso","linux"],
+    ["Rocky Linux","Enterprise-grade stability for workstations and servers · free · we can install it for you",0,"https://rockylinux.org/download","linux"],
+    ["Raspberry Pi OS Linux","Official OS for Raspberry Pi boards (not a normal PC install) · free · ask Paul if you're building around a Pi",0,"https://www.raspberrypi.com/software/operating-systems/","linux"],
+    ["Tails Linux","Privacy-focused live system that leaves no trace · free · usually run from USB — we can set it up for you",0,"https://tails.net/install/download/","linux"],
+    ["Qubes OS Linux","Security by isolation — apps in separate virtual machines · free · needs capable hardware, ask Paul first",0,"https://www.qubes-os.org/downloads/","linux"],
+    ["Parrot OS Linux","Security and privacy distro for ethical hacking and development · free · we can install it for you",0,"https://parrotsec.org/download/","linux"],
+    ["macOS Tahoe 26 (Hackintosh)","Newest macOS on PC hardware · £0 in build total (no licence key to buy) · unsupported by Apple and compatibility varies a lot by CPU/GPU/Wi-Fi — check your parts in the Dortania guide and ask Paul before choosing",0,"https://dortania.github.io/OpenCore-Install-Guide/","hackintosh"],
+    ["macOS Sequoia 15 (Hackintosh)","macOS 15 on PC hardware · £0 in build total (no licence key to buy) · newer Intel-era hardware suits it best · unsupported by Apple — check compatibility first",0,"https://support.apple.com/en-gb/120282","hackintosh"],
+    ["macOS Sonoma 14 (Hackintosh)","macOS 14 on PC hardware · £0 in build total (no licence key to buy) · wider Intel support than Sequoia · unsupported by Apple — check compatibility first",0,"https://support.apple.com/en-gb/105113","hackintosh"],
+    ["macOS Ventura 13 (Hackintosh)","macOS 13 on PC hardware · £0 in build total (no licence key to buy) · older hardware, fewer security updates · unsupported by Apple — check compatibility first",0,"https://support.apple.com/en-gb/102861","hackintosh"],
+    ["macOS Monterey 12 (Hackintosh)","macOS 12 on PC hardware · £0 in build total (no licence key to buy) · for older Intel builds, limited security updates now · unsupported by Apple — check compatibility first",0,"https://dortania.github.io/OpenCore-Install-Guide/","hackintosh"],
     ["ChromeOS Flex","Official Google ChromeOS for older PCs & Macs · free · certified models work best · web apps, no Android Play Store on Flex · we can install it for you",0,"https://support.google.com/chromeosflex/answer/11541904","chrome"],
     ["FydeOS","ChromiumOS-based with Android + Linux subsystems · free for personal use · pick the Intel/AMD build matching your CPU · we can install or dual-boot it for you",0,"https://fydeos.io/download/","chrome"],
     ["openFyde","Open-source ChromiumOS-based OS · free · mainly supported boards/SBCs and VM images — check the device list before choosing",0,"https://openfyde.io/","chrome"],
@@ -1672,6 +1743,7 @@
 
   var sel = {};            // catId -> partId
   var openCat = null;
+  var osFamilyOpen = "windows"; // which OS family is expanded in the OS step
   var compatOnly = false;
   var conditionFilter = "all"; // all | new | used
   var searchText = {};     // catId -> string
@@ -1688,6 +1760,15 @@
   }
   function chosen(cat) { return part(cat, sel[cat]); }
   function money(n) { return "£" + n.toLocaleString("en-GB"); }
+  /* OS price wording: Windows keys cost money, Linux/Google OS are free
+     downloads, Hackintosh adds £0 (no licence key to buy). */
+  function osPriceLabel(p) {
+    if (!p) return "";
+    if (p.price) return "≈" + money(p.price) + " guide";
+    if (p.osKind === "hackintosh") return "£0 in total";
+    if (p.osKind === "none") return "£0";
+    return "Free";
+  }
   function esc(s) { return String(s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;"); }
 
   function drawWatts(s) {
@@ -1760,6 +1841,8 @@
       if (/SteamOS/.test(osPart.name))
         warnings.push("SteamOS is officially for Steam Deck and supported handhelds; on a desktop we'd usually recommend Bazzite or Nobara instead, or ask Paul about HoloISO.");
     }
+    if (osPart && osPart.osKind === "hackintosh")
+      warnings.push("Hackintosh note: Apple's macOS licence is for Apple hardware, so this is unsupported by Apple and compatibility varies a lot by CPU, graphics card, Wi-Fi and motherboard — there is no guarantee this PC will run macOS well or keep working after updates. Send Paul your parts list and we'll check compatibility before you commit; a Windows or Linux dual-boot is the safe fallback.");
     if (osPart && (osPart.osKind === "chrome" || osPart.osKind === "android"))
       warnings.push("Google OS note: these are great for web, Android apps and reviving older PCs, but they won't run Windows PC games or most desktop software — for gaming keep Windows or Linux (dual-boot covers both). Check Wi-Fi, graphics and Play Store support for your exact hardware before installing; legacy Android builds get no security updates.");
     if (mobo && !mobo.wifi && cpu)
@@ -1938,6 +2021,7 @@
     if (cat === "os" && opt.osKind === "chrome") b.push("ChromeOS", "Free", "Install by us");
     if (cat === "os" && opt.osKind === "android") b.push("Android", "Free", "Install / dual-boot by us");
     if (cat === "os" && opt.osKind === "windows") b.push("Windows", "Gamers-Outlet key");
+    if (cat === "os" && opt.osKind === "hackintosh") b.push("Hackintosh", "£0 in total", "Compatibility check needed");
     return b;
   }
 
@@ -1976,8 +2060,13 @@
         buy = '<span class="buy-lbl">Free download:</span>' +
           '<a class="buy-link" href="' + opt.download + '" target="_blank" rel="noopener" aria-label="Download ' + esc(opt.name) + ' from the official site (opens in new tab)">Official download ↗</a>' +
           '<span class="buy-lbl">or we install / dual-boot it for you</span>';
+      } else if (cat === "os" && opt.osKind === "hackintosh") {
+        buy = '<span class="buy-lbl">No licence key to buy:</span>' +
+          '<a class="buy-link" href="' + opt.download + '" target="_blank" rel="noopener" aria-label="Open the guide / compatibility page for ' + esc(opt.name) + ' (opens in new tab)">Guide / compatibility ↗</a>' +
+          '<a class="buy-link alt" href="https://dortania.github.io/OpenCore-Install-Guide/" target="_blank" rel="noopener" aria-label="OpenCore Dortania Hackintosh install guide (opens in new tab)">OpenCore guide ↗</a>' +
+          '<span class="buy-lbl">ask Paul to check your parts first</span>';
       } else if (cat === "os" && opt.osKind === "windows") {
-        buy = '<span class="buy-lbl">Licence key:</span>' +
+        buy = '<span class="buy-lbl">Licence key — buy at Gamers-Outlet:</span>' +
           '<a class="buy-link" href="' + opt.download + '" target="_blank" rel="noopener" aria-label="Buy ' + esc(opt.name) + ' licence key at Gamers-Outlet (opens in new tab)">Gamers-Outlet ↗</a>' +
           (opt.iso ? '<a class="buy-link alt" href="' + opt.iso + '" target="_blank" rel="noopener" aria-label="Microsoft ISO download / support page for ' + esc(opt.name) + ' (opens in new tab)">Microsoft ISO ↗</a>' : "") +
           '<span class="buy-lbl">or we install &amp; activate it for you</span>';
@@ -1990,7 +2079,7 @@
         '<button type="button" class="opt-main" data-cat="' + cat + '" data-part="' + opt.id + '" aria-pressed="' + (sel[cat] === opt.id) + '" aria-label="' + esc(opt.name) + '">' +
         thumbHTML(cat, opt) +
         '<span class="info"><span class="name">' + esc(opt.name) + '</span><span class="spec" style="display:block">' + esc(opt.spec) + '</span><span class="badges">' + badges + "</span></span>" +
-        '<span class="right"><span class="price">' + (opt.price ? money(opt.price) : cat === "os" ? "Free" : "£0") + '</span><span class="guide">' + (cat === "os" && !opt.price ? "free download" : opt.used ? "used guide price" : "guide price") + '</span><span class="tick">✓</span></span></button>' +
+        '<span class="right"><span class="price">' + (cat === "os" ? osPriceLabel(opt) : opt.price ? money(opt.price) : "£0") + '</span><span class="guide">' + (cat === "os" && !opt.price ? (opt.osKind === "hackintosh" ? "no key to buy" : opt.osKind === "none" ? "supply your own" : "free download") : opt.used ? "used guide price" : "guide price") + '</span><span class="tick">✓</span></span></button>' +
         '<div class="buy-row">' + buy + "</div></div>";
     }).join("");
     if (!list.length) {
@@ -2006,6 +2095,10 @@
     Array.prototype.forEach.call(scope.querySelectorAll(".opt-main"), function (btn) {
       btn.addEventListener("click", function () {
         sel[btn.getAttribute("data-cat")] = btn.getAttribute("data-part");
+        if (btn.getAttribute("data-cat") === "os") {
+          var fam = osFamilyOf(part("os", sel.os));
+          if (fam) osFamilyOpen = fam;
+        }
         renderAll();
       });
     });
@@ -2020,6 +2113,155 @@
     });
   }
 
+  /* ---------- OS choice step: "What OS do you want to install?" ----------
+     Asked during the build, above the parts. Four families — Windows
+     (Gamers-Outlet licence keys), Linux distros, Hackintosh macOS
+     versions and Google OS (ChromeOS Flex / Android) — each expands to
+     its versions/distros. Picking one sets sel.os, so it lands in the
+     build total, the summary and the quote email/copy text. */
+  var OS_FAMILY_ICONS = {
+    windows: '<svg width="24" height="24" viewBox="0 0 24 24" aria-hidden="true"><g transform="skewY(-4) translate(0 1)"><rect x="2.5" y="3" width="8.6" height="8.6" fill="#38bdf8"/><rect x="12.9" y="3" width="8.6" height="8.6" fill="#2563eb"/><rect x="2.5" y="13.4" width="8.6" height="8.6" fill="#0ea5e9"/><rect x="12.9" y="13.4" width="8.6" height="8.6" fill="#1d4ed8"/></g></svg>',
+    linux: '<svg width="30" height="30" viewBox="0 0 48 48" aria-hidden="true"><ellipse cx="17" cy="43.5" rx="7" ry="3" fill="#f59e0b"/><ellipse cx="31" cy="43.5" rx="7" ry="3" fill="#f59e0b"/><ellipse cx="9.5" cy="28" rx="4.6" ry="10" fill="#111827" transform="rotate(18 9.5 28)"/><ellipse cx="38.5" cy="28" rx="4.6" ry="10" fill="#111827" transform="rotate(-18 38.5 28)"/><path d="M24 3c7.2 0 12 6.4 12 15.5 0 5.2 1.8 8.6 1.8 13.2 0 6.8-6 11.3-13.8 11.3S10.2 38.5 10.2 31.7c0-4.6 1.8-8 1.8-13.2C12 9.4 16.8 3 24 3Z" fill="#111827"/><ellipse cx="24" cy="32.5" rx="8.6" ry="10" fill="#fff"/><ellipse cx="19.4" cy="14.5" rx="3.4" ry="4.4" fill="#fff"/><ellipse cx="28.6" cy="14.5" rx="3.4" ry="4.4" fill="#fff"/><circle cx="20.1" cy="15.4" r="1.7" fill="#111827"/><circle cx="27.9" cy="15.4" r="1.7" fill="#111827"/><path d="M19.6 19.2c1.2-1.1 7.6-1.1 8.8 0-.7 2.5-2.4 3.9-4.4 3.9s-3.7-1.4-4.4-3.9Z" fill="#f59e0b"/></svg>',
+    hackintosh: '<svg width="23" height="23" viewBox="0 0 24 24" aria-hidden="true"><path d="M12.152 6.896c-.948 0-2.415-1.078-3.96-1.04-2.04.027-3.91 1.183-4.961 3.014-2.117 3.675-.546 9.103 1.519 12.09 1.013 1.454 2.208 3.09 3.792 3.03 1.52-.065 2.09-.987 3.935-.987 1.831 0 2.35.987 3.96.948 1.637-.026 2.676-1.48 3.676-2.948 1.156-1.688 1.636-2.47 1.66-2.537-.039-.016-3.182-1.221-3.22-4.857-.026-3.04 2.48-4.494 2.597-4.559-1.429-2.09-3.623-2.324-4.39-2.376-2-.156-3.675 1.09-4.61 1.09zM15.53 3.83c.843-1.012 1.4-2.427 1.245-3.83-1.207.052-2.662.805-3.532 1.818-.78.896-1.454 2.338-1.273 3.714 1.338.104 2.715-.688 3.559-1.701" fill="#111827"/></svg>',
+    google: '<svg width="27" height="27" viewBox="0 0 48 48" aria-hidden="true"><path d="M24 4a20 20 0 0 1 17.3 10H24a10 10 0 0 0-8.7 5L8.9 8.4A20 20 0 0 1 24 4Z" fill="#ea4335"/><path d="M41.3 14A20 20 0 0 1 24 44c-3.4 0-6.6-.9-9.4-2.4l6.4-11A10 10 0 0 0 24 34a10 10 0 0 0 10-10c0-1.6-.4-3.2-1.1-4.6L41.3 14Z" fill="#34a853"/><path d="M8.9 8.4 15.3 19A10 10 0 0 0 14 24c0 2.4.9 4.7 2.4 6.4L10 41.6A20 20 0 0 1 8.9 8.4Z" fill="#fbbc05"/><circle cx="24" cy="24" r="8.6" fill="#4285f4" stroke="#fff" stroke-width="2.4"/></svg>'
+  };
+  function osFamilyOf(p) {
+    if (!p) return null;
+    if (p.osKind === "windows") return "windows";
+    if (p.osKind === "linux") return "linux";
+    if (p.osKind === "hackintosh") return "hackintosh";
+    if (p.osKind === "chrome" || p.osKind === "android") return "google";
+    return null;
+  }
+  function osOptions(kind) {
+    return PARTS.os.filter(function (o) { return o.osKind === kind; });
+  }
+  function osRowHTML(opt) {
+    var badges = badgesFor("os", opt).map(function (x) { return '<span class="badge">' + esc(x) + "</span>"; }).join("");
+    var buy;
+    if (opt.osKind === "windows") {
+      buy = '<span class="buy-lbl">Where to buy:</span>' +
+        '<a class="buy-link" href="' + opt.download + '" target="_blank" rel="noopener" aria-label="Buy ' + esc(opt.name) + ' licence key at Gamers-Outlet (opens in new tab)">Buy at Gamers-Outlet ↗</a>' +
+        (opt.iso ? '<a class="buy-link alt" href="' + opt.iso + '" target="_blank" rel="noopener" aria-label="Microsoft ISO download / support page for ' + esc(opt.name) + ' (opens in new tab)">Microsoft ISO ↗</a>' : "");
+    } else if (opt.osKind === "hackintosh") {
+      buy = '<span class="buy-lbl">No key to buy:</span>' +
+        '<a class="buy-link" href="' + opt.download + '" target="_blank" rel="noopener" aria-label="Guide / compatibility page for ' + esc(opt.name) + ' (opens in new tab)">Guide / compatibility ↗</a>' +
+        '<a class="buy-link alt" href="https://dortania.github.io/OpenCore-Install-Guide/" target="_blank" rel="noopener" aria-label="OpenCore Dortania Hackintosh install guide (opens in new tab)">OpenCore guide ↗</a>';
+    } else {
+      buy = '<span class="buy-lbl">Free download:</span>' +
+        '<a class="buy-link" href="' + opt.download + '" target="_blank" rel="noopener" aria-label="Download ' + esc(opt.name) + ' from the official site (opens in new tab)">Official download ↗</a>';
+    }
+    return '<div class="osw-row' + (sel.os === opt.id ? " selected" : "") + '">' +
+      '<button type="button" class="opt-main" data-os-pick="' + opt.id + '" aria-pressed="' + (sel.os === opt.id) + '" aria-label="Install ' + esc(opt.name) + ' on this build">' +
+      thumbHTML("os", opt) +
+      '<span class="info"><span class="name">' + esc(opt.name) + '</span><span class="spec" style="display:block">' + esc(opt.spec) + '</span><span class="badges">' + badges + "</span></span>" +
+      '<span class="right"><span class="price">' + osPriceLabel(opt) + '</span><span class="guide">' +
+        (opt.osKind === "windows" ? "in build total" : opt.osKind === "hackintosh" ? "no key to buy" : "free download") +
+      '</span><span class="tick">✓</span></span></button>' +
+      '<div class="buy-row">' + buy + "</div></div>";
+  }
+  function osGroupHTML(title, list) {
+    if (!list.length) return "";
+    return '<p class="osw-group">' + esc(title) + '</p><div class="osw-rows">' + list.map(osRowHTML).join("") + "</div>";
+  }
+  function renderOsWizard() {
+    var el = document.getElementById("os-wizard");
+    if (!el) return;
+    var chosenOs = chosen("os");
+    var chosenFamily = osFamilyOf(chosenOs);
+    var linuxCount = osOptions("linux").length;
+    var families = [
+      { id: "windows", name: "Windows", desc: "Best for gaming and all PC software", price: "Windows 11 keys from <b>$4.71</b> at Gamers-Outlet" },
+      { id: "linux", name: "Linux", desc: "Free distros for gaming, everyday use and older PCs", price: "<b>Free</b> · " + linuxCount + " distros here, 558 in our catalogue" },
+      { id: "hackintosh", name: "Hackintosh", desc: "macOS on PC hardware — compatibility check first", price: "<b>£0</b> in total · no licence key to buy" },
+      { id: "google", name: "Google OS", desc: "ChromeOS Flex and Android on a PC", price: "<b>Free</b> · great for web, apps and older PCs" }
+    ];
+    var html = '<p class="osw-step">Operating system</p>' +
+      '<h3 id="os-wizard-h">What OS do you want to install?</h3>' +
+      '<p class="osw-sub">Every build needs an operating system. Pick a family, then a version or distro — we\'ll add it to your build, summary and quote email, and we can install it (or set up a dual-boot) for you in Renfrew. Windows licence keys are bought at <strong>Gamers-Outlet</strong>; Linux and Google OS are <strong>free</strong> to download.</p>' +
+      '<div class="osw-families" role="group" aria-label="Choose an operating system family">' +
+      families.map(function (f) {
+        return '<button type="button" class="osw-family' + (osFamilyOpen === f.id ? " open" : "") + (chosenFamily === f.id ? " has-choice" : "") +
+          '" data-os-family="' + f.id + '" aria-expanded="' + (osFamilyOpen === f.id) + '">' +
+          '<span class="os-badge" aria-hidden="true">' + OS_FAMILY_ICONS[f.id] + "</span>" +
+          '<span class="fam-name">' + f.name + '<span class="osw-chosen-tick" aria-hidden="true">✓</span></span>' +
+          '<span class="fam-desc">' + f.desc + "</span>" +
+          '<span class="fam-price">' + f.price + "</span></button>";
+      }).join("") + "</div>";
+
+    var noneOs = osOptions("none")[0];
+    if (noneOs) {
+      html += '<button type="button" class="osw-none' + (sel.os === noneOs.id ? " selected" : "") + '" data-os-pick="' + noneOs.id + '" aria-pressed="' + (sel.os === noneOs.id) + '">' +
+        "<span>No operating system — I'll sort it myself / decide later</span><small>£0 · we can install one later</small></button>";
+    }
+
+    if (osFamilyOpen === "windows") {
+      var win = osOptions("windows");
+      html += '<div class="osw-panel"><h4>Windows — where to buy your licence key</h4>' +
+        '<p class="osw-intro"><strong>Buy the key at Gamers-Outlet</strong> using the button on each edition — prices below are Gamers-Outlet USD prices checked 26 December 2026 (in stock when checked; switch currency to GBP at checkout, so the final £ may differ slightly from the ≈£ guide added to your build total). Digital key only, no USB/DVD: download the installer ISO free from Microsoft, then activate with the key — or we install &amp; activate it for you. <strong>OEM</strong> keys are tied to the motherboard; <strong>Retail</strong> keys can move to a new PC. Match Home/Pro to the edition you install and keep the invoice and key email safe.</p>' +
+        osGroupHTML("Windows 11 — recommended for gaming", win.filter(function (o) { return /^Windows 11/.test(o.name); })) +
+        osGroupHTML("Windows 10 — support ended Oct 2025, older-software use only", win.filter(function (o) { return /^Windows 10/.test(o.name); })) +
+        osGroupHTML("Windows Server — check core/CAL licensing, ask Paul", win.filter(function (o) { return /^Windows Server/.test(o.name); })) +
+        osGroupHTML("Legacy Windows 8.1 & 7 — unsupported, retro builds only", win.filter(function (o) { return /^Windows (8\.1|7)/.test(o.name); })) +
+        "</div>";
+    } else if (osFamilyOpen === "linux") {
+      var linux = osOptions("linux");
+      var popular = ["Ubuntu Linux", "Linux Mint", "Zorin OS Linux", "Fedora Workstation Linux", "Debian Linux", "Pop!_OS Linux", "Bazzite Linux (gaming)", "Nobara Linux", "Manjaro Linux", "CachyOS Linux", "Garuda Linux", "SteamOS / HoloISO Linux"];
+      html += '<div class="osw-panel"><h4>Linux distros — all free</h4>' +
+        '<p class="osw-intro">Download free from each distro\'s official site, or we install it / set up a Windows dual-boot for you. For gaming, <strong>Bazzite, Nobara, Pop!_OS and CachyOS</strong> are the easiest starts (most Steam games run via Proton; some anti-cheat titles need Windows). Want more choice? <a href="https://www.itrepairall.co.uk/?linux-distros=1" target="_blank" rel="noopener">Browse all 558 Linux distros →</a> then tell Paul which one you fancy.</p>' +
+        osGroupHTML("Popular & gaming distros", linux.filter(function (o) { return popular.indexOf(o.name) !== -1; })) +
+        osGroupHTML("More distros — lightweight, privacy, power-user & server", linux.filter(function (o) { return popular.indexOf(o.name) === -1; })) +
+        "</div>";
+    } else if (osFamilyOpen === "hackintosh") {
+      html += '<div class="osw-panel"><h4>Hackintosh — macOS on your PC</h4>' +
+        '<p class="osw-caution"><strong>Please note:</strong> Apple\'s macOS licence is for Apple hardware, so a Hackintosh is unsupported by Apple. Compatibility varies a lot by CPU, graphics card, Wi-Fi and motherboard — there is no guarantee any given PC will run macOS well, or keep working after updates. There is no licence key to buy (£0 in your total), but send Paul your parts list first and we\'ll check compatibility and help with setup in Renfrew. <a href="https://dortania.github.io/OpenCore-Install-Guide/" target="_blank" rel="noopener"><strong>OpenCore / Dortania install guide →</strong></a></p>' +
+        osGroupHTML("macOS versions", osOptions("hackintosh")) +
+        "</div>";
+    } else if (osFamilyOpen === "google") {
+      html += '<div class="osw-panel"><h4>Google OS — ChromeOS & Android, all free</h4>' +
+        '<p class="osw-intro">Free to download and great for web, Android apps and reviving older PCs — but they won\'t run Windows PC games or most desktop software, so for gaming keep Windows or Linux (a dual-boot covers both). ChromeOS Flex has no Play Store; FydeOS, Bliss and PrimeOS include Android app support. Legacy Android builds get no security updates — spare hardware / offline use only.</p>' +
+        osGroupHTML("ChromeOS for PCs", osOptions("chrome")) +
+        osGroupHTML("Android on a PC", osOptions("android")) +
+        "</div>";
+    }
+
+    if (chosenOs && chosenOs.osKind === "none") {
+      html += '<p class="osw-status" role="status"><span>✓ No operating system on this build — noted in your summary and quote email. We can install one later.</span></p>';
+    } else if (chosenOs) {
+      html += '<p class="osw-status" role="status"><span>✓ In your build: <strong>' + esc(chosenOs.name) + "</strong> (" + osPriceLabel(chosenOs) + ") — included in your summary and quote email.</span>" +
+        (chosenOs.osKind === "windows"
+          ? '<a href="' + chosenOs.download + '" target="_blank" rel="noopener">Buy this key at Gamers-Outlet ↗</a>'
+          : chosenOs.download
+            ? '<a href="' + chosenOs.download + '" target="_blank" rel="noopener">' + (chosenOs.osKind === "hackintosh" ? "Guide / compatibility ↗" : "Official download ↗") + "</a>"
+            : "") +
+        "</p>";
+    } else {
+      html += '<p class="osw-status empty" role="status"><span>No OS chosen yet — pick a family above, then a version or distro. Not sure? Choose “No operating system” and Paul will advise.</span></p>';
+    }
+    el.innerHTML = html;
+
+    Array.prototype.forEach.call(el.querySelectorAll("[data-os-family]"), function (btn) {
+      btn.addEventListener("click", function () {
+        var id = btn.getAttribute("data-os-family");
+        osFamilyOpen = osFamilyOpen === id ? null : id;
+        renderOsWizard();
+        var again = el.querySelector('[data-os-family="' + id + '"]');
+        if (again) { try { again.focus({ preventScroll: true }); } catch (e) { again.focus(); } }
+      });
+    });
+    Array.prototype.forEach.call(el.querySelectorAll("[data-os-pick]"), function (btn) {
+      btn.addEventListener("click", function () {
+        var id = btn.getAttribute("data-os-pick");
+        sel.os = id;
+        var fam = osFamilyOf(part("os", id));
+        if (fam) osFamilyOpen = fam;
+        renderAll();
+        var again = el.querySelector('[data-os-pick="' + id + '"]');
+        if (again) { try { again.focus({ preventScroll: true }); } catch (e) { again.focus(); } }
+      });
+    });
+  }
+
   function brandsFor(cat) {
     var seen = {}, out = [];
     PARTS[cat].forEach(function (o) { if (!seen[o.brand]) { seen[o.brand] = 1; out.push(o.brand); } });
@@ -2030,7 +2272,7 @@
     var html = "";
     CATS.forEach(function (c, idx) {
       if (idx === 0) html += '<div class="group-head"><h3>Core parts</h3><p>The 8 parts every gaming PC needs.</p></div>';
-      if (!c.core && CATS[idx - 1].core) html += '<div class="group-head"><h3>Extras</h3><p>Optional — add a monitor, keyboard, mouse, headset and Windows or Linux to complete the setup.</p></div>';
+      if (!c.core && CATS[idx - 1].core) html += '<div class="group-head"><h3>Extras</h3><p>Optional — add a monitor, keyboard, mouse and headset. Your operating system (Windows, Linux, Hackintosh or Google OS) is chosen in the step at the top of the builder, and also listed at the end here.</p></div>';
       var p = chosen(c.id);
       var open = openCat === c.id;
       var sortLabel = ["Sort: featured", "Sort: price ↑", "Sort: price ↓"][sortMode[c.id] || 0];
@@ -2044,7 +2286,7 @@
           '<span class="chosen' + (p ? "" : " empty") + '" style="display:block">' + (p ? esc(p.name) : c.choose) + "</span>" +
           (p ? '<span class="spec" style="display:block">' + esc(p.spec) + "</span>" : "") +
           "</span>" +
-          '<span class="price">' + (p ? (p.price ? money(p.price) : c.id === "os" ? "Free" : "£0") : "") + "</span>" +
+          '<span class="price">' + (p ? (c.id === "os" ? osPriceLabel(p) : p.price ? money(p.price) : "£0") : "") + "</span>" +
           '<span class="chev">→</span>' +
         "</button>" +
         '<div class="cat-body">' +
@@ -2107,11 +2349,21 @@
     var lines = ["Hi Paul,", "", "I'd like a quote for this gaming PC build from your website:", ""];
     CATS.forEach(function (c) {
       var p = chosen(c.id);
-      if (!p && !c.core) return;
-      lines.push(c.label + ": " + (p ? p.name + " (" + (p.price ? money(p.price) + (p.used ? " used guide, secondhand" : " guide") : c.id === "os" ? "Free" : "£0") + ")" : "not chosen yet — please advise"));
+      if (!p && !c.core && c.id !== "os") return;
+      if (c.id === "os" && !p) {
+        lines.push("Operating system: not chosen yet — please ask me / advise (Windows, Linux, Hackintosh or Google OS)");
+        return;
+      }
+      lines.push(c.label + ": " + (p ? p.name + " (" + (c.id === "os" ? osPriceLabel(p) : p.price ? money(p.price) + (p.used ? " used guide, secondhand" : " guide") : "£0") + ")" : "not chosen yet — please advise"));
       if (p && c.id === "os" && (p.osKind === "linux" || p.osKind === "chrome" || p.osKind === "android")) {
         lines.push("  Official download: " + p.download);
         lines.push("  Please install / dual-boot this for me if possible.");
+      } else if (p && c.id === "os" && p.osKind === "hackintosh") {
+        lines.push("  Guide / compatibility: " + p.download);
+        lines.push("  OpenCore / Dortania guide: https://dortania.github.io/OpenCore-Install-Guide/");
+        lines.push("  Please check Hackintosh compatibility with these parts before I commit.");
+      } else if (p && c.id === "os" && p.osKind === "none") {
+        lines.push("  I'll sort the operating system myself / decide later.");
       } else if (p && c.id === "os" && p.osKind === "windows") {
         lines.push("  Buy licence key at Gamers-Outlet: " + p.download);
         if (p.iso) lines.push("  Microsoft ISO download / support: " + p.iso);
@@ -2142,9 +2394,10 @@
     var n = coreCount(), x = extraCount(), iss = issues(sel), t = total(sel);
     document.getElementById("parts-count").textContent = n + " of 8 core parts chosen" + (x ? " · " + x + " extra" + (x > 1 ? "s" : "") : "");
     document.getElementById("parts-hint").textContent =
+      n === 8 && !sel.os ? "Parts complete — now tell us what OS you want to install (step above)" :
       n === 8 ? "Complete build — send it for a quote, or buy the parts direct" :
-      n === 0 ? "Pick a part to get started" :
-      "Still to choose: " + CORE.filter(function (c) { return !sel[c.id]; }).map(function (c) { return c.short; }).join(", ");
+      n === 0 ? "Pick a part to get started — and tell us what OS you want to install" :
+      "Still to choose: " + CORE.filter(function (c) { return !sel[c.id]; }).map(function (c) { return c.short; }).join(", ") + (sel.os ? "" : " · operating system");
 
     var banner = document.getElementById("compat-banner");
     if (iss.errors.length) {
@@ -2172,13 +2425,17 @@
       if (p && c.id === "os" && (p.osKind === "linux" || p.osKind === "chrome" || p.osKind === "android"))
         buy = '<span class="sum-buy"><a href="' + p.download + '" target="_blank" rel="noopener">Official download ↗</a></span>';
       else if (p && c.id === "os" && p.osKind === "windows")
-        buy = '<span class="sum-buy"><a href="' + p.download + '" target="_blank" rel="noopener">Gamers-Outlet key ↗</a>' +
+        buy = '<span class="sum-buy"><a href="' + p.download + '" target="_blank" rel="noopener">Buy key at Gamers-Outlet ↗</a>' +
           (p.iso ? '<a href="' + p.iso + '" target="_blank" rel="noopener">Microsoft ISO ↗</a>' : "") + "</span>";
+      else if (p && c.id === "os" && p.osKind === "hackintosh")
+        buy = '<span class="sum-buy"><a href="' + p.download + '" target="_blank" rel="noopener">Guide / compatibility ↗</a>' +
+          '<a href="https://dortania.github.io/OpenCore-Install-Guide/" target="_blank" rel="noopener">OpenCore guide ↗</a></span>';
       else if (p && p.price > 0)
         buy = '<span class="sum-buy">' + buyLinks(c.id, p, "", 3) + "</span>";
       rows += '<li><span class="sum-left">' + (p ? thumbHTML(c.id, p, "xs") : "") +
-        '<span class="k">' + c.short + '</span></span><span class="v' + (p ? "" : c.core ? " missing" : " optional") + '">' +
-        (p ? esc(p.name) + "<small>" + (p.price ? money(p.price) + (p.used ? " used guide · secondhand" : " guide") : c.id === "os" ? "Free" : "£0") + "</small>" + buy
+        '<span class="k">' + c.short + '</span></span><span class="v' + (p ? "" : c.core || c.id === "os" ? " missing" : " optional") + '">' +
+        (p ? esc(p.name) + "<small>" + (c.id === "os" ? osPriceLabel(p) : p.price ? money(p.price) + (p.used ? " used guide · secondhand" : " guide") : "£0") + "</small>" + buy
+           : c.id === "os" ? '<a href="#os-wizard">What OS do you want? Choose ↑</a>'
            : c.core ? "Not chosen" : "Optional") + "</span></li>";
     });
     document.getElementById("sum-rows").innerHTML = rows;
@@ -2229,6 +2486,7 @@
   function renderAll() {
     renderPresets();
     renderUsedBuilds();
+    renderOsWizard();
     renderCats();
     renderSummary();
   }
@@ -2330,9 +2588,10 @@
       setLinuxOpen(false);
       if (found) {
         sel.os = found.id;
+        osFamilyOpen = osFamilyOf(found) || osFamilyOpen;
         openCat = "os";
         renderAll();
-        var el = document.getElementById("cat-os");
+        var el = document.getElementById("os-wizard");
         if (el) el.scrollIntoView({ behavior: "smooth", block: "start" });
       } else {
         var dl = item.querySelector(".li-dl");
@@ -2380,9 +2639,10 @@
       setWindowsOpen(false);
       if (found) {
         sel.os = found.id;
+        osFamilyOpen = osFamilyOf(found) || osFamilyOpen;
         openCat = "os";
         renderAll();
-        var el = document.getElementById("cat-os");
+        var el = document.getElementById("os-wizard");
         if (el) el.scrollIntoView({ behavior: "smooth", block: "start" });
       } else {
         var dl = item.querySelector(".li-dl");
@@ -2401,10 +2661,11 @@
       var found = PARTS.os.filter(function (o) { return o.name === name; })[0];
       if (!found) return;
       sel.os = found.id;
+      osFamilyOpen = osFamilyOf(found) || osFamilyOpen;
       openCat = "os";
       setLinuxOpen(false);
       renderAll();
-      var el = document.getElementById("cat-os");
+      var el = document.getElementById("os-wizard");
       if (el) el.scrollIntoView({ behavior: "smooth", block: "start" });
     }
     item.addEventListener("click", pick);
@@ -2437,8 +2698,19 @@
   Array.prototype.forEach.call(hackMenu.querySelectorAll(".linux-item"), function (item) {
     function pick(e) {
       if (e.target.closest && e.target.closest("a")) return; /* direct link */
-      var dl = item.querySelector(".li-dl");
+      var name = item.getAttribute("data-hack-os");
+      var found = name && PARTS.os.filter(function (o) { return o.name === name; })[0];
       setHackOpen(false);
+      if (found) {
+        sel.os = found.id;
+        osFamilyOpen = "hackintosh";
+        openCat = "os";
+        renderAll();
+        var el = document.getElementById("os-wizard");
+        if (el) el.scrollIntoView({ behavior: "smooth", block: "start" });
+        return;
+      }
+      var dl = item.querySelector(".li-dl");
       if (dl) window.open(dl.href, "_blank", "noopener");
     }
     item.addEventListener("click", pick);
@@ -2478,9 +2750,10 @@
       setChromeOpen(false);
       if (found) {
         sel.os = found.id;
+        osFamilyOpen = osFamilyOf(found) || osFamilyOpen;
         openCat = "os";
         renderAll();
-        var el = document.getElementById("cat-os");
+        var el = document.getElementById("os-wizard");
         if (el) el.scrollIntoView({ behavior: "smooth", block: "start" });
       } else {
         var dl = item.querySelector(".li-dl");
