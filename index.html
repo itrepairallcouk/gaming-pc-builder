@@ -152,6 +152,28 @@
   .os-wizard .osw-step { font-size: 12.5px; font-weight: 800; letter-spacing: .06em; text-transform: uppercase; color: #0e7a3d; margin: 0 0 4px; }
   .os-wizard h3 { font-size: clamp(22px, 4vw, 28px); letter-spacing: -.015em; margin: 0 0 6px; font-weight: 800; }
   .os-wizard .osw-sub { color: #54655f; font-size: 15px; line-height: 1.5; margin: 0 0 16px; max-width: 62em; }
+  /* Collapsed by default: the whole OS / Windows keys & downloads step
+     is one drop-down bar until tapped. */
+  .osw-drop { width: 100%; display: flex; align-items: center; gap: 14px; text-align: left; background: #f7faf8; border: 2.5px solid #d7e2dd; border-radius: 20px; padding: 14px 16px; transition: border-color .14s ease, background .14s ease; }
+  .osw-drop:hover { background: #fff; border-color: #0b100e; }
+  .osw-drop:active { transform: scale(.995); }
+  .os-wizard.open .osw-drop { background: #fff; border-color: #0b100e; margin-bottom: 18px; }
+  .osw-drop .os-badge { width: 48px; height: 48px; background: radial-gradient(circle at 35% 30%, #fff, #eff6ff 72%); box-shadow: inset 0 0 0 1.5px #bfdbfe, 0 2px 6px rgba(29,78,216,.16); }
+  .osw-drop-main { flex: 1; min-width: 0; }
+  .osw-drop-label { display: block; font-size: 12.5px; font-weight: 800; letter-spacing: .06em; text-transform: uppercase; color: #0e7a3d; margin-bottom: 2px; }
+  .osw-drop-title { display: block; font-size: clamp(19px, 3.4vw, 24px); font-weight: 800; letter-spacing: -.015em; line-height: 1.15; }
+  .osw-drop-sub { display: block; color: #54655f; font-size: 14px; line-height: 1.45; margin-top: 3px; }
+  .osw-drop-sub strong { color: #0b5c2e; }
+  .osw-drop-chev { width: 38px; height: 38px; border-radius: 50%; background: #0b100e; color: #fff; display: grid; place-items: center; flex: none; transition: transform .18s ease; }
+  .os-wizard.open .osw-drop-chev { transform: rotate(180deg); }
+  @media (max-width: 560px) {
+    .osw-drop { gap: 10px; padding: 12px; border-radius: 16px; }
+    .osw-drop .os-badge { width: 40px; height: 40px; }
+    .osw-drop .os-badge svg { max-width: 22px; max-height: 22px; }
+    .osw-drop-title { font-size: 18px; }
+    .osw-drop-sub { font-size: 13.5px; }
+    .osw-drop-chev { width: 32px; height: 32px; }
+  }
   .osw-families { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
   .osw-family { text-align: left; background: #f7faf8; border: 2.5px solid #d7e2dd; border-radius: 20px; padding: 14px; display: flex; flex-direction: column; gap: 8px; min-height: 118px; transition: border-color .14s ease, background .14s ease, transform .14s ease; }
   .osw-family:hover { background: #fff; transform: translateY(-1px); }
@@ -723,7 +745,7 @@
   <!-- Builder -->
   <section id="builder" aria-labelledby="builder-h">
     <h2 id="builder-h">Build your own</h2>
-    <p class="section-sub">Tap a part to choose it. Parts that clash with what you've already picked are flagged, just like the big PC part-picker sites. Every part has <strong>Buy</strong> buttons that open that exact model on UK retailer sites (Scan, Overclockers UK, Ebuyer, CCL, Amazon UK, Currys, Argos) so you can check the live price and buy it yourself. The database now includes <strong>hundreds of older secondhand parts</strong> (badged “Secondhand / eBay”, with used guide prices) alongside new parts — use the <strong>All / New / Secondhand</strong> filter above the categories. Every part also has an <strong>eBay used</strong> button — an eBay UK search for that exact model, used condition, UK sellers only, sorted by price + postage (see <a href="#ebay-h"><strong>Secondhand parts on eBay</strong></a> below) — or send the whole build to Paul and we'll supply, build and warranty it. Every part shows a representative photo of that part type/series, from the same brand wherever possible (a few show a generic photo of that part type; exact appearance can vary by model — check the retailer listing). First, tell us <strong>what OS you want to install</strong> in the step below — Windows (licence keys priced and linked from Gamers-Outlet, checked 26 December 2026, with Microsoft ISO downloads kept separate), free Linux distros, Hackintosh macOS versions, or free Google OS (ChromeOS Flex &amp; Android), all with official download links — or <a href="https://www.itrepairall.co.uk/?linux-distros=1" target="_blank" rel="noopener"><strong>Browse all 558 Linux distros</strong></a> in our full catalogue. Prefer to chat it through? <a href="https://discord.gg/kVcKtAXje6" target="_blank" rel="noopener"><strong>Message us on Discord (I.T Game On)</strong></a>.</p>
+    <p class="section-sub">Tap a part to choose it. Parts that clash with what you've already picked are flagged, just like the big PC part-picker sites. Every part has <strong>Buy</strong> buttons that open that exact model on UK retailer sites (Scan, Overclockers UK, Ebuyer, CCL, Amazon UK, Currys, Argos) so you can check the live price and buy it yourself. The database now includes <strong>hundreds of older secondhand parts</strong> (badged “Secondhand / eBay”, with used guide prices) alongside new parts — use the <strong>All / New / Secondhand</strong> filter above the categories. Every part also has an <strong>eBay used</strong> button — an eBay UK search for that exact model, used condition, UK sellers only, sorted by price + postage (see <a href="#ebay-h"><strong>Secondhand parts on eBay</strong></a> below) — or send the whole build to Paul and we'll supply, build and warranty it. Every part shows a representative photo of that part type/series, from the same brand wherever possible (a few show a generic photo of that part type; exact appearance can vary by model — check the retailer listing). First, tell us <strong>what OS you want to install</strong> in the drop-down below — Windows (licence keys priced and linked from Gamers-Outlet, checked 26 December 2026, with Microsoft ISO downloads kept separate), free Linux distros, Hackintosh macOS versions, or free Google OS (ChromeOS Flex &amp; Android), all with official download links — or <a href="https://www.itrepairall.co.uk/?linux-distros=1" target="_blank" rel="noopener"><strong>Browse all 558 Linux distros</strong></a> in our full catalogue. Prefer to chat it through? <a href="https://discord.gg/kVcKtAXje6" target="_blank" rel="noopener"><strong>Message us on Discord (I.T Game On)</strong></a>.</p>
     <!-- OS choice step: asked during the build, before the parts -->
     <div class="card os-wizard" id="os-wizard" aria-labelledby="os-wizard-h"></div>
     <div class="builder-grid">
@@ -1967,7 +1989,8 @@
 
   var sel = {};            // catId -> partId
   var openCat = null;
-  var osFamilyOpen = "windows"; // which OS family is expanded in the OS step
+  var osWizardOpen = false; // OS / keys & downloads step starts shrunk to a drop-down bar
+  var osFamilyOpen = null; // which OS family is expanded once the drop-down is opened
   var compatOnly = false;
   var conditionFilter = "all"; // all | new | used
   var searchText = {};     // catId -> string
@@ -2400,8 +2423,19 @@
       { id: "hackintosh", name: "Hackintosh", desc: "macOS on PC hardware — compatibility check first", price: "<b>£0</b> in total · no licence key to buy" },
       { id: "google", name: "Google OS", desc: "ChromeOS Flex and Android on a PC", price: "<b>Free</b> · great for web, apps and older PCs" }
     ];
-    var html = '<p class="osw-step">Operating system</p>' +
-      '<h3 id="os-wizard-h">What OS do you want to install?</h3>' +
+    var dropSub = chosenOs && chosenOs.osKind === "none"
+      ? "✓ <strong>No operating system</strong> on this build — tap to change."
+      : chosenOs
+        ? "✓ In your build: <strong>" + esc(chosenOs.name) + "</strong> (" + osPriceLabel(chosenOs) + ") — tap to change, buy the key or download."
+        : "Windows OS licence keys &amp; ISO downloads, free Linux &amp; Google OS, Hackintosh — tap to choose.";
+    var html = '<button type="button" class="osw-drop" data-os-drop aria-expanded="' + osWizardOpen + '" aria-controls="osw-body">' +
+      '<span class="os-badge" aria-hidden="true">' + OS_FAMILY_ICONS.windows + "</span>" +
+      '<span class="osw-drop-main"><span class="osw-drop-label">Operating system · keys &amp; downloads</span>' +
+      '<span class="osw-drop-title" id="os-wizard-h">What OS do you want to install?</span>' +
+      '<span class="osw-drop-sub">' + dropSub + "</span></span>" +
+      '<span class="osw-drop-chev" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="m5 9 7 7 7-7"/></svg></span></button>';
+    if (osWizardOpen) {
+    html += '<div id="osw-body">' +
       '<p class="osw-sub">Every build needs an operating system. Pick a family, then a version or distro — we\'ll add it to your build, summary and quote email, and we can install it (or set up a dual-boot) for you in Renfrew. Windows licence keys are bought at <strong>Gamers-Outlet</strong>; Linux and Google OS are <strong>free</strong> to download.</p>' +
       '<div class="osw-families" role="group" aria-label="Choose an operating system family">' +
       families.map(function (f) {
@@ -2462,8 +2496,20 @@
     } else {
       html += '<p class="osw-status empty" role="status"><span>No OS chosen yet — pick a family above, then a version or distro. Not sure? Choose “No operating system” and Paul will advise.</span></p>';
     }
+    html += "</div>";
+    }
+    el.classList.toggle("open", osWizardOpen);
     el.innerHTML = html;
 
+    var dropBtn = el.querySelector("[data-os-drop]");
+    if (dropBtn) {
+      dropBtn.addEventListener("click", function () {
+        osWizardOpen = !osWizardOpen;
+        renderOsWizard();
+        var again = el.querySelector("[data-os-drop]");
+        if (again) { try { again.focus({ preventScroll: true }); } catch (e) { again.focus(); } }
+      });
+    }
     Array.prototype.forEach.call(el.querySelectorAll("[data-os-family]"), function (btn) {
       btn.addEventListener("click", function () {
         var id = btn.getAttribute("data-os-family");
@@ -2988,6 +3034,15 @@
     item.addEventListener("keydown", function (e) {
       if (e.key === "Enter" || e.key === " ") { e.preventDefault(); pick(e); }
     });
+  });
+
+  /* "Choose your OS" links (e.g. in the summary) open the OS drop-down. */
+  document.addEventListener("click", function (e) {
+    var link = e.target.closest && e.target.closest('a[href="#os-wizard"]');
+    if (link && !osWizardOpen) {
+      osWizardOpen = true;
+      renderOsWizard();
+    }
   });
 
   /* Start with the mid preset loaded so the checker and total are live. */
