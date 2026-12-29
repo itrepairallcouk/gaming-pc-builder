@@ -494,6 +494,7 @@
   .addons h3 { margin: 0 0 4px; font-size: 18px; letter-spacing: -.01em; }
   .addons .addons-sub { color: #54655f; font-size: 13.5px; line-height: 1.45; margin: 0 0 10px; }
   .addons .addons-sub a { font-weight: 800; color: #0b5c2e; }
+  .addons-count { color: #54655f; font-size: 13px; margin: 0 2px 4px; }
   .addon-tools { display: flex; gap: 8px; margin-bottom: 10px; }
   .addon-tools input[type="search"] { flex: 1; border: 2px solid #d7e2dd; border-radius: 999px; padding: 9px 16px; font-size: 15px; background: #f7faf8; min-width: 0; }
   .addon-list { display: grid; gap: 8px; }
@@ -1912,7 +1913,7 @@
   function thumbHTML(cat, p, cls) {
     if (cat === "os") return osLogoHTML(p.name, "part-thumb os-thumb" + (cls ? " " + cls : ""));
     var initial = esc(p.name.replace(/^(AMD|Intel|NVIDIA|ASUS|MSI|Gigabyte|ASRock|LG|WD)\s+/i, "").charAt(0).toUpperCase());
-    var src = p.shop && p.image ? p.image : ("assets/parts/" + partImageKey(cat, p) + ".webp");
+    var src = p.shop ? (p.image || "") : ("assets/parts/" + partImageKey(cat, p) + ".webp");
     return '<span class="part-thumb' + (cls ? " " + cls : "") + '">' +
       '<span class="thumb-fallback" aria-hidden="true">' + (ICONS[cat] || ICONS.gpu) + "<span>" + initial + "</span></span>" +
       (src ? '<img src="' + esc(src) + '" alt="' + esc(p.name) + '" loading="lazy" decoding="async" width="360" height="360" />' : "") +
@@ -1921,7 +1922,15 @@
   /* If a photo ever fails, the icon + initial tile behind it shows instead. */
   document.addEventListener("error", function (e) {
     var t = e.target;
-    if (t && t.tagName === "IMG" && t.parentNode && /part-thumb/.test(t.parentNode.className)) t.remove();
+    if (!t || t.tagName !== "IMG" || !t.parentNode) return;
+    if (/part-thumb/.test(t.parentNode.className)) t.remove();
+    else if (/addon/.test(t.parentNode.className)) {
+      var ph = document.createElement("span");
+      ph.className = "addon-ph";
+      ph.setAttribute("aria-hidden", "true");
+      ph.textContent = "•";
+      t.parentNode.replaceChild(ph, t);
+    }
   }, true);
 
   /* ---------- Buy links: retailer search for the exact model ---------- */
@@ -2885,6 +2894,7 @@
   if (addonSearchEl) {
     addonSearchEl.addEventListener("input", function () {
       addonSearch = addonSearchEl.value;
+      addonShown = ADDON_PAGE;
       renderAddons();
     });
   }
@@ -3160,6 +3170,8 @@
   var stockLoaded = false;
   var stockAddons = [];
   var addonSearch = "";
+  var addonShown = 12;
+  var ADDON_PAGE = 12;
   var SLOT_CATS = { cpu:1, cooler:1, motherboard:1, ram:1, storage:1, gpu:1, psu:1, case:1, monitor:1 };
 
   function addonTotal() {
@@ -3228,11 +3240,12 @@
       return;
     }
     var selected = sel.addons || [];
-    list.innerHTML = shown.map(function (p) {
+    var page = shown.slice(0, addonShown);
+    list.innerHTML = '<p class="addons-count">Showing ' + page.length + " of " + shown.length + " add-ons we stock</p>" + page.map(function (p) {
       var on = selected.indexOf(p.sku) !== -1;
       var img = p.image
         ? '<img src="' + esc(p.image) + '" alt="" loading="lazy" decoding="async" width="56" height="56" />'
-        : '<span class="addon-ph" aria-hidden="true">+</span>';
+        : '<span class="addon-ph" aria-hidden="true">•</span>';
       return '<div class="addon' + (on ? " selected" : "") + '">' + img +
         '<div><div class="an">' + esc(p.name) + '</div><div class="as">In stock at I.T Repair All · ' + esc(p.partType || p.slot) +
         (p.condition ? " · " + esc(p.condition) : "") + "</div></div>" +
@@ -3241,6 +3254,16 @@
         '<a class="buy-link shop" href="' + esc(p.url) + '" target="_blank" rel="noopener">Buy from our shop ↗</a>' +
         "</div></div></div>";
     }).join("");
+    if (shown.length > addonShown) {
+      list.innerHTML += '<button type="button" class="show-more" id="addon-more">Show more add-ons (' + (shown.length - addonShown) + " left)</button>";
+    }
+    var more = document.getElementById("addon-more");
+    if (more) {
+      more.addEventListener("click", function () {
+        addonShown += ADDON_PAGE;
+        renderAddons();
+      });
+    }
     Array.prototype.forEach.call(list.querySelectorAll("[data-addon]"), function (btn) {
       btn.addEventListener("click", function () {
         var sku = btn.getAttribute("data-addon");
