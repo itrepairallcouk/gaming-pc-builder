@@ -1,0 +1,1472 @@
+{
+  "adata-xpg-lancer-blade-rgb-32gb-ddr5-6000-2x16gb": {
+    "name": "ADATA XPG Lancer Blade RGB 32GB DDR5-6000 (2x16GB)",
+    "file": "img/parts/adata-xpg-lancer-blade-rgb-32gb-ddr5-6000-2x16gb.webp",
+    "source": "https://www.overclockers.co.uk/dw/image/v2/BLRM_PRD/on/demandware.static/-/Sites-master-catalog-ocuk/default/dwe4d3bc59/images/data/product/4d/3e498a/f3a320f379d7f5fd277aba05c7147f116e72ada8.png?sw=500",
+    "matchedTitle": "ADATA XPG LANCER BLADE RGB EXPO/XMP 32GB (2x16GB) DDR5 C48 6000MHz Dual Channel Kit - Black",
+    "retailer": "Overclockers UK"
+  },
+  "aerocool-integrator-500w": {
+    "name": "Aerocool Integrator 500W",
+    "file": "img/parts/aerocool-integrator-500w.webp",
+    "source": "https://www.overclockers.co.uk/dw/image/v2/BLRM_PRD/on/demandware.static/-/Sites-master-catalog-ocuk/default/dwfe0c1f8e/images/data/product/4a/6099f1/fb75c957bd16fe7fd13646adfb17f16d81f47071.png?sw=500",
+    "matchedTitle": "Aerocool Integrator 500W 80 Plus Bronze Power Supply",
+    "retailer": "Overclockers UK"
+  },
+  "amd-ryzen-5-4500": {
+    "name": "AMD Ryzen 5 4500",
+    "file": "img/parts/amd-ryzen-5-4500.webp",
+    "source": "https://www.overclockers.co.uk/dw/image/v2/BLRM_PRD/on/demandware.static/-/Sites-master-catalog-ocuk/default/dw5978345f/images/data/product/01/d9da9e/7d78ded98d6edeca4f6a40ff12d035a95e1b76ff.png?sw=500",
+    "matchedTitle": "AMD Ryzen 5 4500 Six Core 4.1GHz (Socket AM4) Processor - Retail",
+    "retailer": "Overclockers UK"
+  },
+  "amd-ryzen-5-5500": {
+    "name": "AMD Ryzen 5 5500",
+    "file": "img/parts/amd-ryzen-5-5500.webp",
+    "source": "https://www.overclockers.co.uk/dw/image/v2/BLRM_PRD/on/demandware.static/-/Sites-master-catalog-ocuk/default/dwf148ae81/images/data/product/0c/5d8d8e/e2ab8aeaa18c084f3efb4b0a65b0a65db6a89bda.png?sw=500",
+    "matchedTitle": "AMD Ryzen 5 5500 Six Core 4.2GHz (Socket AM4) Processor - Retail",
+    "retailer": "Overclockers UK"
+  },
+  "amd-ryzen-5-5600g": {
+    "name": "AMD Ryzen 5 5600G",
+    "file": "img/parts/amd-ryzen-5-5600g.webp",
+    "source": "https://www.overclockers.co.uk/dw/image/v2/BLRM_PRD/on/demandware.static/-/Sites-master-catalog-ocuk/default/dwd72898fb/images/data/product/2a/14d9c0/d92b864e07edca9e802b7d1d55d83b5dd77d7637.jpg?sw=500",
+    "matchedTitle": "AMD Ryzen 5 5600G Six Core 3.9GHz (Socket AM4) APU with RX Vega Graphics - Retail",
+    "retailer": "Overclockers UK"
+  },
+  "amd-ryzen-5-5600gt": {
+    "name": "AMD Ryzen 5 5600GT",
+    "file": "img/parts/amd-ryzen-5-5600gt.webp",
+    "source": "https://www.overclockers.co.uk/dw/image/v2/BLRM_PRD/on/demandware.static/-/Sites-master-catalog-ocuk/default/dw6d53f818/images/data/product/78/dc2436/bbe0f3216ace1ea65a9b22b067c2ed934de60f88.jpg?sw=500",
+    "matchedTitle": "AMD Ryzen 5 5600GT Six Core 3.6GHz (Socket AM4) APU with Radeon Graphics",
+    "retailer": "Overclockers UK"
+  },
+  "amd-ryzen-5-7600": {
+    "name": "AMD Ryzen 5 7600",
+    "file": "img/parts/amd-ryzen-5-7600.webp",
+    "source": "https://www.overclockers.co.uk/dw/image/v2/BLRM_PRD/on/demandware.static/-/Sites-master-catalog-ocuk/default/dw2c7e686a/images/data/product/14/0186af/98ba5dc01d1065e5e3148261287dc131329bb30b.jpg?sw=500",
+    "matchedTitle": "AMD Ryzen 5 7600 Six Core 5.10GHz (Socket AM5) Processor - Retail",
+    "retailer": "Overclockers UK"
+  },
+  "amd-ryzen-5-7600x": {
+    "name": "AMD Ryzen 5 7600X",
+    "file": "img/parts/amd-ryzen-5-7600x.webp",
+    "source": "https://www.overclockers.co.uk/dw/image/v2/BLRM_PRD/on/demandware.static/-/Sites-master-catalog-ocuk/default/dwd9e3efe6/images/data/product/d7/93018c/e6f06e4d940d0d75bcf73c9e9b6f31ad90fa4474.jpg?sw=500",
+    "matchedTitle": "AMD Ryzen 5 7600X Six Core 5.30GHz (Socket AM5) Processor - Retail",
+    "retailer": "Overclockers UK"
+  },
+  "amd-ryzen-5-8500g": {
+    "name": "AMD Ryzen 5 8500G",
+    "file": "img/parts/amd-ryzen-5-8500g.webp",
+    "source": "https://www.overclockers.co.uk/dw/image/v2/BLRM_PRD/on/demandware.static/-/Sites-master-catalog-ocuk/default/dw36029857/images/data/product/28/78c492/f16f932c274c30e29d8f4efe1171f70812873516.jpg?sw=500",
+    "matchedTitle": "AMD Ryzen 5 8500G Six Core 3.5GHz (Socket AM5) APU with Radeon 740M Graphics",
+    "retailer": "Overclockers UK"
+  },
+  "amd-ryzen-5-8600g": {
+    "name": "AMD Ryzen 5 8600G",
+    "file": "img/parts/amd-ryzen-5-8600g.webp",
+    "source": "https://www.overclockers.co.uk/dw/image/v2/BLRM_PRD/on/demandware.static/-/Sites-master-catalog-ocuk/default/dw011a327c/images/data/product/40/c854f0/9d0bdac4af193d1a9d28260f962133feedca6efe.jpg?sw=500",
+    "matchedTitle": "AMD Ryzen 5 8600G Six Core 4.3GHz (Socket AM5) APU with Radeon 760M Graphics",
+    "retailer": "Overclockers UK"
+  },
+  "amd-ryzen-5-9600x": {
+    "name": "AMD Ryzen 5 9600X",
+    "file": "img/parts/amd-ryzen-5-9600x.webp",
+    "source": "https://www.overclockers.co.uk/dw/image/v2/BLRM_PRD/on/demandware.static/-/Sites-master-catalog-ocuk/default/dwd613faf9/images/data/product/3f/e64d91/3a66deb0f74e3acea4414386f1b1f3838c6c4e4d.jpg?sw=500",
+    "matchedTitle": "AMD Ryzen 5 9600X Six Core 5.40GHz (Socket AM5) Processor - Retail",
+    "retailer": "Overclockers UK"
+  },
+  "amd-ryzen-7-5700g": {
+    "name": "AMD Ryzen 7 5700G",
+    "file": "img/parts/amd-ryzen-7-5700g.webp",
+    "source": "https://www.overclockers.co.uk/dw/image/v2/BLRM_PRD/on/demandware.static/-/Sites-master-catalog-ocuk/default/dw7d331dec/images/data/product/32/a74548/2600274441a629a742c44498801adc1f7479a06b.jpg?sw=500",
+    "matchedTitle": "AMD Ryzen 7 5700G Eight Core 3.8GHz (Socket AM4) APU with RX Vega Graphics - Retail",
+    "retailer": "Overclockers UK"
+  },
+  "amd-ryzen-7-5800x3d": {
+    "name": "AMD Ryzen 7 5800X3D",
+    "file": "img/parts/amd-ryzen-7-5800x3d.webp",
+    "source": "https://www.overclockers.co.uk/dw/image/v2/BLRM_PRD/on/demandware.static/-/Sites-master-catalog-ocuk/default/dw29f4d61c/images/data/product/56/f33ed6/1afbaeb456df596559f2263eb8c9adfd623248de.jpg?sw=500",
+    "matchedTitle": "AMD Ryzen 7 5800X3D 10th Anniversary Edition Eight Core 4.5GHz (Socket AM4) Processor - Retail",
+    "retailer": "Overclockers UK"
+  },
+  "amd-ryzen-7-5800xt": {
+    "name": "AMD Ryzen 7 5800XT",
+    "file": "img/parts/amd-ryzen-7-5800xt.webp",
+    "source": "https://www.overclockers.co.uk/dw/image/v2/BLRM_PRD/on/demandware.static/-/Sites-master-catalog-ocuk/default/dw9c7b1daa/images/data/product/d0/37f3de/263588f3e9d4ccbad7f585860e94b2ccf259fd39.png?sw=500",
+    "matchedTitle": "AMD Ryzen 7 5800XT Eight Core 3.8GHz (Socket AM4) Processor - Retail",
+    "retailer": "Overclockers UK"
+  },
+  "amd-ryzen-7-7700": {
+    "name": "AMD Ryzen 7 7700",
+    "file": "img/parts/amd-ryzen-7-7700.webp",
+    "source": "https://www.overclockers.co.uk/dw/image/v2/BLRM_PRD/on/demandware.static/-/Sites-master-catalog-ocuk/default/dwb8b88b4e/images/data/product/a4/c3d21f/553ca53ffc7b7821c006debd14d02c25220f9e93.jpg?sw=500",
+    "matchedTitle": "AMD Ryzen 7 7700 Eight Core 5.30GHz (Socket AM5) Processor - Retail",
+    "retailer": "Overclockers UK"
+  },
+  "amd-ryzen-7-7700x": {
+    "name": "AMD Ryzen 7 7700X",
+    "file": "img/parts/amd-ryzen-7-7700x.webp",
+    "source": "https://www.overclockers.co.uk/dw/image/v2/BLRM_PRD/on/demandware.static/-/Sites-master-catalog-ocuk/default/dw9324775b/images/data/product/eb/a5b2f8/557d7e675afacc9276b30e342afb203fe8d08a43.jpg?sw=500",
+    "matchedTitle": "AMD Ryzen 7 7700X Eight Core 5.40GHz (Socket AM5) Processor - Retail",
+    "retailer": "Overclockers UK"
+  },
+  "amd-ryzen-7-7800x3d": {
+    "name": "AMD Ryzen 7 7800X3D",
+    "file": "img/parts/amd-ryzen-7-7800x3d.webp",
+    "source": "https://www.overclockers.co.uk/dw/image/v2/BLRM_PRD/on/demandware.static/-/Sites-master-catalog-ocuk/default/dw41be0c76/images/data/product/7f/a90d21/05e429eb02185b3ddfab7097e0ff119532a5936b.jpg?sw=500",
+    "matchedTitle": "AMD Ryzen 7 7800X3D Eight Core 5.00GHz (Socket AM5) Processor - Retail",
+    "retailer": "Overclockers UK"
+  },
+  "amd-ryzen-7-8700g": {
+    "name": "AMD Ryzen 7 8700G",
+    "file": "img/parts/amd-ryzen-7-8700g.webp",
+    "source": "https://www.overclockers.co.uk/dw/image/v2/BLRM_PRD/on/demandware.static/-/Sites-master-catalog-ocuk/default/dwa778e928/images/data/product/76/e3e517/d3a3b2f965fd55d7065109940ffae07ed2c31c95.jpg?sw=500",
+    "matchedTitle": "AMD Ryzen 7 8700G Eight Core 4.2GHz (Socket AM5) APU with Radeon 780M Graphics",
+    "retailer": "Overclockers UK"
+  },
+  "amd-ryzen-7-9700x": {
+    "name": "AMD Ryzen 7 9700X",
+    "file": "img/parts/amd-ryzen-7-9700x.webp",
+    "source": "https://www.overclockers.co.uk/dw/image/v2/BLRM_PRD/on/demandware.static/-/Sites-master-catalog-ocuk/default/dw762da1ee/images/data/product/95/879666/a96d4e3a13c0c0f9ad5239b6a4a31343e353d3c0.jpg?sw=500",
+    "matchedTitle": "AMD Ryzen 7 9700X Eight Core 5.50GHz (Socket AM5) Processor - Retail",
+    "retailer": "Overclockers UK"
+  },
+  "amd-ryzen-7-9800x3d": {
+    "name": "AMD Ryzen 7 9800X3D",
+    "file": "img/parts/amd-ryzen-7-9800x3d.webp",
+    "source": "https://www.overclockers.co.uk/dw/image/v2/BLRM_PRD/on/demandware.static/-/Sites-master-catalog-ocuk/default/dwfae7fcbc/images/data/product/cd/8bce3e/3edc4458f25da1722d7d265122cc4dca4aa9434e.jpg?sw=500",
+    "matchedTitle": "AMD Ryzen 7 9800X3D Eight Core 5.20GHz (Socket AM5) Processor - Retail",
+    "retailer": "Overclockers UK"
+  },
+  "amd-ryzen-9-7900": {
+    "name": "AMD Ryzen 9 7900",
+    "file": "img/parts/amd-ryzen-9-7900.webp",
+    "source": "https://www.overclockers.co.uk/dw/image/v2/BLRM_PRD/on/demandware.static/-/Sites-master-catalog-ocuk/default/dwd73081ab/images/data/product/6d/04b050/1d29cb4f1437b53632d5e172ef080e935cb7a084.jpg?sw=500",
+    "matchedTitle": "AMD Ryzen 9 7900 Twelve Core 5.40GHz (Socket AM5) Processor - Retail",
+    "retailer": "Overclockers UK"
+  },
+  "amd-ryzen-9-9900x": {
+    "name": "AMD Ryzen 9 9900X",
+    "file": "img/parts/amd-ryzen-9-9900x.webp",
+    "source": "https://www.overclockers.co.uk/dw/image/v2/BLRM_PRD/on/demandware.static/-/Sites-master-catalog-ocuk/default/dw9445c3fb/images/data/product/8f/9908fa/0d399bdcbe87d3fa5b7b35c274b168cb416d3699.jpg?sw=500",
+    "matchedTitle": "AMD Ryzen 9 9900X Twelve Core 5.60GHz (Socket AM5) Processor - Retail",
+    "retailer": "Overclockers UK"
+  },
+  "amd-ryzen-9-9900x3d": {
+    "name": "AMD Ryzen 9 9900X3D",
+    "file": "img/parts/amd-ryzen-9-9900x3d.webp",
+    "source": "https://www.overclockers.co.uk/dw/image/v2/BLRM_PRD/on/demandware.static/-/Sites-master-catalog-ocuk/default/dw740aedea/images/data/product/38/5c174e/fae6b013e79086b3dd69e8c8d4d208d77e2f3814.jpg?sw=500",
+    "matchedTitle": "AMD Ryzen 9 9900X3D Twelve Core 5.50GHz (Socket AM5) Processor - Retail",
+    "retailer": "Overclockers UK"
+  },
+  "amd-ryzen-9-9950x": {
+    "name": "AMD Ryzen 9 9950X",
+    "file": "img/parts/amd-ryzen-9-9950x.webp",
+    "source": "https://www.overclockers.co.uk/dw/image/v2/BLRM_PRD/on/demandware.static/-/Sites-master-catalog-ocuk/default/dwfeb2b8c5/images/data/product/8b/05cc54/a73cd3bfc9ed75e5d94dfaf1f9d55a150cdcffc2.jpg?sw=500",
+    "matchedTitle": "AMD Ryzen 9 9950X Sixteen Core 5.70GHz (Socket AM5) Processor - Retail",
+    "retailer": "Overclockers UK"
+  },
+  "amd-ryzen-9-9950x3d": {
+    "name": "AMD Ryzen 9 9950X3D",
+    "file": "img/parts/amd-ryzen-9-9950x3d.webp",
+    "source": "https://www.overclockers.co.uk/dw/image/v2/BLRM_PRD/on/demandware.static/-/Sites-master-catalog-ocuk/default/dw8539a884/images/data/product/ec/76776b/fae6b013e79086b3dd69e8c8d4d208d77e2f3814.jpg?sw=500",
+    "matchedTitle": "AMD Ryzen 9 9950X3D Sixteen Core 5.70GHz (Socket AM5) Processor - Retail",
+    "retailer": "Overclockers UK"
+  },
+  "antec-flux-pro": {
+    "name": "Antec Flux Pro",
+    "file": "img/parts/antec-flux-pro.webp",
+    "source": "https://www.overclockers.co.uk/dw/image/v2/BLRM_PRD/on/demandware.static/-/Sites-master-catalog-ocuk/default/dw0783a5c9/images/data/product/d8/f633d4/3796ee1e223b59d6d2a0a48fd18bf33305ab4768.png?sw=500",
+    "matchedTitle": "Antec Flux PRO Full Tower Case - White",
+    "retailer": "Overclockers UK"
+  },
+  "arctic-freezer-36": {
+    "name": "ARCTIC Freezer 36",
+    "file": "img/parts/arctic-freezer-36.webp",
+    "source": "https://www.overclockers.co.uk/dw/image/v2/BLRM_PRD/on/demandware.static/-/Sites-master-catalog-ocuk/default/dw2dcedf5c/images/data/product/06/1a4e9a/aaacfb63dc996111abc0119d43fc902b9ab05fe8.jpg?sw=500",
+    "matchedTitle": "Arctic Freezer 36-S 120m CPU Air Cooler - 120mm",
+    "retailer": "Overclockers UK"
+  },
+  "asrock-b760m-steel-legend-wifi": {
+    "name": "ASRock B760M Steel Legend WiFi",
+    "file": "img/parts/asrock-b760m-steel-legend-wifi.webp",
+    "source": "https://www.overclockers.co.uk/dw/image/v2/BLRM_PRD/on/demandware.static/-/Sites-master-catalog-ocuk/default/dwcbfb1263/images/data/product/fa/6b0fc4/f8b291fa10d99581d340ce916e0bfe8bf252bc64.jpg?sw=500",
+    "matchedTitle": "Asrock B760M Steel Legend WIFI (LGA 1700) DDR5 Micro-ATX Motherboard",
+    "retailer": "Overclockers UK"
+  },
+  "asrock-b850-steel-legend-wifi": {
+    "name": "ASRock B850 Steel Legend WiFi",
+    "file": "img/parts/asrock-b850-steel-legend-wifi.webp",
+    "source": "https://www.overclockers.co.uk/dw/image/v2/BLRM_PRD/on/demandware.static/-/Sites-master-catalog-ocuk/default/dw53f30245/images/data/product/cf/a758f8/1867ddc6d133cf4b3558b33e9e6d859b1b639b45.png?sw=500",
+    "matchedTitle": "Asrock B850 Steel Legend WiFi (Socket AM5) DDR5 ATX Motherboard",
+    "retailer": "Overclockers UK"
+  },
+  "asrock-x870e-taichi": {
+    "name": "ASRock X870E Taichi",
+    "file": "img/parts/asrock-x870e-taichi.webp",
+    "source": "https://www.overclockers.co.uk/dw/image/v2/BLRM_PRD/on/demandware.static/-/Sites-master-catalog-ocuk/default/dw87c4543e/images/data/product/8d/ed8d26/759fba0bacfe0c99cc3969fb507962369b5c33a8.png?sw=500",
+    "matchedTitle": "Asrock X870E Taichi (Socket AM5) DDR5 EATX Motherboard",
+    "retailer": "Overclockers UK"
+  },
+  "asus-prime-ap201": {
+    "name": "ASUS Prime AP201",
+    "file": "img/parts/asus-prime-ap201.webp",
+    "source": "https://www.overclockers.co.uk/dw/image/v2/BLRM_PRD/on/demandware.static/-/Sites-master-catalog-ocuk/default/dwd977684e/images/data/product/c1/1e2c5b/5bf8a1c2372c186abf91ef44a94ca3042698bbae.png?sw=500",
+    "matchedTitle": "Asus Prime AP201 MicroATX Case - White",
+    "retailer": "Overclockers UK"
+  },
+  "asus-prime-b650-plus": {
+    "name": "ASUS Prime B650-Plus",
+    "file": "img/parts/asus-prime-b650-plus.webp",
+    "source": "https://www.overclockers.co.uk/dw/image/v2/BLRM_PRD/on/demandware.static/-/Sites-master-catalog-ocuk/default/dwdc12e5e5/images/data/product/05/928c28/0efd86de4845839d3b3e2d3c21cfb08adef1dd1e.png?sw=500",
+    "matchedTitle": "B Grade Asus Prime B650-Plus (Socket AM5) DDR5 ATX Motherboard",
+    "retailer": "Overclockers UK"
+  },
+  "asus-prime-b860-plus-wifi": {
+    "name": "ASUS Prime B860-Plus WiFi",
+    "file": "img/parts/asus-prime-b860-plus-wifi.webp",
+    "source": "https://www.overclockers.co.uk/dw/image/v2/BLRM_PRD/on/demandware.static/-/Sites-master-catalog-ocuk/default/dwa36488d7/images/data/product/c5/ef38a8/41fab8f59252a6bde0753d00002bafca6fc57179.jpg?sw=500",
+    "matchedTitle": "B GRADE Asus Prime B860-Plus WIFI (LGA 1851) DDR5 ATX Motherboard",
+    "retailer": "Overclockers UK"
+  },
+  "asus-prime-geforce-rtx-5070-ti-16gb": {
+    "name": "ASUS Prime GeForce RTX 5070 Ti 16GB",
+    "file": "img/parts/asus-prime-geforce-rtx-5070-ti-16gb.webp",
+    "source": "https://www.overclockers.co.uk/dw/image/v2/BLRM_PRD/on/demandware.static/-/Sites-master-catalog-ocuk/default/dw15127a6f/images/data/product/40/9f1f2e/d585942ef7724b660ccec33da2993722318b844a.jpg?sw=500",
+    "matchedTitle": "Asus GeForce RTX 5070 Ti Prime 16GB GDDR7 PCI-Express Graphics Card",
+    "retailer": "Overclockers UK"
+  },
+  "asus-prime-geforce-rtx-5080-16gb": {
+    "name": "ASUS Prime GeForce RTX 5080 16GB",
+    "file": "img/parts/asus-prime-geforce-rtx-5080-16gb.webp",
+    "source": "https://www.overclockers.co.uk/dw/image/v2/BLRM_PRD/on/demandware.static/-/Sites-master-catalog-ocuk/default/dwb256bf47/images/data/product/1b/6ca3ef/3cb32291ee0130f217574501cdbf226be00a4a05.png?sw=500",
+    "matchedTitle": "Asus GeForce RTX 5080 Prime 16GB GDDR7 PCI-Express Graphics Card",
+    "retailer": "Overclockers UK"
+  },
+  "asus-prime-h610m-a-ddr4": {
+    "name": "ASUS Prime H610M-A DDR4",
+    "file": "img/parts/asus-prime-h610m-a-ddr4.webp",
+    "source": "https://www.overclockers.co.uk/dw/image/v2/BLRM_PRD/on/demandware.static/-/Sites-master-catalog-ocuk/default/dwd80b5378/images/data/product/cb/188e7e/695b7b9cc14ccad770f0ae4600c3dbf8f9eb82f9.jpg?sw=500",
+    "matchedTitle": "Asus Prime H610M-A D4 CSM - Intel H610 DDR4 Micro ATX Motherboard",
+    "retailer": "Overclockers UK"
+  },
+  "asus-prime-x870-p-wifi": {
+    "name": "ASUS Prime X870-P WiFi",
+    "file": "img/parts/asus-prime-x870-p-wifi.webp",
+    "source": "https://www.overclockers.co.uk/dw/image/v2/BLRM_PRD/on/demandware.static/-/Sites-master-catalog-ocuk/default/dwaf60b41e/images/data/product/96/dd177e/9f72e730fc78cc9360911ecd2d1dc1c3adfb9969.png?sw=500",
+    "matchedTitle": "Asus PRIME X870-P WIFI (Socket AM5) DDR5 ATX Motherboard",
+    "retailer": "Overclockers UK"
+  },
+  "asus-rog-astral-geforce-rtx-5090-32gb": {
+    "name": "ASUS ROG Astral GeForce RTX 5090 32GB",
+    "file": "img/parts/asus-rog-astral-geforce-rtx-5090-32gb.webp",
+    "source": "https://www.overclockers.co.uk/dw/image/v2/BLRM_PRD/on/demandware.static/-/Sites-master-catalog-ocuk/default/dw544c3dd9/images/data/product/ff/1fb0c6/c967aaa2d75ee756d0ba2485f82770d5594859ea.png?sw=500",
+    "matchedTitle": "Asus GeForce RTX 5090 ROG Astral 32GB GDDR7 PCI-Express Graphics Card",
+    "retailer": "Overclockers UK"
+  },
+  "asus-rog-azoth": {
+    "name": "ASUS ROG Azoth",
+    "file": "img/parts/asus-rog-azoth.webp",
+    "source": "https://www.overclockers.co.uk/dw/image/v2/BLRM_PRD/on/demandware.static/-/Sites-master-catalog-ocuk/default/dw514d8740/images/data/product/fb/ee3073/43da6404112c533cbb561e1b64c9cfb6dab976a3.jpg?sw=500",
+    "matchedTitle": "ASUS ROG Azoth 96 HE HFX v2 Switch 96% Wireless Analog Gaming Keyboard (90MP040H-BKEA20)",
+    "retailer": "Overclockers UK"
+  },
+  "asus-rog-crosshair-x870e-hero": {
+    "name": "ASUS ROG Crosshair X870E Hero",
+    "file": "img/parts/asus-rog-crosshair-x870e-hero.webp",
+    "source": "https://www.overclockers.co.uk/dw/image/v2/BLRM_PRD/on/demandware.static/-/Sites-master-catalog-ocuk/default/dweb006c25/images/data/product/78/26b5de/ee04eb30ae6b997307e7685e393e31f7708504e5.png?sw=500",
+    "matchedTitle": "Asus ROG Crosshair X870E Hero (Socket AM5) DDR5 ATX Motherboard",
+    "retailer": "Overclockers UK"
+  },
+  "asus-rog-hyperion-gr701": {
+    "name": "ASUS ROG Hyperion GR701",
+    "file": "img/parts/asus-rog-hyperion-gr701.webp",
+    "source": "https://www.overclockers.co.uk/dw/image/v2/BLRM_PRD/on/demandware.static/-/Sites-master-catalog-ocuk/default/dwa08bf217/images/data/product/fe/55492b/9f67fd56f876319e2bc656178092268e4c3a54d7.jpg?sw=500",
+    "matchedTitle": "Asus ROG Hyperion GR701 Full Tower Case - Black",
+    "retailer": "Overclockers UK"
+  },
+  "asus-rog-strix-b550-f-gaming-wifi": {
+    "name": "ASUS ROG Strix B550-F Gaming WiFi",
+    "file": "img/parts/asus-rog-strix-b550-f-gaming-wifi.webp",
+    "source": "https://www.overclockers.co.uk/dw/image/v2/BLRM_PRD/on/demandware.static/-/Sites-master-catalog-ocuk/default/dw724aef27/images/data/product/16/edbf81/5e3f456ea545372c74421bbcdcebbde6746c63c8.jpg?sw=500",
+    "matchedTitle": "Asus ROG Strix B550-F Gaming WIFI II (AMD AM4) B550 ATX Motherboard",
+    "retailer": "Overclockers UK"
+  },
+  "asus-rog-strix-b650e-i-gaming-wifi": {
+    "name": "ASUS ROG Strix B650E-I Gaming WiFi",
+    "file": "img/parts/asus-rog-strix-b650e-i-gaming-wifi.webp",
+    "source": "https://www.overclockers.co.uk/dw/image/v2/BLRM_PRD/on/demandware.static/-/Sites-master-catalog-ocuk/default/dw4de0afc2/images/data/product/d4/f0be5e/d7f4bcaa04a5d7a99c25580329369e1151ac379c.jpg?sw=500",
+    "matchedTitle": "Asus ROG Strix B650E-I Gaming WIFI (Socket AM5) DDR5 Mini ITX Motherboard",
+    "retailer": "Overclockers UK"
+  },
+  "asus-rog-strix-b850-e-gaming-wifi": {
+    "name": "ASUS ROG Strix B850-E Gaming WiFi",
+    "file": "img/parts/asus-rog-strix-b850-e-gaming-wifi.webp",
+    "source": "https://www.overclockers.co.uk/dw/image/v2/BLRM_PRD/on/demandware.static/-/Sites-master-catalog-ocuk/default/dwf36a3ca6/images/data/product/43/9edce9/3c39ddc1bd713d4222de0e4c690a6ddbbe96eb8f.png?sw=500",
+    "matchedTitle": "Asus ROG STRIX B850-E GAMING WIFI (Socket AM5) DDR5 ATX Motherboard",
+    "retailer": "Overclockers UK"
+  },
+  "asus-rog-strix-scope-ii-96-wireless": {
+    "name": "ASUS ROG Strix Scope II 96 Wireless",
+    "file": "img/parts/asus-rog-strix-scope-ii-96-wireless.webp",
+    "source": "https://www.overclockers.co.uk/dw/image/v2/BLRM_PRD/on/demandware.static/-/Sites-master-catalog-ocuk/default/dw5dc24d37/images/data/product/60/7b9af2/78ac5bb48d15f02f891990cede617fcb82ff459d.jpg?sw=500",
+    "matchedTitle": "ASUS ROG Strix Scope II 96 Wireless Mechanical ROG NX Snow Gaming Keyboard - White",
+    "retailer": "Overclockers UK"
+  },
+  "asus-rog-strix-x870e-e-gaming-wifi": {
+    "name": "ASUS ROG Strix X870E-E Gaming WiFi",
+    "file": "img/parts/asus-rog-strix-x870e-e-gaming-wifi.webp",
+    "source": "https://www.overclockers.co.uk/dw/image/v2/BLRM_PRD/on/demandware.static/-/Sites-master-catalog-ocuk/default/dw6139a046/images/data/product/58/a41d63/5ef8358432c31b272971530f5a5bdff1d3fbed05.png?sw=500",
+    "matchedTitle": "Asus ROG Strix X870E-E GAMING WIFI (Socket AM5) DDR5 ATX Motherboard",
+    "retailer": "Overclockers UK"
+  },
+  "asus-rog-strix-z890-e-gaming-wifi": {
+    "name": "ASUS ROG Strix Z890-E Gaming WiFi",
+    "file": "img/parts/asus-rog-strix-z890-e-gaming-wifi.webp",
+    "source": "https://www.overclockers.co.uk/dw/image/v2/BLRM_PRD/on/demandware.static/-/Sites-master-catalog-ocuk/default/dwa7062969/images/data/product/b0/d7ff83/43ec99bf0a8fa71d0a4e6ad2300f538ac0889604.png?sw=500",
+    "matchedTitle": "B GRADE Asus ROG Strix Z890-E Gaming WIFI (LGA 1851) DDR5 ATX Motherboard",
+    "retailer": "Overclockers UK"
+  },
+  "asus-rog-thor-1000w-platinum-ii": {
+    "name": "ASUS ROG Thor 1000W Platinum II",
+    "file": "img/parts/asus-rog-thor-1000w-platinum-ii.webp",
+    "source": "https://www.overclockers.co.uk/dw/image/v2/BLRM_PRD/on/demandware.static/-/Sites-master-catalog-ocuk/default/dw254887e3/images/data/product/30/51a3bb/1efb0130254e38423e0386973de9c49930bb1f31.png?sw=500",
+    "matchedTitle": "Asus ROG Thor 1000W ATX 3.1 PCIe 5.0 80 Plus Platinum Modular Power Supply",
+    "retailer": "Overclockers UK"
+  },
+  "asus-tuf-gaming-750w-gold": {
+    "name": "ASUS TUF Gaming 750W Gold",
+    "file": "img/parts/asus-tuf-gaming-750w-gold.webp",
+    "source": "https://www.overclockers.co.uk/dw/image/v2/BLRM_PRD/on/demandware.static/-/Sites-master-catalog-ocuk/default/dw3e77db46/images/data/product/75/be59eb/c6d6938cfcf36175a3b5dd4a78cf872015801087.jpg?sw=500",
+    "matchedTitle": "Asus TUF Gaming Gold EVO 750W ATX 3.1 PCIe 5.1 80 Plus Gold Modular Power Supply",
+    "retailer": "Overclockers UK"
+  },
+  "asus-tuf-gaming-b550-plus-wifi-ii": {
+    "name": "ASUS TUF Gaming B550-Plus WiFi II",
+    "file": "img/parts/asus-tuf-gaming-b550-plus-wifi-ii.webp",
+    "source": "https://www.overclockers.co.uk/dw/image/v2/BLRM_PRD/on/demandware.static/-/Sites-master-catalog-ocuk/default/dw81610a84/images/data/product/59/9afb69/f5d743583349b3f1082663708b7837df5b10e34e.jpg?sw=500",
+    "matchedTitle": "Asus TUF Gaming B550-Plus WIFI II (AMD AM4) B550 ATX Motherboard",
+    "retailer": "Overclockers UK"
+  },
+  "asus-tuf-gaming-b650m-plus-wifi": {
+    "name": "ASUS TUF Gaming B650M-Plus WiFi",
+    "file": "img/parts/asus-tuf-gaming-b650m-plus-wifi.webp",
+    "source": "https://www.overclockers.co.uk/dw/image/v2/BLRM_PRD/on/demandware.static/-/Sites-master-catalog-ocuk/default/dw1b0c614a/images/data/product/7e/417d0f/0c0374992fd75703893a4947a03c389921651fe2.jpg?sw=500",
+    "matchedTitle": "Asus TUF Gaming B650M-Plus WIFI (Socket AM5) DDR5 Micro ATX Motherboard",
+    "retailer": "Overclockers UK"
+  },
+  "asus-tuf-gaming-b760-plus-wifi": {
+    "name": "ASUS TUF Gaming B760-Plus WiFi",
+    "file": "img/parts/asus-tuf-gaming-b760-plus-wifi.webp",
+    "source": "https://www.overclockers.co.uk/dw/image/v2/BLRM_PRD/on/demandware.static/-/Sites-master-catalog-ocuk/default/dw78d7f4fc/images/data/product/a5/d53895/8df79f5b803b512bff06a99b2e305eb15602e854.png?sw=500",
+    "matchedTitle": "Asus TUF Gaming B760-Plus WIFI (LGA 1700) DDR5 ATX Motherboard",
+    "retailer": "Overclockers UK"
+  },
+  "asus-tuf-gaming-b850-plus-wifi": {
+    "name": "ASUS TUF Gaming B850-Plus WiFi",
+    "file": "img/parts/asus-tuf-gaming-b850-plus-wifi.webp",
+    "source": "https://www.overclockers.co.uk/dw/image/v2/BLRM_PRD/on/demandware.static/-/Sites-master-catalog-ocuk/default/dwa3051b53/images/data/product/d4/7d1594/e904601bcbd7de49dea484245cde22fb8aca0565.png?sw=500",
+    "matchedTitle": "Asus TUF GAMING B850-PLUS WIFI (Socket AM5) DDR5 ATX Motherboard",
+    "retailer": "Overclockers UK"
+  },
+  "asus-tuf-gaming-gt302-argb": {
+    "name": "ASUS TUF Gaming GT302 ARGB",
+    "file": "img/parts/asus-tuf-gaming-gt302-argb.webp",
+    "source": "https://www.overclockers.co.uk/dw/image/v2/BLRM_PRD/on/demandware.static/-/Sites-master-catalog-ocuk/default/dwe5551df5/images/data/product/91/83c803/5be3c4fde23ee711167dbc922a5bc2e3b95a68cc.jpg?sw=500",
+    "matchedTitle": "Asus TUF Gaming GT302 TG ARGB Case - White",
+    "retailer": "Overclockers UK"
+  },
+  "asus-tuf-gaming-gt502": {
+    "name": "ASUS TUF Gaming GT502",
+    "file": "img/parts/asus-tuf-gaming-gt502.webp",
+    "source": "https://www.overclockers.co.uk/dw/image/v2/BLRM_PRD/on/demandware.static/-/Sites-master-catalog-ocuk/default/dwd4a6d8b6/images/data/product/7e/794ab2/8a995db706e936dbcbdca795fe03aafb922f577f.jpg?sw=500",
+    "matchedTitle": "Asus TUF Gaming GT502 PLUS Midi Tower Black",
+    "retailer": "Overclockers UK"
+  },
+  "be-quiet-dark-base-700": {
+    "name": "be quiet! Dark Base 700",
+    "file": "img/parts/be-quiet-dark-base-700.webp",
+    "source": "https://www.overclockers.co.uk/dw/image/v2/BLRM_PRD/on/demandware.static/-/Sites-master-catalog-ocuk/default/dwf4cbc565/images/data/product/f2/8e200b/e87f4284ae49577750b818144e23498535aa00a8.jpg?sw=500",
+    "matchedTitle": "be quiet! Dark Base 700 / Silent Base 601 &amp; 801 HDD Slot Cover",
+    "retailer": "Overclockers UK"
+  },
+  "be-quiet-dark-base-pro-901": {
+    "name": "be quiet! Dark Base Pro 901",
+    "file": "img/parts/be-quiet-dark-base-pro-901.webp",
+    "source": "https://www.overclockers.co.uk/dw/image/v2/BLRM_PRD/on/demandware.static/-/Sites-master-catalog-ocuk/default/dw4de35dc2/images/data/product/45/d28932/445ee6fc0d4ecbeb1070fdb2f7b1cb1619c8f98c.jpg?sw=500",
+    "matchedTitle": "Be quiet Dark Base Pro 901 Full Tower Tempered Glass Case - White",
+    "retailer": "Overclockers UK"
+  },
+  "be-quiet-light-base-600-lx": {
+    "name": "be quiet! Light Base 600 LX",
+    "file": "img/parts/be-quiet-light-base-600-lx.webp",
+    "source": "https://www.overclockers.co.uk/dw/image/v2/BLRM_PRD/on/demandware.static/-/Sites-master-catalog-ocuk/default/dw2abc6367/images/data/product/b4/bf69f4/b0195e368c46c68b1351fd49599b4fa35a190cfa.jpg?sw=500",
+    "matchedTitle": "be quiet! Light Base 600 LX White",
+    "retailer": "Overclockers UK"
+  },
+  "be-quiet-light-base-900-fx": {
+    "name": "be quiet! Light Base 900 FX",
+    "file": "img/parts/be-quiet-light-base-900-fx.webp",
+    "source": "https://www.overclockers.co.uk/dw/image/v2/BLRM_PRD/on/demandware.static/-/Sites-master-catalog-ocuk/default/dw04569147/images/data/product/a4/880dc3/564678c624c51ef80856b88b7cc898e3c54189c7.jpg?sw=500",
+    "matchedTitle": "Be Quiet! Light Base 900 FX - Black",
+    "retailer": "Overclockers UK"
+  },
+  "be-quiet-pure-base-501": {
+    "name": "be quiet! Pure Base 501",
+    "file": "img/parts/be-quiet-pure-base-501.webp",
+    "source": "https://www.overclockers.co.uk/dw/image/v2/BLRM_PRD/on/demandware.static/-/Sites-master-catalog-ocuk/default/dw22362d40/images/data/product/df/50a533/f418d4d67c713027f97d4110919a02dcb75a9c55.jpg?sw=500",
+    "matchedTitle": "be quiet! PURE BASE 501 Airflow Window White",
+    "retailer": "Overclockers UK"
+  },
+  "be-quiet-pure-base-600": {
+    "name": "be quiet! Pure Base 600",
+    "file": "img/parts/be-quiet-pure-base-600.webp",
+    "source": "https://www.overclockers.co.uk/dw/image/v2/BLRM_PRD/on/demandware.static/-/Sites-master-catalog-ocuk/default/dw1cad43ea/images/data/product/16/10a9b7/9b76bc81cb829cf3ac544069d14da551ce4ce4dd.jpg?sw=500",
+    "matchedTitle": "be quiet Pure Base 600 Midi Tower Case - Silver",
+    "retailer": "Overclockers UK"
+  },
+  "be-quiet-pure-rock-slim": {
+    "name": "be quiet! Pure Rock Slim",
+    "file": "img/parts/be-quiet-pure-rock-slim.webp",
+    "source": "https://www.overclockers.co.uk/dw/image/v2/BLRM_PRD/on/demandware.static/-/Sites-master-catalog-ocuk/default/dw38dea841/images/data/product/a8/cedb28/d9fb84474270ac7d70e7f026e057a78c93bd3017.jpg?sw=500",
+    "matchedTitle": "be quiet Pure Rock Slim 3 CPU Air Cooler - 100mm",
+    "retailer": "Overclockers UK"
+  },
+  "be-quiet-shadow-base-800-fx": {
+    "name": "be quiet! Shadow Base 800 FX",
+    "file": "img/parts/be-quiet-shadow-base-800-fx.webp",
+    "source": "https://www.overclockers.co.uk/dw/image/v2/BLRM_PRD/on/demandware.static/-/Sites-master-catalog-ocuk/default/dwc653fea7/images/data/product/8e/49b1fd/24f83808e7d7c5947d83108c2cc13307bb923b1e.jpg?sw=500",
+    "matchedTitle": "be quiet! Shadow Base 800 FX Black",
+    "retailer": "Overclockers UK"
+  },
+  "be-quiet-silent-base-802": {
+    "name": "be quiet! Silent Base 802",
+    "file": "img/parts/be-quiet-silent-base-802.webp",
+    "source": "https://www.overclockers.co.uk/dw/image/v2/BLRM_PRD/on/demandware.static/-/Sites-master-catalog-ocuk/default/dw94c2df31/images/data/product/b6/680220/2a05555970e2f6667c99740db9f2d2240e0e78ea.jpg?sw=500",
+    "matchedTitle": "be quiet Silent Base 802 Midi Tower Case - Black",
+    "retailer": "Overclockers UK"
+  },
+  "bitfenix-prodigy": {
+    "name": "BitFenix Prodigy",
+    "file": "img/parts/bitfenix-prodigy.webp",
+    "source": "https://www.overclockers.co.uk/dw/image/v2/BLRM_PRD/on/demandware.static/-/Sites-master-catalog-ocuk/default/dwf7f70f62/images/data/product/89/6f8d32/b778f4f2b98927d03a224c8a2fdaab1890baba38.jpg?sw=500",
+    "matchedTitle": "BitFenix Aluminium Logo for Prodigy Case - Silver",
+    "retailer": "Overclockers UK"
+  },
+  "cooler-master-hyper-212": {
+    "name": "Cooler Master Hyper 212",
+    "file": "img/parts/cooler-master-hyper-212.webp",
+    "source": "https://www.overclockers.co.uk/dw/image/v2/BLRM_PRD/on/demandware.static/-/Sites-master-catalog-ocuk/default/dw565493a7/images/data/product/16/47bd75/094d9a60d3a4ebcfce692ab21f61067a300914d7.jpg?sw=500",
+    "matchedTitle": "Cooler Master Hyper 212 Spectrum V3 CPU Cooler - 120mm",
+    "retailer": "Overclockers UK"
+  },
+  "corsair-2500x": {
+    "name": "Corsair 2500X",
+    "file": "img/parts/corsair-2500x.webp",
+    "source": "https://www.overclockers.co.uk/dw/image/v2/BLRM_PRD/on/demandware.static/-/Sites-master-catalog-ocuk/default/dwef6785ff/images/data/product/8a/e78eb4/dd8702aa8db426a69b68f3cc5570a6ae59508a25.png?sw=500",
+    "matchedTitle": "Corsair 2500X Micro ATX Dual Chamber PC Case &ndash; White CC-9011266-WW",
+    "retailer": "Overclockers UK"
+  },
+  "corsair-5000x-rgb": {
+    "name": "Corsair 5000X RGB",
+    "file": "img/parts/corsair-5000x-rgb.webp",
+    "source": "https://www.overclockers.co.uk/dw/image/v2/BLRM_PRD/on/demandware.static/-/Sites-master-catalog-ocuk/default/dw417ddd71/images/data/product/3e/54fd45/5750a0d0c15e27b21e0e6a051d9e287bc9e93a76.jpg?sw=500",
+    "matchedTitle": "Corsair iCUE 5000X RGB Tempered Glass Mid-Tower Smart Case - White CC-9011213-WW",
+    "retailer": "Overclockers UK"
+  },
+  "corsair-6500d-airflow": {
+    "name": "Corsair 6500D Airflow",
+    "file": "img/parts/corsair-6500d-airflow.webp",
+    "source": "https://www.overclockers.co.uk/dw/image/v2/BLRM_PRD/on/demandware.static/-/Sites-master-catalog-ocuk/default/dw1719f75a/images/data/product/51/54ee37/77bdd6a3bf92d86cc851441d53ad1443c48a04c6.png?sw=500",
+    "matchedTitle": "Corsair 6500D AIRFLOW Mid-Tower Dual Chamber PC Case &ndash; White CC-9011260-WW",
+    "retailer": "Overclockers UK"
+  },
+  "corsair-k100-rgb": {
+    "name": "Corsair K100 RGB",
+    "file": "img/parts/corsair-k100-rgb.webp",
+    "source": "https://www.overclockers.co.uk/dw/image/v2/BLRM_PRD/on/demandware.static/-/Sites-master-catalog-ocuk/default/dw716ccdb4/images/data/product/c4/10a7cb/aedcccc631d31e80d061c383f253733742816123.jpg?sw=500",
+    "matchedTitle": "Corsair K100 RGB AIR Wireless Ultra-Thin Mechanical Gaming Keyboard Backlit RGB CHERRY ULP Tactile Black",
+    "retailer": "Overclockers UK"
+  },
+  "corsair-k70-core-rgb": {
+    "name": "Corsair K70 Core RGB",
+    "file": "img/parts/corsair-k70-core-rgb.webp",
+    "source": "https://www.overclockers.co.uk/dw/image/v2/BLRM_PRD/on/demandware.static/-/Sites-master-catalog-ocuk/default/dwe16b84d7/images/data/product/49/45368e/234bcdc30be37584abc400ae7c9cd4ed6e305da3.jpg?sw=500",
+    "matchedTitle": "CORSAIR K70 CORE RGB Mechanical Gaming Keyboard - Red Switch",
+    "retailer": "Overclockers UK"
+  },
+  "corsair-rm1000e-1000w": {
+    "name": "Corsair RM1000e 1000W",
+    "file": "img/parts/corsair-rm1000e-1000w.webp",
+    "source": "https://www.overclockers.co.uk/dw/image/v2/BLRM_PRD/on/demandware.static/-/Sites-master-catalog-ocuk/default/dw7d5cc3f9/images/data/product/22/84ea02/d30c6c8b55d055b2d21b4ecae2e3250b222576d2.jpg?sw=500",
+    "matchedTitle": "Corsair RM1000e 1000W ATX 3.1 PCIe 5.1 Cybenetics Platinum Modular Power Supply",
+    "retailer": "Overclockers UK"
+  },
+  "corsair-rm750e-750w": {
+    "name": "Corsair RM750e 750W",
+    "file": "img/parts/corsair-rm750e-750w.webp",
+    "source": "https://www.overclockers.co.uk/dw/image/v2/BLRM_PRD/on/demandware.static/-/Sites-master-catalog-ocuk/default/dwf022207e/images/data/product/fd/f44cc8/03acb302cb88463dee3daadbaf9dcd3be381f9b7.png?sw=500",
+    "matchedTitle": "Corsair RM750e 750W ATX 3.1 PCIe 5.1 Cybenetics Gold Modular Power Supply - White",
+    "retailer": "Overclockers UK"
+  },
+  "corsair-rm850e-850w": {
+    "name": "Corsair RM850e 850W",
+    "file": "img/parts/corsair-rm850e-850w.webp",
+    "source": "https://www.overclockers.co.uk/dw/image/v2/BLRM_PRD/on/demandware.static/-/Sites-master-catalog-ocuk/default/dw67835755/images/data/product/2e/08d177/bdf8cb45d0bef1b264c098549c7f1de81cb47b53.jpg?sw=500",
+    "matchedTitle": "Corsair RM850e 850W ATX 3.1 PCIe 5.1 Cybenetics Platinum Modular Power Supply",
+    "retailer": "Overclockers UK"
+  },
+  "corsair-rm850x-850w": {
+    "name": "Corsair RM850x 850W",
+    "file": "img/parts/corsair-rm850x-850w.webp",
+    "source": "https://www.overclockers.co.uk/dw/image/v2/BLRM_PRD/on/demandware.static/-/Sites-master-catalog-ocuk/default/dwf3716d23/images/data/product/96/cf69c6/eb13a34c5b0b4a3db4c47fbc549deadd8c87f598.png?sw=500",
+    "matchedTitle": "Corsair RM850x 850W ATX 3.1 PCIe 5.1 80 Plus Gold Modular Power Supply",
+    "retailer": "Overclockers UK"
+  },
+  "corsair-vengeance-16gb-ddr5-5600-2x8gb": {
+    "name": "Corsair Vengeance 16GB DDR5-5600 (2x8GB)",
+    "file": "img/parts/corsair-vengeance-16gb-ddr5-5600-2x8gb.webp",
+    "source": "https://www.overclockers.co.uk/dw/image/v2/BLRM_PRD/on/demandware.static/-/Sites-master-catalog-ocuk/default/dwa52c3ce3/images/data/product/3a/63b1af/0cd45cff455c7651ee14753dbe499a0542872bbe.png?sw=500",
+    "matchedTitle": "Corsair Vengeance EXPO/XMP 16GB (2X8GB) DDR5 C40 5600MHz Dual Channel Kit - Grey",
+    "retailer": "Overclockers UK"
+  },
+  "corsair-vengeance-32gb-ddr5-6000-2x16gb": {
+    "name": "Corsair Vengeance 32GB DDR5-6000 (2x16GB)",
+    "file": "img/parts/corsair-vengeance-32gb-ddr5-6000-2x16gb.webp",
+    "source": "https://www.overclockers.co.uk/dw/image/v2/BLRM_PRD/on/demandware.static/-/Sites-master-catalog-ocuk/default/dw09255e54/images/data/product/a3/e4652e/bcfc84dbe5ad5cabc2277507328cce62aaf048f3.jpg?sw=500",
+    "matchedTitle": "Corsair Vengeance XMP 32GB (2X16GB) DDR5 PC5-48000C30 6000MHz Dual Channel",
+    "retailer": "Overclockers UK"
+  },
+  "corsair-vengeance-64gb-ddr5-6000-2x32gb": {
+    "name": "Corsair Vengeance 64GB DDR5-6000 (2x32GB)",
+    "file": "img/parts/corsair-vengeance-64gb-ddr5-6000-2x32gb.webp",
+    "source": "https://www.overclockers.co.uk/dw/image/v2/BLRM_PRD/on/demandware.static/-/Sites-master-catalog-ocuk/default/dw3f6e1d5c/images/data/product/8a/669adb/c775a249e0520e02df98e50dab846a1bdd8e25ad.jpg?sw=500",
+    "matchedTitle": "Corsair Vengeance EXPO/XMP 64GB (2X32GB) DDR5 PC5-48000C30 6000MHz Dual Channel",
+    "retailer": "Overclockers UK"
+  },
+  "corsair-vengeance-lpx-16gb-ddr4-3200-2x8gb": {
+    "name": "Corsair Vengeance LPX 16GB DDR4-3200 (2x8GB)",
+    "file": "img/parts/corsair-vengeance-lpx-16gb-ddr4-3200-2x8gb.webp",
+    "source": "https://www.overclockers.co.uk/dw/image/v2/BLRM_PRD/on/demandware.static/-/Sites-master-catalog-ocuk/default/dwfe7a2715/images/data/product/ff/cd4252/099effcba6b3e126597cd4ed2b35536e7dd8a2df.jpg?sw=500",
+    "matchedTitle": "Corsair Vengeance LPX 16GB (2x8GB) DDR4 C16 3200MHz Dual Channel Kit - Black",
+    "retailer": "Overclockers UK"
+  },
+  "corsair-vengeance-lpx-32gb-ddr4-3200-2x16gb": {
+    "name": "Corsair Vengeance LPX 32GB DDR4-3200 (2x16GB)",
+    "file": "img/parts/corsair-vengeance-lpx-32gb-ddr4-3200-2x16gb.webp",
+    "source": "https://www.overclockers.co.uk/dw/image/v2/BLRM_PRD/on/demandware.static/-/Sites-master-catalog-ocuk/default/dw52935142/images/data/product/2a/fc2318/e25750bbef02d3fe184be1190c4e2d52fdb30207.jpg?sw=500",
+    "matchedTitle": "Corsair Vengeance LPX 32GB (2x16GB) DDR4 C16 3200MHz Dual Channel Kit - Black",
+    "retailer": "Overclockers UK"
+  },
+  "corsair-vengeance-rgb-32gb-ddr5-6000-2x16gb": {
+    "name": "Corsair Vengeance RGB 32GB DDR5-6000 (2x16GB)",
+    "file": "img/parts/corsair-vengeance-rgb-32gb-ddr5-6000-2x16gb.webp",
+    "source": "https://www.overclockers.co.uk/dw/image/v2/BLRM_PRD/on/demandware.static/-/Sites-master-catalog-ocuk/default/dw55e75779/images/data/product/a2/8e5421/3f89212de0445c076ce63418421f633eda8cd608.png?sw=500",
+    "matchedTitle": "Corsair Vengeance RGB XMP 32GB (2X16GB) DDR5 C38 6000MHz Dual Channel Kit",
+    "retailer": "Overclockers UK"
+  },
+  "corsair-vengeance-rgb-64gb-ddr5-6000-2x32gb": {
+    "name": "Corsair Vengeance RGB 64GB DDR5-6000 (2x32GB)",
+    "file": "img/parts/corsair-vengeance-rgb-64gb-ddr5-6000-2x32gb.webp",
+    "source": "https://www.overclockers.co.uk/dw/image/v2/BLRM_PRD/on/demandware.static/-/Sites-master-catalog-ocuk/default/dw669b9449/images/data/product/3b/00fd6a/2a4a94405ba16c35b6378ab2880dd160ba82d9a2.jpg?sw=500",
+    "matchedTitle": "Corsair Vengeance RGB XMP 64GB (2x32GB) DDR5 C30 6000MHz Dual Channel Kit",
+    "retailer": "Overclockers UK"
+  },
+  "corsair-virtuoso-rgb-wireless-xt": {
+    "name": "Corsair Virtuoso RGB Wireless XT",
+    "file": "img/parts/corsair-virtuoso-rgb-wireless-xt.webp",
+    "source": "https://www.overclockers.co.uk/dw/image/v2/BLRM_PRD/on/demandware.static/-/Sites-master-catalog-ocuk/default/dwbf462c9e/images/data/product/ba/735e9b/6f15fc6f3b4d067a15b5fcf30597f98ecd84d00b.jpg?sw=500",
+    "matchedTitle": "Corsair VIRTUOSO RGB WIRELESS/Bluetooth XT High-Fidelity Gaming Headset with Spatial Audio, Slate",
+    "retailer": "Overclockers UK"
+  },
+  "crucial-pro-64gb-ddr5-5600-2x32gb": {
+    "name": "Crucial Pro 64GB DDR5-5600 (2x32GB)",
+    "file": "img/parts/crucial-pro-64gb-ddr5-5600-2x32gb.webp",
+    "source": "https://www.overclockers.co.uk/dw/image/v2/BLRM_PRD/on/demandware.static/-/Sites-master-catalog-ocuk/default/dwdace9e32/images/data/product/15/52c10e/46d895d08015e0e7e7f05158d89c22a014e015a5.jpg?sw=500",
+    "matchedTitle": "Crucial Pro EXPO/XMP 64GB (2x32GB) DDR5 PC5-44800C46 5600MHz Dual Channel Kit",
+    "retailer": "Overclockers UK"
+  },
+  "ducky-one-3-tkl": {
+    "name": "Ducky One 3 TKL",
+    "file": "img/parts/ducky-one-3-tkl.webp",
+    "source": "https://www.overclockers.co.uk/dw/image/v2/BLRM_PRD/on/demandware.static/-/Sites-master-catalog-ocuk/default/dw152a5330/images/data/product/f2/d97d08/13f0677ea9fd832e2d726f0764b3cdec35a72fb5.jpg?sw=500",
+    "matchedTitle": "B GRADE Ducky One 3 Matcha TKL USB Mechanical Gaming Keyboard UK Layout Cherry",
+    "retailer": "Overclockers UK"
+  },
+  "endgame-gear-op1-8k": {
+    "name": "Endgame Gear OP1 8K",
+    "file": "img/parts/endgame-gear-op1-8k.webp",
+    "source": "https://www.overclockers.co.uk/dw/image/v2/BLRM_PRD/on/demandware.static/-/Sites-master-catalog-ocuk/default/dw4a321056/images/data/product/ce/6b5cd9/6fecca3c30b2f2d4c9ca87e175395c90bbc3a7bb.jpg?sw=500",
+    "matchedTitle": "Endgame Gear OP1 8k v2 USB Optical Gaming Mouse - Black",
+    "retailer": "Overclockers UK"
+  },
+  "fractal-design-north-xl": {
+    "name": "Fractal Design North XL",
+    "file": "img/parts/fractal-design-north-xl.webp",
+    "source": "https://www.overclockers.co.uk/dw/image/v2/BLRM_PRD/on/demandware.static/-/Sites-master-catalog-ocuk/default/dw8153366c/images/data/product/5e/8f2bc9/696ba96b53505fb875bff86a651af3710d41539f.jpg?sw=500",
+    "matchedTitle": "Fractal Design North XL Chalk White Tempered Glass Case",
+    "retailer": "Overclockers UK"
+  },
+  "fractal-design-terra": {
+    "name": "Fractal Design Terra",
+    "file": "img/parts/fractal-design-terra.webp",
+    "source": "https://www.overclockers.co.uk/dw/image/v2/BLRM_PRD/on/demandware.static/-/Sites-master-catalog-ocuk/default/dw7a8e9aa9/images/data/product/ff/14b530/5658ac0c360ee83d75bb49ef08ebd633f179c126.jpg?sw=500",
+    "matchedTitle": "Fractal Design Terra Mini-ITX Case - Graphite",
+    "retailer": "Overclockers UK"
+  },
+  "g-skill-flare-x5-32gb-ddr5-6000-2x16gb": {
+    "name": "G.Skill Flare X5 32GB DDR5-6000 (2x16GB)",
+    "file": "img/parts/g-skill-flare-x5-32gb-ddr5-6000-2x16gb.webp",
+    "source": "https://www.overclockers.co.uk/dw/image/v2/BLRM_PRD/on/demandware.static/-/Sites-master-catalog-ocuk/default/dwc83a0fda/images/data/product/02/644501/c47ebfbb6ef422167d321d79869fef86afed8948.jpg?sw=500",
+    "matchedTitle": "G.Skill Flare X5 EXPO/XMP 32GB (2x16GB) DDR5 C30 6000MHz Dual Channel Kit",
+    "retailer": "Overclockers UK"
+  },
+  "g-skill-trident-z5-neo-rgb-32gb-ddr5-6000-2x16gb": {
+    "name": "G.Skill Trident Z5 Neo RGB 32GB DDR5-6000 (2x16GB)",
+    "file": "img/parts/g-skill-trident-z5-neo-rgb-32gb-ddr5-6000-2x16gb.webp",
+    "source": "https://www.overclockers.co.uk/dw/image/v2/BLRM_PRD/on/demandware.static/-/Sites-master-catalog-ocuk/default/dwbb69330d/images/data/product/b7/4e2896/4b7a9738f51c46e4f840ce4545871d62f2428819.png?sw=500",
+    "matchedTitle": "G.Skill Trident Z5 Royal NEO RGB EXPO 32GB (2x16GB) DDR5 PC5-48000C28 6000MHz - Silver",
+    "retailer": "Overclockers UK"
+  },
+  "g-skill-trident-z5-neo-rgb-64gb-ddr5-6000-2x32gb": {
+    "name": "G.Skill Trident Z5 Neo RGB 64GB DDR5-6000 (2x32GB)",
+    "file": "img/parts/g-skill-trident-z5-neo-rgb-64gb-ddr5-6000-2x32gb.webp",
+    "source": "https://www.overclockers.co.uk/dw/image/v2/BLRM_PRD/on/demandware.static/-/Sites-master-catalog-ocuk/default/dw74b17191/images/data/product/db/afd2f9/7127f84a1f53d476aee0887eaa7672c4ea39b646.jpg?sw=500",
+    "matchedTitle": "G.Skill Trident Z5 Neo EXPO/XMP RGB 64GB (2x32GB) DDR5 PC5-48000C30 6000MHz Dual Channel Kit",
+    "retailer": "Overclockers UK"
+  },
+  "gigabyte-b550m-ds3h": {
+    "name": "Gigabyte B550M DS3H",
+    "file": "img/parts/gigabyte-b550m-ds3h.webp",
+    "source": "https://www.overclockers.co.uk/dw/image/v2/BLRM_PRD/on/demandware.static/-/Sites-master-catalog-ocuk/default/dw33a36a85/images/data/product/42/7de1f1/16d5e77dd01bd41f456d26de9f944e5822183bbe.png?sw=500",
+    "matchedTitle": "Gigabyte B550M DS3H AC R2 (AMD AM4) B550 Micro-ATX Motherboard",
+    "retailer": "Overclockers UK"
+  },
+  "gigabyte-b650-eagle-ax": {
+    "name": "Gigabyte B650 Eagle AX",
+    "file": "img/parts/gigabyte-b650-eagle-ax.webp",
+    "source": "https://www.overclockers.co.uk/dw/image/v2/BLRM_PRD/on/demandware.static/-/Sites-master-catalog-ocuk/default/dw9c4a0f41/images/data/product/b6/2a7ae1/da096cbea8d194b719b80e71e3127fdb5f0e9a76.jpg?sw=500",
+    "matchedTitle": "Gigabyte B650 EAGLE AX (Socket AM5) DDR5 ATX Motherboard",
+    "retailer": "Overclockers UK"
+  },
+  "gigabyte-b760m-gaming-plus-wifi-ddr4": {
+    "name": "Gigabyte B760M Gaming Plus WiFi DDR4",
+    "file": "img/parts/gigabyte-b760m-gaming-plus-wifi-ddr4.webp",
+    "source": "https://www.overclockers.co.uk/dw/image/v2/BLRM_PRD/on/demandware.static/-/Sites-master-catalog-ocuk/default/dwf99c4912/images/data/product/4b/a31f1e/6420dd7eba007cb0a99cefa07f9eeeb13c4bc763.jpg?sw=500",
+    "matchedTitle": "Gigabyte B760M GAMING PLUS WIFI DDR4 (LGA 1700) DDR4 Micro-ATX Motherboard",
+    "retailer": "Overclockers UK"
+  },
+  "gigabyte-b850-aorus-elite-wifi7": {
+    "name": "Gigabyte B850 Aorus Elite WiFi7",
+    "file": "img/parts/gigabyte-b850-aorus-elite-wifi7.webp",
+    "source": "https://www.overclockers.co.uk/dw/image/v2/BLRM_PRD/on/demandware.static/-/Sites-master-catalog-ocuk/default/dwe991421a/images/data/product/23/a815a8/4499d026b1aa72138ab128c51a30ca169569637a.jpg?sw=500",
+    "matchedTitle": "Gigabyte B850 Aorus Elite WIFI7 (Socket AM5) DDR5 ATX Motherboard",
+    "retailer": "Overclockers UK"
+  },
+  "gigabyte-geforce-rtx-5060-windforce-8gb": {
+    "name": "Gigabyte GeForce RTX 5060 Windforce 8GB",
+    "file": "img/parts/gigabyte-geforce-rtx-5060-windforce-8gb.webp",
+    "source": "https://www.overclockers.co.uk/dw/image/v2/BLRM_PRD/on/demandware.static/-/Sites-master-catalog-ocuk/default/dwf91d65fa/images/data/product/3c/886cb8/7d32fea6de573e9b2c05f09bf230e6fb37291007.png?sw=500",
+    "matchedTitle": "Gigabyte GeForce RTX 5060 WINDFORCE 8GB PCI-Express Graphics Card",
+    "retailer": "Overclockers UK"
+  },
+  "gigabyte-geforce-rtx-5070-ti-windforce-16gb": {
+    "name": "Gigabyte GeForce RTX 5070 Ti Windforce 16GB",
+    "file": "img/parts/gigabyte-geforce-rtx-5070-ti-windforce-16gb.webp",
+    "source": "https://www.overclockers.co.uk/dw/image/v2/BLRM_PRD/on/demandware.static/-/Sites-master-catalog-ocuk/default/dwc0c986a8/images/data/product/04/cfb13f/3d70ce8e33f7c2aa9c0c3a9ed417ae7d2d2757c7.jpg?sw=500",
+    "matchedTitle": "Gigabyte GeForce RTX 5070 Ti Windforce SFF 16GB GDDR7 PCI-Express Graphics Card",
+    "retailer": "Overclockers UK"
+  },
+  "gigabyte-x670e-aorus-master": {
+    "name": "Gigabyte X670E Aorus Master",
+    "file": "img/parts/gigabyte-x670e-aorus-master.webp",
+    "source": "https://www.overclockers.co.uk/dw/image/v2/BLRM_PRD/on/demandware.static/-/Sites-master-catalog-ocuk/default/dwa8b795f5/images/data/product/8c/0f9981/1e8d32673ea9d0b5d322fb5e26bbf3caeb1f7d50.jpg?sw=500",
+    "matchedTitle": "B Grade Gigabyte X670E Aorus Master (Socket AM5) DDR5 ATX Motherboard",
+    "retailer": "Overclockers UK"
+  },
+  "gigabyte-x870-gaming-wifi6": {
+    "name": "Gigabyte X870 Gaming WiFi6",
+    "file": "img/parts/gigabyte-x870-gaming-wifi6.webp",
+    "source": "https://www.overclockers.co.uk/dw/image/v2/BLRM_PRD/on/demandware.static/-/Sites-master-catalog-ocuk/default/dw76ad5c63/images/data/product/0d/f548d8/3aa8a3ca13c5664af7a2b3b68d90f9d4a6f691d0.png?sw=500",
+    "matchedTitle": "Gigabyte X870 GAMING WIFI6 (Socket AM5) DDR5 ATX Motherboard",
+    "retailer": "Overclockers UK"
+  },
+  "gigabyte-x870e-aorus-elite-wifi7": {
+    "name": "Gigabyte X870E Aorus Elite WiFi7",
+    "file": "img/parts/gigabyte-x870e-aorus-elite-wifi7.webp",
+    "source": "https://www.overclockers.co.uk/dw/image/v2/BLRM_PRD/on/demandware.static/-/Sites-master-catalog-ocuk/default/dwe008424b/images/data/product/4c/f4a3d4/ada47c1cc920c0f831691bf21c2fbf2a7b911428.png?sw=500",
+    "matchedTitle": "Gigabyte X870E Aorus Elite WIFI7 (Socket AM5) DDR5 ATX Motherboard",
+    "retailer": "Overclockers UK"
+  },
+  "gigabyte-z790-aorus-elite-ax": {
+    "name": "Gigabyte Z790 Aorus Elite AX",
+    "file": "img/parts/gigabyte-z790-aorus-elite-ax.webp",
+    "source": "https://www.overclockers.co.uk/dw/image/v2/BLRM_PRD/on/demandware.static/-/Sites-master-catalog-ocuk/default/dwe36b118f/images/data/product/39/27624f/5287cd8b02366516e851de56c7547fe5f67448c8.jpg?sw=500",
+    "matchedTitle": "B Grade Gigabyte Z790 Aorus Elite AX (LGA 1700) DDR5 ATX Motherboard",
+    "retailer": "Overclockers UK"
+  },
+  "gigabyte-z890-aorus-elite-wifi7": {
+    "name": "Gigabyte Z890 Aorus Elite WiFi7",
+    "file": "img/parts/gigabyte-z890-aorus-elite-wifi7.webp",
+    "source": "https://www.overclockers.co.uk/dw/image/v2/BLRM_PRD/on/demandware.static/-/Sites-master-catalog-ocuk/default/dwcfe99db1/images/data/product/4a/e01171/3c9264200d9803bc701e6a7461015ad04aa55cdd.jpg?sw=500",
+    "matchedTitle": "B GRADE Gigabyte Z890 AORUS ELITE WIFI7 (LGA1851) DDR5 ATX Motherboard",
+    "retailer": "Overclockers UK"
+  },
+  "hyte-x50": {
+    "name": "Hyte X50",
+    "file": "img/parts/hyte-x50.webp",
+    "source": "https://www.overclockers.co.uk/dw/image/v2/BLRM_PRD/on/demandware.static/-/Sites-master-catalog-ocuk/default/dw46df6cc8/images/data/product/b7/69cf17/61f16b23700c91516edde5809054a751a95b9047.jpg?sw=500",
+    "matchedTitle": "HYTE X50 ATX Mid-Tower PC Case Strawberry Milk",
+    "retailer": "Overclockers UK"
+  },
+  "hyte-y40": {
+    "name": "Hyte Y40",
+    "file": "img/parts/hyte-y40.webp",
+    "source": "https://www.overclockers.co.uk/dw/image/v2/BLRM_PRD/on/demandware.static/-/Sites-master-catalog-ocuk/default/dwccce3f55/images/data/product/53/b7ebde/7b2a7749dcec629a57526d6736685d5a6530eaf9.jpg?sw=500",
+    "matchedTitle": "HYTE Y40 Mid-Tower ATX Case - Red",
+    "retailer": "Overclockers UK"
+  },
+  "intel-arc-a380-6gb": {
+    "name": "Intel Arc A380 6GB",
+    "file": "img/parts/intel-arc-a380-6gb.webp",
+    "source": "https://www.overclockers.co.uk/dw/image/v2/BLRM_PRD/on/demandware.static/-/Sites-master-catalog-ocuk/default/dwac1abc65/images/data/product/42/84c662/08e650d1c132e369dd7e22c3901c1b9f7f40d27d.jpg?sw=500",
+    "matchedTitle": "Sparkle Intel ARC A380 ELF Edition 6GB GDDR6 Graphics Card",
+    "retailer": "Overclockers UK"
+  },
+  "intel-core-i3-12100": {
+    "name": "Intel Core i3-12100",
+    "file": "img/parts/intel-core-i3-12100.webp",
+    "source": "https://www.overclockers.co.uk/dw/image/v2/BLRM_PRD/on/demandware.static/-/Sites-master-catalog-ocuk/default/dw1568e0d4/images/data/product/e4/5a2124/c55f343a2d6dff5b44a7f4ec3b8d54d0556111ca.jpg?sw=500",
+    "matchedTitle": "Intel Core i3-12100 3.30GHz (Alder Lake) Socket LGA1700 Processor - Retail",
+    "retailer": "Overclockers UK"
+  },
+  "intel-core-i3-12100f": {
+    "name": "Intel Core i3-12100F",
+    "file": "img/parts/intel-core-i3-12100f.webp",
+    "source": "https://www.overclockers.co.uk/dw/image/v2/BLRM_PRD/on/demandware.static/-/Sites-master-catalog-ocuk/default/dwee1251e9/images/data/product/1b/8a741c/b04528d8c51cdfb5c156ae197e73bcb8fb2674eb.jpg?sw=500",
+    "matchedTitle": "Intel Core i3-12100F 3.30GHz (Alder Lake) Socket LGA1700 Processor - Retail",
+    "retailer": "Overclockers UK"
+  },
+  "intel-core-i3-14100f": {
+    "name": "Intel Core i3-14100F",
+    "file": "img/parts/intel-core-i3-14100f.webp",
+    "source": "https://www.overclockers.co.uk/dw/image/v2/BLRM_PRD/on/demandware.static/-/Sites-master-catalog-ocuk/default/dw74c47963/images/data/product/a6/f62283/8a69d4905d0a3d5ecc36f10df94680340883ccee.jpg?sw=500",
+    "matchedTitle": "Intel Core i3-14100F (Raptor Lake) Socket LGA1700 Processor - Retail",
+    "retailer": "Overclockers UK"
+  },
+  "intel-core-i5-11400f": {
+    "name": "Intel Core i5-11400F",
+    "file": "img/parts/intel-core-i5-11400f.webp",
+    "source": "https://www.overclockers.co.uk/dw/image/v2/BLRM_PRD/on/demandware.static/-/Sites-master-catalog-ocuk/default/dwf561fb64/images/data/product/29/9607db/853fff5203baae5b6fe4a5b145ecfc9108a5f2db.jpg?sw=500",
+    "matchedTitle": "Intel Core i5-11400F 2.60GHz (Rocket Lake) Socket LGA1200 Processor - Retail",
+    "retailer": "Overclockers UK"
+  },
+  "intel-core-i5-12400": {
+    "name": "Intel Core i5-12400",
+    "file": "img/parts/intel-core-i5-12400.webp",
+    "source": "https://www.overclockers.co.uk/dw/image/v2/BLRM_PRD/on/demandware.static/-/Sites-master-catalog-ocuk/default/dwae8d44f0/images/data/product/b5/808fad/61d7258ad2672e30bca9f91a04fb7831ca22f786.jpg?sw=500",
+    "matchedTitle": "Intel Core i5-12400 2.50GHz (Alder Lake) Socket LGA1700 Processor - Retail",
+    "retailer": "Overclockers UK"
+  },
+  "intel-core-i5-12400f": {
+    "name": "Intel Core i5-12400F",
+    "file": "img/parts/intel-core-i5-12400f.webp",
+    "source": "https://www.overclockers.co.uk/dw/image/v2/BLRM_PRD/on/demandware.static/-/Sites-master-catalog-ocuk/default/dw1810eaf2/images/data/product/62/386dbd/525855aa9f6c0576d04f1c615c72677cf0aa7fb4.jpg?sw=500",
+    "matchedTitle": "Intel Core i5-12400F 2.50GHz (Alder Lake) Socket LGA1700 Processor - Retail",
+    "retailer": "Overclockers UK"
+  },
+  "intel-core-i5-12600k": {
+    "name": "Intel Core i5-12600K",
+    "file": "img/parts/intel-core-i5-12600k.webp",
+    "source": "https://www.overclockers.co.uk/dw/image/v2/BLRM_PRD/on/demandware.static/-/Sites-master-catalog-ocuk/default/dw5ca4bc43/images/data/product/ba/206f8f/9d60c2a8abd9612b21d15aac23b19711e53b74c0.jpg?sw=500",
+    "matchedTitle": "Intel Core i5-12600K 3.70GHz (Alder Lake) Socket LGA1700 Processor - Retail",
+    "retailer": "Overclockers UK"
+  },
+  "intel-core-i5-12600kf": {
+    "name": "Intel Core i5-12600KF",
+    "file": "img/parts/intel-core-i5-12600kf.webp",
+    "source": "https://www.overclockers.co.uk/dw/image/v2/BLRM_PRD/on/demandware.static/-/Sites-master-catalog-ocuk/default/dw04f8c70b/images/data/product/80/6c3940/7f7bbcbf0943b86d3c3397a709c85d25f847744f.jpg?sw=500",
+    "matchedTitle": "Intel Core i5-12600KF 3.70GHz (Alder Lake) Socket LGA1700 Processor - Retail",
+    "retailer": "Overclockers UK"
+  },
+  "intel-core-i5-13400f": {
+    "name": "Intel Core i5-13400F",
+    "file": "img/parts/intel-core-i5-13400f.webp",
+    "source": "https://www.overclockers.co.uk/dw/image/v2/BLRM_PRD/on/demandware.static/-/Sites-master-catalog-ocuk/default/dw55ae21d9/images/data/product/e7/221128/af20676a9614934c613d7e34258903bbdc36861d.jpg?sw=500",
+    "matchedTitle": "Intel Core i5-13400F (Raptor Lake) Socket LGA1700 Processor - Retail",
+    "retailer": "Overclockers UK"
+  },
+  "intel-core-i5-13600kf": {
+    "name": "Intel Core i5-13600KF",
+    "file": "img/parts/intel-core-i5-13600kf.webp",
+    "source": "https://www.overclockers.co.uk/dw/image/v2/BLRM_PRD/on/demandware.static/-/Sites-master-catalog-ocuk/default/dw7535a294/images/data/product/0e/990a5e/7949f769efd438b2324ddeb8d9d72ff360341a9d.jpg?sw=500",
+    "matchedTitle": "Intel Core i5-13600KF (Raptor Lake) Socket LGA1700 Processor - Retail",
+    "retailer": "Overclockers UK"
+  },
+  "intel-core-i7-12700k": {
+    "name": "Intel Core i7-12700K",
+    "file": "img/parts/intel-core-i7-12700k.webp",
+    "source": "https://www.overclockers.co.uk/dw/image/v2/BLRM_PRD/on/demandware.static/-/Sites-master-catalog-ocuk/default/dw1db4c41c/images/data/product/50/dcca29/b68bdd02b502c843789d865cd47c328a80f63cef.jpg?sw=500",
+    "matchedTitle": "Intel Core i7-12700K 3.60GHz (Alder Lake) Socket LGA1700 Processor - Retail",
+    "retailer": "Overclockers UK"
+  },
+  "intel-core-i7-13700k": {
+    "name": "Intel Core i7-13700K",
+    "file": "img/parts/intel-core-i7-13700k.webp",
+    "source": "https://www.overclockers.co.uk/dw/image/v2/BLRM_PRD/on/demandware.static/-/Sites-master-catalog-ocuk/default/dwcb3c9f2f/images/data/product/b1/f46f97/35759de88d3207681a5d408e9a210f9667c7e70e.jpg?sw=500",
+    "matchedTitle": "Intel Core i7-13700K (Raptor Lake) Socket LGA1700 Processor - Retail",
+    "retailer": "Overclockers UK"
+  },
+  "intel-core-i7-13700kf": {
+    "name": "Intel Core i7-13700KF",
+    "file": "img/parts/intel-core-i7-13700kf.webp",
+    "source": "https://www.overclockers.co.uk/dw/image/v2/BLRM_PRD/on/demandware.static/-/Sites-master-catalog-ocuk/default/dw5d596518/images/data/product/9b/b52aae/ddc69530e999c1fc50a2d1cfc5983b2c8da024c5.jpg?sw=500",
+    "matchedTitle": "Intel Core i7-13700KF (Raptor Lake) Socket LGA1700 Processor - Retail",
+    "retailer": "Overclockers UK"
+  },
+  "intel-core-i9-12900k": {
+    "name": "Intel Core i9-12900K",
+    "file": "img/parts/intel-core-i9-12900k.webp",
+    "source": "https://www.overclockers.co.uk/dw/image/v2/BLRM_PRD/on/demandware.static/-/Sites-master-catalog-ocuk/default/dw161aa258/images/data/product/37/4f30b5/01b5f69f5a395896e7e739bff9c36b6c66afdd02.jpg?sw=500",
+    "matchedTitle": "Intel Core i9-12900K 3.20GHz (Alder Lake) Socket LGA1700 Processor - Retail",
+    "retailer": "Overclockers UK"
+  },
+  "intel-core-i9-13900k": {
+    "name": "Intel Core i9-13900K",
+    "file": "img/parts/intel-core-i9-13900k.webp",
+    "source": "https://www.overclockers.co.uk/dw/image/v2/BLRM_PRD/on/demandware.static/-/Sites-master-catalog-ocuk/default/dw8844b4e2/images/data/product/98/ccf0fe/89d3adbc4ed50d01ddf83d29a2f60e28a64ff886.jpg?sw=500",
+    "matchedTitle": "Intel Core i9-13900K (Raptor Lake) Socket LGA1700 Processor - Retail",
+    "retailer": "Overclockers UK"
+  },
+  "intel-core-i9-14900k": {
+    "name": "Intel Core i9-14900K",
+    "file": "img/parts/intel-core-i9-14900k.webp",
+    "source": "https://www.overclockers.co.uk/dw/image/v2/BLRM_PRD/on/demandware.static/-/Sites-master-catalog-ocuk/default/dw6320cad6/images/data/product/21/cb4105/2482189949af9e788ede89f81393369bc4bba662.jpg?sw=500",
+    "matchedTitle": "B Grade Intel Core i9-14900K (Raptor Lake-S) Socket LGA1700 Processor - Retail",
+    "retailer": "Overclockers UK"
+  },
+  "intel-core-ultra-7-265k": {
+    "name": "Intel Core Ultra 7 265K",
+    "file": "img/parts/intel-core-ultra-7-265k.webp",
+    "source": "https://www.overclockers.co.uk/dw/image/v2/BLRM_PRD/on/demandware.static/-/Sites-master-catalog-ocuk/default/dwe3240d86/images/data/product/48/5041e8/53893dd46ec13eb3c2ff6977c6bb56ab140c9c70.png?sw=500",
+    "matchedTitle": "B GRADE Intel Core Ultra 7 265K (Arrow Lake) Socket LGA 1851 Processor - Retail",
+    "retailer": "Overclockers UK"
+  },
+  "intel-core-ultra-9-285k": {
+    "name": "Intel Core Ultra 9 285K",
+    "file": "img/parts/intel-core-ultra-9-285k.webp",
+    "source": "https://www.overclockers.co.uk/dw/image/v2/BLRM_PRD/on/demandware.static/-/Sites-master-catalog-ocuk/default/dw0c7bac46/images/data/product/38/9996da/de23b7fd3a01f179f9363b33faf9ebbea5e8937b.png?sw=500",
+    "matchedTitle": "B GRADE Intel Core Ultra 9 285K (Arrow Lake) Socket LGA 1851 Processor - Retail",
+    "retailer": "Overclockers UK"
+  },
+  "jonsbo-d31-mesh": {
+    "name": "Jonsbo D31 Mesh",
+    "file": "img/parts/jonsbo-d31-mesh.webp",
+    "source": "https://www.overclockers.co.uk/dw/image/v2/BLRM_PRD/on/demandware.static/-/Sites-master-catalog-ocuk/default/dw923e2fbc/images/data/product/fb/6d433b/1f01d09eb703699729b451a5b11ec73a54be52bd.png?sw=500",
+    "matchedTitle": "Jonsbo D31 Mesh Micro-ATX PC Case &ndash; White, Tempered Glass",
+    "retailer": "Overclockers UK"
+  },
+  "jonsbo-n5": {
+    "name": "Jonsbo N5",
+    "file": "img/parts/jonsbo-n5.webp",
+    "source": "https://www.overclockers.co.uk/dw/image/v2/BLRM_PRD/on/demandware.static/-/Sites-master-catalog-ocuk/default/dw7025a7d6/images/data/product/cb/07c21a/1f5dae4ffbf8f83216124b6d84defd81957e4184.jpg?sw=500",
+    "matchedTitle": "Jonsbo N5 E-ATX NAS Case - Black",
+    "retailer": "Overclockers UK"
+  },
+  "jonsbo-tk-1": {
+    "name": "Jonsbo TK-1",
+    "file": "img/parts/jonsbo-tk-1.webp",
+    "source": "https://www.overclockers.co.uk/dw/image/v2/BLRM_PRD/on/demandware.static/-/Sites-master-catalog-ocuk/default/dwb1e9b6aa/images/data/product/e2/e9ff08/ab5245579bdb19f9538521e7c4e6a710e89f834f.jpg?sw=500",
+    "matchedTitle": "Jonsbo TK-1 2.0 Micro-ATX Case, Tempered Glass - Black",
+    "retailer": "Overclockers UK"
+  },
+  "kingston-fury-beast-16gb-ddr4-3200-2x8gb": {
+    "name": "Kingston Fury Beast 16GB DDR4-3200 (2x8GB)",
+    "file": "img/parts/kingston-fury-beast-16gb-ddr4-3200-2x8gb.webp",
+    "source": "https://www.overclockers.co.uk/dw/image/v2/BLRM_PRD/on/demandware.static/-/Sites-master-catalog-ocuk/default/dwf1f4e25f/images/data/product/2b/f0f038/3de29fc53ff30d91787529b8be807f1f54053598.jpg?sw=500",
+    "matchedTitle": "Kingston Fury Beast 16GB (2x8GB) DDR4 PC4-25600C16 3200MHz Dual Channel Kit",
+    "retailer": "Overclockers UK"
+  },
+  "kingston-fury-beast-32gb-ddr4-3600-2x16gb": {
+    "name": "Kingston Fury Beast 32GB DDR4-3600 (2x16GB)",
+    "file": "img/parts/kingston-fury-beast-32gb-ddr4-3600-2x16gb.webp",
+    "source": "https://www.overclockers.co.uk/dw/image/v2/BLRM_PRD/on/demandware.static/-/Sites-master-catalog-ocuk/default/dw5cf5861b/images/data/product/19/5ef473/f1b695dfaf7e5ef3c7220b56867d0d9135c0e219.jpg?sw=500",
+    "matchedTitle": "Kingston Fury Beast 32GB (2x16GB) DDR4 PC4-28800C18 3600MHz Dual Channel Kit",
+    "retailer": "Overclockers UK"
+  },
+  "kingston-fury-beast-64gb-ddr4-3200-2x32gb": {
+    "name": "Kingston Fury Beast 64GB DDR4-3200 (2x32GB)",
+    "file": "img/parts/kingston-fury-beast-64gb-ddr4-3200-2x32gb.webp",
+    "source": "https://www.overclockers.co.uk/dw/image/v2/BLRM_PRD/on/demandware.static/-/Sites-master-catalog-ocuk/default/dwf85e0d7b/images/data/product/e8/87211e/aa923fd9aa870600bc635b16070af82a959dba74.jpg?sw=500",
+    "matchedTitle": "Kingston Fury Beast 64GB (2x32GB) DDR4 PC4-28800C16 3200MHz Dual Channel Kit",
+    "retailer": "Overclockers UK"
+  },
+  "kingston-fury-beast-64gb-ddr5-6000-2x32gb": {
+    "name": "Kingston Fury Beast 64GB DDR5-6000 (2x32GB)",
+    "file": "img/parts/kingston-fury-beast-64gb-ddr5-6000-2x32gb.webp",
+    "source": "https://www.overclockers.co.uk/dw/image/v2/BLRM_PRD/on/demandware.static/-/Sites-master-catalog-ocuk/default/dw50a5adb2/images/data/product/d0/29d209/867bb0d90b7006464e45fc53fc94021c589c01ff.jpg?sw=500",
+    "matchedTitle": "Kingston FURY Beast EXPO/XMP 64GB (2x32GB) DDR5 C36 6000MHz Dual Channel Kit - Black",
+    "retailer": "Overclockers UK"
+  },
+  "kingston-fury-beast-rgb-32gb-ddr5-6000-2x16gb": {
+    "name": "Kingston Fury Beast RGB 32GB DDR5-6000 (2x16GB)",
+    "file": "img/parts/kingston-fury-beast-rgb-32gb-ddr5-6000-2x16gb.webp",
+    "source": "https://www.overclockers.co.uk/dw/image/v2/BLRM_PRD/on/demandware.static/-/Sites-master-catalog-ocuk/default/dw309cac59/images/data/product/3b/6548d6/9e16468e2e8518763c8918879ef58620334c42bf.jpg?sw=500",
+    "matchedTitle": "Kingston FURY Beast EXPO/XMP RGB 32GB (2x16GB) DDR5 PC5-48000C36 6000MHz Dual Channel Kit",
+    "retailer": "Overclockers UK"
+  },
+  "kingston-fury-renegade-32gb-ddr4-3600-2x16gb": {
+    "name": "Kingston Fury Renegade 32GB DDR4-3600 (2x16GB)",
+    "file": "img/parts/kingston-fury-renegade-32gb-ddr4-3600-2x16gb.webp",
+    "source": "https://www.overclockers.co.uk/dw/image/v2/BLRM_PRD/on/demandware.static/-/Sites-master-catalog-ocuk/default/dwaeda8f5e/images/data/product/7b/89feb0/bd6392a45692aeb04ceb02656f9d9f425755d944.jpg?sw=500",
+    "matchedTitle": "Kingston Fury Renegade 32GB (2x16GB) DDR4 PC4-28800C17 3600MHz Dual Channel Kit (KF436C16RB1K2/32)",
+    "retailer": "Overclockers UK"
+  },
+  "kingston-fury-renegade-32gb-ddr5-6400-2x16gb": {
+    "name": "Kingston Fury Renegade 32GB DDR5-6400 (2x16GB)",
+    "file": "img/parts/kingston-fury-renegade-32gb-ddr5-6400-2x16gb.webp",
+    "source": "https://www.overclockers.co.uk/dw/image/v2/BLRM_PRD/on/demandware.static/-/Sites-master-catalog-ocuk/default/dw9842caea/images/data/product/1c/8c7abe/a31fce41c96bbe93e2ce2474f39b9834040352f6.jpg?sw=500",
+    "matchedTitle": "Kingston FURY Renegade XMP 32GB (2x16GB) DDR5 PC5-51200C32 6400MHz Dual Channel Kit",
+    "retailer": "Overclockers UK"
+  },
+  "kolink-observatory-hf-mesh": {
+    "name": "Kolink Observatory HF Mesh",
+    "file": "img/parts/kolink-observatory-hf-mesh.webp",
+    "source": "https://www.overclockers.co.uk/dw/image/v2/BLRM_PRD/on/demandware.static/-/Sites-master-catalog-ocuk/default/dw3bd89bfb/images/data/product/e4/72b451/097d9b2c955f3fff3072a3e50d566b8d6f86ff0b.jpg?sw=500",
+    "matchedTitle": "Kolink Observatory HF Mesh ARGB Midi Tower Case - Black",
+    "retailer": "Overclockers UK"
+  },
+  "lexar-nm790-1tb-nvme-ssd": {
+    "name": "Lexar NM790 1TB NVMe SSD",
+    "file": "img/parts/lexar-nm790-1tb-nvme-ssd.webp",
+    "source": "https://www.overclockers.co.uk/dw/image/v2/BLRM_PRD/on/demandware.static/-/Sites-master-catalog-ocuk/default/dwaec4ae37/images/data/product/90/4b6a96/8261228d401f2039acc230551631e12c1cf39b54.jpg?sw=500",
+    "matchedTitle": "Lexar NM790 1TB SSD NVMe PCIe 4.0 M.2 Solid State Drive (LNM790X001T-RNNNG)",
+    "retailer": "Overclockers UK"
+  },
+  "lexar-nm790-2tb-nvme-ssd": {
+    "name": "Lexar NM790 2TB NVMe SSD",
+    "file": "img/parts/lexar-nm790-2tb-nvme-ssd.webp",
+    "source": "https://www.overclockers.co.uk/dw/image/v2/BLRM_PRD/on/demandware.static/-/Sites-master-catalog-ocuk/default/dwdfd07aac/images/data/product/7c/a18f95/9f2df2798f82ab44116a704c1a3f42d0ecc0cb33.jpg?sw=500",
+    "matchedTitle": "Lexar NM790 2TB SSD NVMe PCIe 4.0 M.2 Solid State Drive (LNM790X002T-RNNNG)",
+    "retailer": "Overclockers UK"
+  },
+  "lian-li-a3-matx": {
+    "name": "Lian Li A3-mATX",
+    "file": "img/parts/lian-li-a3-matx.webp",
+    "source": "https://www.overclockers.co.uk/dw/image/v2/BLRM_PRD/on/demandware.static/-/Sites-master-catalog-ocuk/default/dwecf09504/images/data/product/33/ba0150/68d3f2cc7445e527faff6ee52f3a636113eea67b.jpg?sw=500",
+    "matchedTitle": "Lian Li A3 mATX White",
+    "retailer": "Overclockers UK"
+  },
+  "lian-li-edge-1000w-platinum": {
+    "name": "Lian Li Edge 1000W Platinum",
+    "file": "img/parts/lian-li-edge-1000w-platinum.webp",
+    "source": "https://www.overclockers.co.uk/dw/image/v2/BLRM_PRD/on/demandware.static/-/Sites-master-catalog-ocuk/default/dwcc93cec8/images/data/product/3a/fbf64a/cfcb176f852b857da33ac8ba26a21b34b71cdec5.jpg?sw=500",
+    "matchedTitle": "Lian Li EDGE V2 USB Hub 1000W ATX 3.1 PCIe 5.1 80 Plus Platinum Modular Power Supply",
+    "retailer": "Overclockers UK"
+  },
+  "lian-li-edge-850w-gold": {
+    "name": "Lian Li Edge 850W Gold",
+    "file": "img/parts/lian-li-edge-850w-gold.webp",
+    "source": "https://www.overclockers.co.uk/dw/image/v2/BLRM_PRD/on/demandware.static/-/Sites-master-catalog-ocuk/default/dw80dbf0fb/images/data/product/6d/cf8f25/c3105dae6d5aa126b9f5e94a5510cfad2189c4b3.jpg?sw=500",
+    "matchedTitle": "Lian Li EDGE V2 850W ATX 3.1 PCIe 5.1 80 Plus Gold Modular Power Supply",
+    "retailer": "Overclockers UK"
+  },
+  "lian-li-lancool-207": {
+    "name": "Lian Li Lancool 207",
+    "file": "img/parts/lian-li-lancool-207.webp",
+    "source": "https://www.overclockers.co.uk/dw/image/v2/BLRM_PRD/on/demandware.static/-/Sites-master-catalog-ocuk/default/dw7b64666d/images/data/product/66/557440/749d5df4227cbc7702134d791c951cbb38bb9b60.png?sw=500",
+    "matchedTitle": "Lian Li Lancool 207 - White",
+    "retailer": "Overclockers UK"
+  },
+  "lian-li-o11-air-mini": {
+    "name": "Lian Li O11 Air Mini",
+    "file": "img/parts/lian-li-o11-air-mini.webp",
+    "source": "https://www.overclockers.co.uk/dw/image/v2/BLRM_PRD/on/demandware.static/-/Sites-master-catalog-ocuk/default/dw8bb72803/images/data/product/82/4f2610/3d0dcc4bdf866f06f992c01acf5bc16b0e2eaf41.jpg?sw=500",
+    "matchedTitle": "Lian Li O11 AIR MINI optional radiator Offset Mounting Bracket",
+    "retailer": "Overclockers UK"
+  },
+  "lian-li-o11-dynamic-mini": {
+    "name": "Lian Li O11 Dynamic Mini",
+    "file": "img/parts/lian-li-o11-dynamic-mini.webp",
+    "source": "https://www.overclockers.co.uk/dw/image/v2/BLRM_PRD/on/demandware.static/-/Sites-master-catalog-ocuk/default/dwe125d383/images/data/product/8c/a893aa/b25a34a98895197e0a93e48624a569b1cf22b2fc.jpg?sw=500",
+    "matchedTitle": "Lian Li O11 Dynamic Mini Midi-Tower Case - Black",
+    "retailer": "Overclockers UK"
+  },
+  "lian-li-o11-vision-compact": {
+    "name": "Lian Li O11 Vision Compact",
+    "file": "img/parts/lian-li-o11-vision-compact.webp",
+    "source": "https://www.overclockers.co.uk/dw/image/v2/BLRM_PRD/on/demandware.static/-/Sites-master-catalog-ocuk/default/dwfe86ce4e/images/data/product/fe/8e3b88/f175627abaf607013b19590baa830c24005a9659.jpg?sw=500",
+    "matchedTitle": "Lian Li O11 Vision Compact White",
+    "retailer": "Overclockers UK"
+  },
+  "lian-li-vector-v100": {
+    "name": "Lian Li Vector V100",
+    "file": "img/parts/lian-li-vector-v100.webp",
+    "source": "https://www.overclockers.co.uk/dw/image/v2/BLRM_PRD/on/demandware.static/-/Sites-master-catalog-ocuk/default/dw589082c0/images/data/product/d9/901302/9c6c92f944cae3e9773e4c8537869378f23cf131.png?sw=500",
+    "matchedTitle": "Lian Li Vector V100 Mid Tower Case - White",
+    "retailer": "Overclockers UK"
+  },
+  "logitech-g305-lightspeed": {
+    "name": "Logitech G305 Lightspeed",
+    "file": "img/parts/logitech-g305-lightspeed.webp",
+    "source": "https://www.overclockers.co.uk/dw/image/v2/BLRM_PRD/on/demandware.static/-/Sites-master-catalog-ocuk/default/dwdce42df5/images/data/product/ef/bfa23c/a8b0e7714ebd4769440534134a3f5594cfe08d6c.png?sw=500",
+    "matchedTitle": "Logitech G305 Lightspeed Next-Generation Wireless USB Optical Gaming Mouse (910-005283)",
+    "retailer": "Overclockers UK"
+  },
+  "msi-b760-gaming-plus-wifi": {
+    "name": "MSI B760 Gaming Plus WiFi",
+    "file": "img/parts/msi-b760-gaming-plus-wifi.webp",
+    "source": "https://www.overclockers.co.uk/dw/image/v2/BLRM_PRD/on/demandware.static/-/Sites-master-catalog-ocuk/default/dw0ebc7894/images/data/product/ad/7046a7/e14cc411218fac589a070a1db28a356d6781344a.png?sw=500",
+    "matchedTitle": "MSI B760 Gaming Plus WIFI (LGA 1700) DDR5 ATX Motherboard",
+    "retailer": "Overclockers UK"
+  },
+  "msi-b850-gaming-plus-wifi": {
+    "name": "MSI B850 Gaming Plus WiFi",
+    "file": "img/parts/msi-b850-gaming-plus-wifi.webp",
+    "source": "https://www.overclockers.co.uk/dw/image/v2/BLRM_PRD/on/demandware.static/-/Sites-master-catalog-ocuk/default/dwbd2f9012/images/data/product/dd/99c724/e7591c5905ba626e312245748c62fc673140f705.png?sw=500",
+    "matchedTitle": "MSI B850 GAMING PLUS WIFI (AMD AM5) B850 ATX Motherboard",
+    "retailer": "Overclockers UK"
+  },
+  "msi-mag-a650bn-650w": {
+    "name": "MSI MAG A650BN 650W",
+    "file": "img/parts/msi-mag-a650bn-650w.webp",
+    "source": "https://www.overclockers.co.uk/dw/image/v2/BLRM_PRD/on/demandware.static/-/Sites-master-catalog-ocuk/default/dw68b56a2d/images/data/product/e9/2e3add/94dd96efcfe718dbedebfe66f704d256df3851c4.png?sw=500",
+    "matchedTitle": "MSI MAG A650BN 650W 80 Plus Bronze Power Supply",
+    "retailer": "Overclockers UK"
+  },
+  "msi-mag-a750bn-750w": {
+    "name": "MSI MAG A750BN 750W",
+    "file": "img/parts/msi-mag-a750bn-750w.webp",
+    "source": "https://www.overclockers.co.uk/dw/image/v2/BLRM_PRD/on/demandware.static/-/Sites-master-catalog-ocuk/default/dw1a5e0b25/images/data/product/e9/3858a2/47799ea4a925b86cbdb39f1cb0cb6daee07638be.jpg?sw=500",
+    "matchedTitle": "MSI MAG A750BN PCIE5 II 750W ATX 3.1 PCIe 5.1 80 Plus Bronze Power Supply",
+    "retailer": "Overclockers UK"
+  },
+  "msi-mag-a750gl-750w": {
+    "name": "MSI MAG A750GL 750W",
+    "file": "img/parts/msi-mag-a750gl-750w.webp",
+    "source": "https://www.overclockers.co.uk/dw/image/v2/BLRM_PRD/on/demandware.static/-/Sites-master-catalog-ocuk/default/dwbfd7899d/images/data/product/95/f61087/16c9e5f0bb23d555a846f168f22c56644241d89c.png?sw=500",
+    "matchedTitle": "MSI MAG A750GL ATX 3.1 PCIe 5.1 750W 80 Plus Gold Modular Power Supply",
+    "retailer": "Overclockers UK"
+  },
+  "msi-mag-a850gl-850w": {
+    "name": "MSI MAG A850GL 850W",
+    "file": "img/parts/msi-mag-a850gl-850w.webp",
+    "source": "https://www.overclockers.co.uk/dw/image/v2/BLRM_PRD/on/demandware.static/-/Sites-master-catalog-ocuk/default/dwc6643f9e/images/data/product/41/39b82f/d83499648a7ee607f2ec66bad8930d2025237c8f.png?sw=500",
+    "matchedTitle": "MSI MAG A850GL ATX 3.1 PCIe 5.1 850W 80 Plus Gold Modular Power Supply",
+    "retailer": "Overclockers UK"
+  },
+  "msi-mag-b760-tomahawk-wifi": {
+    "name": "MSI MAG B760 Tomahawk WiFi",
+    "file": "img/parts/msi-mag-b760-tomahawk-wifi.webp",
+    "source": "https://www.overclockers.co.uk/dw/image/v2/BLRM_PRD/on/demandware.static/-/Sites-master-catalog-ocuk/default/dw7cbc5bbb/images/data/product/70/78064d/73bfeae2c94a5ba5b7ee65d6c43fb05a78b01c06.png?sw=500",
+    "matchedTitle": "B Grade MSI MAG B760 Tomahawk WIFI (LGA 1700) DDR5 ATX Motherboard",
+    "retailer": "Overclockers UK"
+  },
+  "msi-mag-b850-tomahawk-wifi": {
+    "name": "MSI MAG B850 Tomahawk WiFi",
+    "file": "img/parts/msi-mag-b850-tomahawk-wifi.webp",
+    "source": "https://www.overclockers.co.uk/dw/image/v2/BLRM_PRD/on/demandware.static/-/Sites-master-catalog-ocuk/default/dw29aa4d24/images/data/product/55/cdf2da/4c95fa6c34a6ad8f9f69befe2b53623a740f9df4.png?sw=500",
+    "matchedTitle": "MSI MAG B850 TOMAHAWK WIFI (Socket AM5) DDR5 ATX Motherboard",
+    "retailer": "Overclockers UK"
+  },
+  "msi-mag-forge-320r-airflow": {
+    "name": "MSI MAG Forge 320R Airflow",
+    "file": "img/parts/msi-mag-forge-320r-airflow.webp",
+    "source": "https://www.overclockers.co.uk/dw/image/v2/BLRM_PRD/on/demandware.static/-/Sites-master-catalog-ocuk/default/dw55924cfc/images/data/product/31/8272f3/a4d47fce4ea3ce53b6a69b2d10a39bccb784b735.jpg?sw=500",
+    "matchedTitle": "MSI MAG FORGE 320R Airflow Mid-Tower Case - White",
+    "retailer": "Overclockers UK"
+  },
+  "msi-mag-pano-m100r-pz": {
+    "name": "MSI MAG Pano M100R PZ",
+    "file": "img/parts/msi-mag-pano-m100r-pz.webp",
+    "source": "https://www.overclockers.co.uk/dw/image/v2/BLRM_PRD/on/demandware.static/-/Sites-master-catalog-ocuk/default/dw8f445fb6/images/data/product/10/69ab11/13e785ec1102c1751e05d455f897e190a41ffc85.png?sw=500",
+    "matchedTitle": "B GRADE MSI MAG PANO M100R PZ - Black",
+    "retailer": "Overclockers UK"
+  },
+  "msi-mag-x870-tomahawk-wifi": {
+    "name": "MSI MAG X870 Tomahawk WiFi",
+    "file": "img/parts/msi-mag-x870-tomahawk-wifi.webp",
+    "source": "https://www.overclockers.co.uk/dw/image/v2/BLRM_PRD/on/demandware.static/-/Sites-master-catalog-ocuk/default/dw11cba271/images/data/product/b0/d475e8/db91230ab2ec27e0452a8fd9bfd16504cce07e2f.png?sw=500",
+    "matchedTitle": "MSI MAG X870 Tomahawk WIFI (Socket AM5) DDR5 ATX Motherboard",
+    "retailer": "Overclockers UK"
+  },
+  "msi-mag-z890-tomahawk-wifi": {
+    "name": "MSI MAG Z890 Tomahawk WiFi",
+    "file": "img/parts/msi-mag-z890-tomahawk-wifi.webp",
+    "source": "https://www.overclockers.co.uk/dw/image/v2/BLRM_PRD/on/demandware.static/-/Sites-master-catalog-ocuk/default/dwcd2a5961/images/data/product/88/8e575e/18ac49b3ef26645828e08d08664525dbf1d25271.png?sw=500",
+    "matchedTitle": "B GRADE MSI MAG Z890 TOMAHAWK WIFI (LGA 1851) DDR5 ATX Motherboard",
+    "retailer": "Overclockers UK"
+  },
+  "msi-mpg-sekira-500x": {
+    "name": "MSI MPG Sekira 500X",
+    "file": "img/parts/msi-mpg-sekira-500x.webp",
+    "source": "https://www.overclockers.co.uk/dw/image/v2/BLRM_PRD/on/demandware.static/-/Sites-master-catalog-ocuk/default/dw0eb55e5a/images/data/product/33/9847bb/c496cea30fab5c65962b51a381850df1af6477b5.png?sw=500",
+    "matchedTitle": "B Grade MSI MPG Sekira 500X Mid-Tower ARGB Gaming Case - Brushed Aluminium Tempe",
+    "retailer": "Overclockers UK"
+  },
+  "msi-mpg-x870e-carbon-wifi": {
+    "name": "MSI MPG X870E Carbon WiFi",
+    "file": "img/parts/msi-mpg-x870e-carbon-wifi.webp",
+    "source": "https://www.overclockers.co.uk/dw/image/v2/BLRM_PRD/on/demandware.static/-/Sites-master-catalog-ocuk/default/dwefac2819/images/data/product/88/168ac3/308f64d2a37fc8fe0d1c652f56d99dba8f82883e.png?sw=500",
+    "matchedTitle": "MSI MPG X870E CARBON WIFI (Socket AM5) DDR5 ATX Motherboard",
+    "retailer": "Overclockers UK"
+  },
+  "msi-pro-b650m-p": {
+    "name": "MSI Pro B650M-P",
+    "file": "img/parts/msi-pro-b650m-p.webp",
+    "source": "https://www.overclockers.co.uk/dw/image/v2/BLRM_PRD/on/demandware.static/-/Sites-master-catalog-ocuk/default/dw22e60868/images/data/product/3e/7084ef/bc06bb6b5c045aea4f244a6ce0eb48d2bb9fba2a.jpg?sw=500",
+    "matchedTitle": "B GRADE MSI PRO B650M-P (Socket AM5) DDR5 mATX Motherboard",
+    "retailer": "Overclockers UK"
+  },
+  "msi-pro-h610m-g-ddr4": {
+    "name": "MSI Pro H610M-G DDR4",
+    "file": "img/parts/msi-pro-h610m-g-ddr4.webp",
+    "source": "https://www.overclockers.co.uk/dw/image/v2/BLRM_PRD/on/demandware.static/-/Sites-master-catalog-ocuk/default/dw14b86b9a/images/data/product/ab/720cb5/2068d7ec9b1fa132a25ead9d3bef0ab9a2584311.jpg?sw=500",
+    "matchedTitle": "MSI PRO H610M-G DDR4 - Intel H610 DDR4 Micro-ATX Motherboard",
+    "retailer": "Overclockers UK"
+  },
+  "noctua-nh-d15": {
+    "name": "Noctua NH-D15",
+    "file": "img/parts/noctua-nh-d15.webp",
+    "source": "https://www.overclockers.co.uk/dw/image/v2/BLRM_PRD/on/demandware.static/-/Sites-master-catalog-ocuk/default/dwff0d2419/images/data/product/39/098d18/6d36695fa1f26109569b72db5330c863c9ac2e6a.jpg?sw=500",
+    "matchedTitle": "Noctua NH-D15 Dual Radiator Quiet CPU Cooler with two NH-A15 Fans",
+    "retailer": "Overclockers UK"
+  },
+  "noctua-nh-d15-g2": {
+    "name": "Noctua NH-D15 G2",
+    "file": "img/parts/noctua-nh-d15-g2.webp",
+    "source": "https://www.overclockers.co.uk/dw/image/v2/BLRM_PRD/on/demandware.static/-/Sites-master-catalog-ocuk/default/dw5033585c/images/data/product/c4/5c871c/e151a3d99d18c448beced2cdd5fcf0864f4a6df8.jpg?sw=500",
+    "matchedTitle": "Noctua NH-D15 G2 HBC Next Gen Dual Tower CPU Cooler",
+    "retailer": "Overclockers UK"
+  },
+  "noctua-nh-l9a-am5-low-profile": {
+    "name": "Noctua NH-L9a-AM5 Low Profile",
+    "file": "img/parts/noctua-nh-l9a-am5-low-profile.webp",
+    "source": "https://www.overclockers.co.uk/dw/image/v2/BLRM_PRD/on/demandware.static/-/Sites-master-catalog-ocuk/default/dw2480e0b2/images/data/product/30/977e4a/5e5f2b541fbfa0c1b2b820d161dfac7a797d3cd2.jpg?sw=500",
+    "matchedTitle": "Noctua NH-L9a-AM5 Chromax Black Low Profile CPU Cooler - 92mm",
+    "retailer": "Overclockers UK"
+  },
+  "noctua-nh-l9i": {
+    "name": "Noctua NH-L9i",
+    "file": "img/parts/noctua-nh-l9i.webp",
+    "source": "https://www.overclockers.co.uk/dw/image/v2/BLRM_PRD/on/demandware.static/-/Sites-master-catalog-ocuk/default/dw2c6044ba/images/data/product/c2/260e52/5ad4d7752f42d0ac0ec9b3ec24d436d85606c718.jpg?sw=500",
+    "matchedTitle": "Noctua NH-L9i CPU Cooler Low Profile - 92mm",
+    "retailer": "Overclockers UK"
+  },
+  "noctua-nh-l9i-17xx-low-profile": {
+    "name": "Noctua NH-L9i-17xx Low Profile",
+    "file": "img/parts/noctua-nh-l9i-17xx-low-profile.webp",
+    "source": "https://www.overclockers.co.uk/dw/image/v2/BLRM_PRD/on/demandware.static/-/Sites-master-catalog-ocuk/default/dw72399dcd/images/data/product/41/765e11/dd9b6462c91d093cadb16f81288f89b4e0b3f0f0.jpg?sw=500",
+    "matchedTitle": "Noctua NH-L9i-17xx Low Profile CPU Cooler - 92mm",
+    "retailer": "Overclockers UK"
+  },
+  "noctua-nh-u12a": {
+    "name": "Noctua NH-U12A",
+    "file": "img/parts/noctua-nh-u12a.webp",
+    "source": "https://www.overclockers.co.uk/dw/image/v2/BLRM_PRD/on/demandware.static/-/Sites-master-catalog-ocuk/default/dw4a4b22d2/images/data/product/06/f77214/203666f43aa04baa4a6afd7777d334cf453afca8.jpg?sw=500",
+    "matchedTitle": "Noctua NH-U12A High Performance CPU Cooler - 120mm",
+    "retailer": "Overclockers UK"
+  },
+  "noctua-nh-u12s": {
+    "name": "Noctua NH-U12S",
+    "file": "img/parts/noctua-nh-u12s.webp",
+    "source": "https://www.overclockers.co.uk/dw/image/v2/BLRM_PRD/on/demandware.static/-/Sites-master-catalog-ocuk/default/dw1db05546/images/data/product/44/3c32ae/02580bc0f3c3b7d8587e61909de993a57d8372c1.jpg?sw=500",
+    "matchedTitle": "Noctua NH-U12S Chromax Pure Black CPU Cooler",
+    "retailer": "Overclockers UK"
+  },
+  "palit-geforce-rtx-5060-dual-8gb": {
+    "name": "Palit GeForce RTX 5060 Dual 8GB",
+    "file": "img/parts/palit-geforce-rtx-5060-dual-8gb.webp",
+    "source": "https://www.overclockers.co.uk/dw/image/v2/BLRM_PRD/on/demandware.static/-/Sites-master-catalog-ocuk/default/dwdf146c01/images/data/product/86/3bfc47/7a3b48a8a205e657af2be4bfdb2754b088eeeea5.png?sw=500",
+    "matchedTitle": "Palit GeForce RTX 5060 Dual 8GB GDDR7 PCI-Express Graphics Card",
+    "retailer": "Overclockers UK"
+  },
+  "palit-geforce-rtx-5070-infinity-3-12gb": {
+    "name": "Palit GeForce RTX 5070 Infinity 3 12GB",
+    "file": "img/parts/palit-geforce-rtx-5070-infinity-3-12gb.webp",
+    "source": "https://www.overclockers.co.uk/dw/image/v2/BLRM_PRD/on/demandware.static/-/Sites-master-catalog-ocuk/default/dw63afa66f/images/data/product/90/70ae96/2335a076c58362f74ce82fc7f67247fdab375d57.png?sw=500",
+    "matchedTitle": "Palit GeForce RTX 5070 Infinity 3 SFF 12GB GDDR7 PCI-Express Graphics Card",
+    "retailer": "Overclockers UK"
+  },
+  "patriot-viper-steel-16gb-ddr4-3600-2x8gb": {
+    "name": "Patriot Viper Steel 16GB DDR4-3600 (2x8GB)",
+    "file": "img/parts/patriot-viper-steel-16gb-ddr4-3600-2x8gb.webp",
+    "source": "https://www.overclockers.co.uk/dw/image/v2/BLRM_PRD/on/demandware.static/-/Sites-master-catalog-ocuk/default/dw86ae36af/images/data/product/58/eeffa6/d337ef2b183f0d38d42c57b6efa4dec9fd2f6ddf.jpg?sw=500",
+    "matchedTitle": "Patriot Viper Steel 16GB (2x8GB) DDR4 PC4-28800C18 3600MHz Dual Channel Kit (PVS",
+    "retailer": "Overclockers UK"
+  },
+  "patriot-viper-venom-32gb-ddr5-6000-2x16gb": {
+    "name": "Patriot Viper Venom 32GB DDR5-6000 (2x16GB)",
+    "file": "img/parts/patriot-viper-venom-32gb-ddr5-6000-2x16gb.webp",
+    "source": "https://www.overclockers.co.uk/dw/image/v2/BLRM_PRD/on/demandware.static/-/Sites-master-catalog-ocuk/default/dw65681b62/images/data/product/73/c1577d/a52b58689fc4d0f2ed0979a47278497645a6b58d.jpg?sw=500",
+    "matchedTitle": "Patriot Viper Venom EXPO/XMP 32GB (2x16GB) DDR5 C36 6000MHz Dual Channel Kit",
+    "retailer": "Overclockers UK"
+  },
+  "phanteks-eclipse-g400a": {
+    "name": "Phanteks Eclipse G400A",
+    "file": "img/parts/phanteks-eclipse-g400a.webp",
+    "source": "https://www.overclockers.co.uk/dw/image/v2/BLRM_PRD/on/demandware.static/-/Sites-master-catalog-ocuk/default/dwf72d1198/images/data/product/4f/c4c001/54eb7cca9fa67cee9dab6cc91308af3f391ff67b.jpg?sw=500",
+    "matchedTitle": "Phanteks Eclipse G400A Case Tempered Glass DRGB Satin Black",
+    "retailer": "Overclockers UK"
+  },
+  "phanteks-enthoo-evolv-atx": {
+    "name": "Phanteks Enthoo Evolv ATX",
+    "file": "img/parts/phanteks-enthoo-evolv-atx.webp",
+    "source": "https://www.overclockers.co.uk/dw/image/v2/BLRM_PRD/on/demandware.static/-/Sites-master-catalog-ocuk/default/dwa106de2b/images/data/product/79/79c4d8/1ad20600eff42039df44746d56506ec865aa6e39.jpg?sw=500",
+    "matchedTitle": "Phanteks Enthoo Evolv Micro-ATX Glass Case - Black",
+    "retailer": "Overclockers UK"
+  },
+  "phanteks-enthoo-pro": {
+    "name": "Phanteks Enthoo Pro",
+    "file": "img/parts/phanteks-enthoo-pro.webp",
+    "source": "https://www.overclockers.co.uk/dw/image/v2/BLRM_PRD/on/demandware.static/-/Sites-master-catalog-ocuk/default/dw3106338e/images/data/product/ad/335539/f71f43c6d23bb821542c8bac20a1e7f37ef75267.jpg?sw=500",
+    "matchedTitle": "Phanteks Enthoo Pro Full Tower Case - Black",
+    "retailer": "Overclockers UK"
+  },
+  "phanteks-evolv-shift-2": {
+    "name": "Phanteks Evolv Shift 2",
+    "file": "img/parts/phanteks-evolv-shift-2.webp",
+    "source": "https://www.overclockers.co.uk/dw/image/v2/BLRM_PRD/on/demandware.static/-/Sites-master-catalog-ocuk/default/dw4122c7b0/images/data/product/52/527322/129dba7faf18476d4f1365c1e0b5229adb9e5bfa.jpg?sw=500",
+    "matchedTitle": "Phanteks Evolv Shift 2 Mini-ITX Case Tempered Glass Windows, DRGB, Black",
+    "retailer": "Overclockers UK"
+  },
+  "phanteks-evolv-x": {
+    "name": "Phanteks Evolv X",
+    "file": "img/parts/phanteks-evolv-x.webp",
+    "source": "https://www.overclockers.co.uk/dw/image/v2/BLRM_PRD/on/demandware.static/-/Sites-master-catalog-ocuk/default/dwff1e4d0d/images/data/product/3b/afd416/0c769111dc81705402142ad414662d506cd089e5.jpg?sw=500",
+    "matchedTitle": "Phanteks Enthoo Evolv X Digital Midi Tower Glass Gaming Case - Black",
+    "retailer": "Overclockers UK"
+  },
+  "phanteks-xt-pro-ultra": {
+    "name": "Phanteks XT Pro Ultra",
+    "file": "img/parts/phanteks-xt-pro-ultra.webp",
+    "source": "https://www.overclockers.co.uk/dw/image/v2/BLRM_PRD/on/demandware.static/-/Sites-master-catalog-ocuk/default/dw9383f9de/images/data/product/9c/8d619a/7fc1f9ec29f5b932453151110dcbb804d0942115.png?sw=500",
+    "matchedTitle": "Phanteks XT Pro Ultra ATX Case Tempered Glass Window, White",
+    "retailer": "Overclockers UK"
+  },
+  "phanteks-xt-view": {
+    "name": "Phanteks XT View",
+    "file": "img/parts/phanteks-xt-view.webp",
+    "source": "https://www.overclockers.co.uk/dw/image/v2/BLRM_PRD/on/demandware.static/-/Sites-master-catalog-ocuk/default/dw27d90830/images/data/product/b5/b13ca1/46974362c0d587c0205efc89c363da76f7dfc57b.png?sw=500",
+    "matchedTitle": "Phanteks XT View ATX Case Tempered Glass Windows, White",
+    "retailer": "Overclockers UK"
+  },
+  "pny-geforce-rtx-5060-dual-fan-8gb": {
+    "name": "PNY GeForce RTX 5060 Dual Fan 8GB",
+    "file": "img/parts/pny-geforce-rtx-5060-dual-fan-8gb.webp",
+    "source": "https://www.overclockers.co.uk/dw/image/v2/BLRM_PRD/on/demandware.static/-/Sites-master-catalog-ocuk/default/dwc86aaa48/images/data/product/81/9f5b9f/654e9351044109f9dd3f3c1925a5e0acaf1f8390.png?sw=500",
+    "matchedTitle": "PNY GeForce RTX 5060 Dual Fan 8GB GDDR7 PCI-Express Graphics Card",
+    "retailer": "Overclockers UK"
+  },
+  "powercolor-hellhound-radeon-rx-9060-xt-16gb": {
+    "name": "PowerColor Hellhound Radeon RX 9060 XT 16GB",
+    "file": "img/parts/powercolor-hellhound-radeon-rx-9060-xt-16gb.webp",
+    "source": "https://www.overclockers.co.uk/dw/image/v2/BLRM_PRD/on/demandware.static/-/Sites-master-catalog-ocuk/default/dwfd20e2ac/images/data/product/ae/f11647/5c2d850212c2cf92612a8196cbd13c14838e95fd.png?sw=500",
+    "matchedTitle": "PowerColor Radeon RX 9060 XT Hellhound 16GB GDDR6 PCI-Express Graphics Card",
+    "retailer": "Overclockers UK"
+  },
+  "powercolor-hellhound-radeon-rx-9070-xt-16gb": {
+    "name": "PowerColor Hellhound Radeon RX 9070 XT 16GB",
+    "file": "img/parts/powercolor-hellhound-radeon-rx-9070-xt-16gb.webp",
+    "source": "https://www.overclockers.co.uk/dw/image/v2/BLRM_PRD/on/demandware.static/-/Sites-master-catalog-ocuk/default/dw71045a57/images/data/product/a6/9a5591/e0254a0bd8c49bf6ff439baf74c5216c2645f505.png?sw=500",
+    "matchedTitle": "PowerColor Radeon RX 9070 XT Hellhound 16GB GDDR6 PCI-Express Graphics Card",
+    "retailer": "Overclockers UK"
+  },
+  "raijintek-ophion": {
+    "name": "Raijintek Ophion",
+    "file": "img/parts/raijintek-ophion.webp",
+    "source": "https://www.overclockers.co.uk/dw/image/v2/BLRM_PRD/on/demandware.static/-/Sites-master-catalog-ocuk/default/dwc8bc011c/images/data/product/3c/e7ccbb/44c215b7e371b9870385ec8302211b80b585967d.jpg?sw=500",
+    "matchedTitle": "Raijintek Ophion Mini-ITX Case - Black Tempered Glass",
+    "retailer": "Overclockers UK"
+  },
+  "razer-barracuda-x-wireless": {
+    "name": "Razer Barracuda X Wireless",
+    "file": "img/parts/razer-barracuda-x-wireless.webp",
+    "source": "https://www.overclockers.co.uk/dw/image/v2/BLRM_PRD/on/demandware.static/-/Sites-master-catalog-ocuk/default/dw491a5559/images/data/product/5e/bb057a/d204935ca7da1ccd1033b1ede2c51b64a7f3b8d7.jpg?sw=500",
+    "matchedTitle": "Razer Barracuda X Chroma THX Wireless Gaming Headset",
+    "retailer": "Overclockers UK"
+  },
+  "razer-basilisk-v3-pro": {
+    "name": "Razer Basilisk V3 Pro",
+    "file": "img/parts/razer-basilisk-v3-pro.webp",
+    "source": "https://www.overclockers.co.uk/dw/image/v2/BLRM_PRD/on/demandware.static/-/Sites-master-catalog-ocuk/default/dw3f003eba/images/data/product/39/8ec5bc/b8425d80e94556e94748c69ad2a795ddbdb38ce2.jpg?sw=500",
+    "matchedTitle": "Razer Basilisk V3 Pro 35K Wireless Optical Gaming Mouse - Black",
+    "retailer": "Overclockers UK"
+  },
+  "razer-blackwidow-v4": {
+    "name": "Razer BlackWidow V4",
+    "file": "img/parts/razer-blackwidow-v4.webp",
+    "source": "https://www.overclockers.co.uk/dw/image/v2/BLRM_PRD/on/demandware.static/-/Sites-master-catalog-ocuk/default/dw2fa3ddfc/images/data/product/14/8a1df3/3872c40b1dfabe24c922a8d3c056b54590492acb.jpg?sw=500",
+    "matchedTitle": "Razer BlackWidow V4 Tenkeyless HyperSpeed (Orange Switch) - UK Layout Keyboard",
+    "retailer": "Overclockers UK"
+  },
+  "razer-deathadder-v3": {
+    "name": "Razer DeathAdder V3",
+    "file": "img/parts/razer-deathadder-v3.webp",
+    "source": "https://www.overclockers.co.uk/dw/image/v2/BLRM_PRD/on/demandware.static/-/Sites-master-catalog-ocuk/default/dw117d0f01/images/data/product/ea/6217ea/cb26800092466308ef8e9fa9c938b87b0a4f4e4a.jpg?sw=500",
+    "matchedTitle": "Razer DeathAdder V3 HyperSpeed Gaming Mouse",
+    "retailer": "Overclockers UK"
+  },
+  "razer-huntsman-v3-pro": {
+    "name": "Razer Huntsman V3 Pro",
+    "file": "img/parts/razer-huntsman-v3-pro.webp",
+    "source": "https://www.overclockers.co.uk/dw/image/v2/BLRM_PRD/on/demandware.static/-/Sites-master-catalog-ocuk/default/dw6e75cebb/images/data/product/a8/b8eea0/fddc98d14d027f36cd47702542536772c5fb647d.jpg?sw=500",
+    "matchedTitle": "Razer Huntsman V3 Pro Tenkeyless 8KHz - UK Layout Keyboard",
+    "retailer": "Overclockers UK"
+  },
+  "razer-kraken-x": {
+    "name": "Razer Kraken X",
+    "file": "img/parts/razer-kraken-x.webp",
+    "source": "https://www.overclockers.co.uk/dw/image/v2/BLRM_PRD/on/demandware.static/-/Sites-master-catalog-ocuk/default/dw245bed77/images/data/product/9b/c83ba9/d18e32482ae91ca3c33d003c436cb7beea90b84f.jpg?sw=500",
+    "matchedTitle": "Razer Kraken V4 X USB 7.1 Surround Gaming Headset (PER-RZR-03660)",
+    "retailer": "Overclockers UK"
+  },
+  "razer-viper-v3-pro": {
+    "name": "Razer Viper V3 Pro",
+    "file": "img/parts/razer-viper-v3-pro.webp",
+    "source": "https://www.overclockers.co.uk/dw/image/v2/BLRM_PRD/on/demandware.static/-/Sites-master-catalog-ocuk/default/dwb7d087b2/images/data/product/51/70f21b/33654a1c7d6a1e5307b0f0bf5f0ad3a4363c9ceb.jpg?sw=500",
+    "matchedTitle": "Razer Viper V3 Pro - White Gaming Mouse",
+    "retailer": "Overclockers UK"
+  },
+  "sapphire-pulse-radeon-rx-9060-xt-16gb": {
+    "name": "Sapphire Pulse Radeon RX 9060 XT 16GB",
+    "file": "img/parts/sapphire-pulse-radeon-rx-9060-xt-16gb.webp",
+    "source": "https://www.overclockers.co.uk/dw/image/v2/BLRM_PRD/on/demandware.static/-/Sites-master-catalog-ocuk/default/dw64bc1066/images/data/product/80/64d443/d17983a734ab1cebf70b429e7ad36ae898b2a714.jpg?sw=500",
+    "matchedTitle": "Sapphire Pulse Radeon RX 9060 XT Gaming 16GB GDDR6 PCI-Express Graphics Card",
+    "retailer": "Overclockers UK"
+  },
+  "sapphire-pulse-radeon-rx-9070-16gb": {
+    "name": "Sapphire Pulse Radeon RX 9070 16GB",
+    "file": "img/parts/sapphire-pulse-radeon-rx-9070-16gb.webp",
+    "source": "https://www.overclockers.co.uk/dw/image/v2/BLRM_PRD/on/demandware.static/-/Sites-master-catalog-ocuk/default/dw48db3565/images/data/product/ee/20be8c/58baee4efd8f49832edcf37784945e04a6a529f6.jpg?sw=500",
+    "matchedTitle": "Sapphire Pulse Radeon RX 9070 Gaming 16GB GDDR6 PCI-Express Graphics Card",
+    "retailer": "Overclockers UK"
+  },
+  "sapphire-pulse-radeon-rx-9070-xt-16gb": {
+    "name": "Sapphire Pulse Radeon RX 9070 XT 16GB",
+    "file": "img/parts/sapphire-pulse-radeon-rx-9070-xt-16gb.webp",
+    "source": "https://www.overclockers.co.uk/dw/image/v2/BLRM_PRD/on/demandware.static/-/Sites-master-catalog-ocuk/default/dwb8671cbb/images/data/product/a9/0ff786/e324bd41ae4bad0755a2ba6b16bb15ef6e6d7b98.jpg?sw=500",
+    "matchedTitle": "Sapphire Pulse Radeon RX 9070 XT Gaming 16GB GDDR6 PCI-Express Graphics Card",
+    "retailer": "Overclockers UK"
+  },
+  "seagate-barracuda-2tb-hard-drive": {
+    "name": "Seagate BarraCuda 2TB Hard Drive",
+    "file": "img/parts/seagate-barracuda-2tb-hard-drive.webp",
+    "source": "https://www.overclockers.co.uk/dw/image/v2/BLRM_PRD/on/demandware.static/-/Sites-master-catalog-ocuk/default/dwf9b49423/images/data/product/f7/d0124a/a33339de296431d451a7ecc0242e249679d09f96.jpg?sw=500",
+    "matchedTitle": "Seagate 2TB Barracuda HDD 7200RPM 256MB Cache Internal Hard Drive (ST2000DM008)",
+    "retailer": "Overclockers UK"
+  },
+  "seagate-barracuda-4tb-hard-drive": {
+    "name": "Seagate BarraCuda 4TB Hard Drive",
+    "file": "img/parts/seagate-barracuda-4tb-hard-drive.webp",
+    "source": "https://www.overclockers.co.uk/dw/image/v2/BLRM_PRD/on/demandware.static/-/Sites-master-catalog-ocuk/default/dw8daa1ecc/images/data/product/33/4c7fde/16b45eedc8135b8e81aedca4b9927ff6195ab800.jpg?sw=500",
+    "matchedTitle": "Seagate 4TB Barracuda HDD 5400RPM 256MB Cache Internal Hard Drive (ST4000DM004)",
+    "retailer": "Overclockers UK"
+  },
+  "seagate-barracuda-8tb-hard-drive": {
+    "name": "Seagate BarraCuda 8TB Hard Drive",
+    "file": "img/parts/seagate-barracuda-8tb-hard-drive.webp",
+    "source": "https://www.overclockers.co.uk/dw/image/v2/BLRM_PRD/on/demandware.static/-/Sites-master-catalog-ocuk/default/dw41837369/images/data/product/28/52d6c0/a593cfb2c10b16f7b1516145135a99e21f194071.jpg?sw=500",
+    "matchedTitle": "Seagate 8TB Barracuda HDD 5400RPM 256MB Cache Internal Hard Drive (ST8000DM004)",
+    "retailer": "Overclockers UK"
+  },
+  "seagate-ironwolf-4tb-nas-hard-drive": {
+    "name": "Seagate IronWolf 4TB NAS Hard Drive",
+    "file": "img/parts/seagate-ironwolf-4tb-nas-hard-drive.webp",
+    "source": "https://www.overclockers.co.uk/dw/image/v2/BLRM_PRD/on/demandware.static/-/Sites-master-catalog-ocuk/default/dwccea4fc8/images/data/product/c5/1468f0/dffda759a840863858d75f7a57579531ecb0a863.jpg?sw=500",
+    "matchedTitle": "Seagate 4TB IronWolf NAS 5400RPM HDD 256MB Cache Internal Hard Drive (ST4000VN006)",
+    "retailer": "Overclockers UK"
+  },
+  "seasonic-focus-plus-gold-750w": {
+    "name": "Seasonic Focus Plus Gold 750W",
+    "file": "img/parts/seasonic-focus-plus-gold-750w.webp",
+    "source": "https://www.overclockers.co.uk/dw/image/v2/BLRM_PRD/on/demandware.static/-/Sites-master-catalog-ocuk/default/dwecffcb25/images/data/product/c6/d81826/2b82c8e9f2ad88022ae751edb65986b9c33aeb6f.jpg?sw=500",
+    "matchedTitle": "Seasonic Focus GX-750 750W ATX 3.1 80 Plus Gold Modular Power Supply",
+    "retailer": "Overclockers UK"
+  },
+  "sony-inzone-h9-wireless": {
+    "name": "Sony Inzone H9 Wireless",
+    "file": "img/parts/sony-inzone-h9-wireless.webp",
+    "source": "https://www.overclockers.co.uk/dw/image/v2/BLRM_PRD/on/demandware.static/-/Sites-master-catalog-ocuk/default/dw8101b072/images/data/product/12/60661e/6baebdfeb952c78cad9a79b6c72c76bca9c865d4.png?sw=500",
+    "matchedTitle": "Sony INZONE H9 II Wireless Noise Cancelling Gaming Headset - Black",
+    "retailer": "Overclockers UK"
+  },
+  "ssupd-meshlicious": {
+    "name": "SSUPD Meshlicious",
+    "file": "img/parts/ssupd-meshlicious.webp",
+    "source": "https://www.overclockers.co.uk/dw/image/v2/BLRM_PRD/on/demandware.static/-/Sites-master-catalog-ocuk/default/dw5d2631aa/images/data/product/8e/d4ad4c/988bc171d2758fe63c1b04bf0a122fefc68228a5.jpg?sw=500",
+    "matchedTitle": "Ssupd Meshlicious Mesh Side Panel - Black",
+    "retailer": "Overclockers UK"
+  },
+  "ssupd-meshroom-s": {
+    "name": "SSUPD Meshroom S",
+    "file": "img/parts/ssupd-meshroom-s.webp",
+    "source": "https://www.overclockers.co.uk/dw/image/v2/BLRM_PRD/on/demandware.static/-/Sites-master-catalog-ocuk/default/dw3389b87e/images/data/product/50/21a2ea/c715383a68a12e76e674a3603fd5a2f727e6351e.png?sw=500",
+    "matchedTitle": "SSUPD Meshroom S - Push Pin Mesh Front Panel - Peacock Blue",
+    "retailer": "Overclockers UK"
+  },
+  "thermalright-peerless-assassin-120-se": {
+    "name": "Thermalright Peerless Assassin 120 SE",
+    "file": "img/parts/thermalright-peerless-assassin-120-se.webp",
+    "source": "https://www.overclockers.co.uk/dw/image/v2/BLRM_PRD/on/demandware.static/-/Sites-master-catalog-ocuk/default/dwa1c60d0d/images/data/product/09/061910/6f4bdaaf6ee0a375bc7a59b230cf9f4cb9a2b725.jpg?sw=500",
+    "matchedTitle": "Thermalright Peerless Assassin 120 SE Black Dual Tower CPU Air Cooler",
+    "retailer": "Overclockers UK"
+  },
+  "thermalright-peerless-assassin-140": {
+    "name": "Thermalright Peerless Assassin 140",
+    "file": "img/parts/thermalright-peerless-assassin-140.webp",
+    "source": "https://www.overclockers.co.uk/dw/image/v2/BLRM_PRD/on/demandware.static/-/Sites-master-catalog-ocuk/default/dwe67b901b/images/data/product/3a/01ce8b/1ab05a702c1de6820374ad9cb07c869550696e8e.jpg?sw=500",
+    "matchedTitle": "Thermalright Peerless Assassin 140 Black Dual Tower CPU Air Cooler",
+    "retailer": "Overclockers UK"
+  },
+  "thermalright-phantom-spirit-120-se": {
+    "name": "Thermalright Phantom Spirit 120 SE",
+    "file": "img/parts/thermalright-phantom-spirit-120-se.webp",
+    "source": "https://www.overclockers.co.uk/dw/image/v2/BLRM_PRD/on/demandware.static/-/Sites-master-catalog-ocuk/default/dwf62f0442/images/data/product/88/4aa3c8/00457c17ab3956528433d6d9aa3fdc4a7f8b4a66.jpg?sw=500",
+    "matchedTitle": "Thermalright Phantom Spirit 120 SE Black CPU Air Cooler",
+    "retailer": "Overclockers UK"
+  },
+  "thermaltake-ceres-500": {
+    "name": "Thermaltake Ceres 500",
+    "file": "img/parts/thermaltake-ceres-500.webp",
+    "source": "https://www.overclockers.co.uk/dw/image/v2/BLRM_PRD/on/demandware.static/-/Sites-master-catalog-ocuk/default/dwbd7c7d37/images/data/product/5d/e40196/360eed0dd8e27041d68940cb58f56d4ccc6dfee7.png?sw=500",
+    "matchedTitle": "Thermaltake Ceres 500 TG ARGB Mid Tower Case - White",
+    "retailer": "Overclockers UK"
+  },
+  "wd-red-4tb-nas-hard-drive": {
+    "name": "WD Red 4TB NAS Hard Drive",
+    "file": "img/parts/wd-red-4tb-nas-hard-drive.webp",
+    "source": "https://www.overclockers.co.uk/dw/image/v2/BLRM_PRD/on/demandware.static/-/Sites-master-catalog-ocuk/default/dw648e4e54/images/data/product/bf/8e01e2/b50c563509788b533f2dc12d25d5769835902c8c.jpg?sw=500",
+    "matchedTitle": "WD 4TB Red Plus 5400rpm HDD 128MB Cache Internal NAS Hard Drive (WD40EFZZ)",
+    "retailer": "Overclockers UK"
+  },
+  "zotac-geforce-rtx-5060-ti-twin-edge-16gb": {
+    "name": "Zotac GeForce RTX 5060 Ti Twin Edge 16GB",
+    "file": "img/parts/zotac-geforce-rtx-5060-ti-twin-edge-16gb.webp",
+    "source": "https://www.overclockers.co.uk/dw/image/v2/BLRM_PRD/on/demandware.static/-/Sites-master-catalog-ocuk/default/dwdfb6894b/images/data/product/0c/cbe864/27a92009e28cbe87825818629a5eae11bb8c7443.jpg?sw=500",
+    "matchedTitle": "Zotac GeForce RTX 5060 Ti Twin Edge 16GB GDDR7 PCI-Express Graphics Card",
+    "retailer": "Overclockers UK"
+  },
+  "zotac-geforce-rtx-5060-twin-edge-8gb": {
+    "name": "Zotac GeForce RTX 5060 Twin Edge 8GB",
+    "file": "img/parts/zotac-geforce-rtx-5060-twin-edge-8gb.webp",
+    "source": "https://www.overclockers.co.uk/dw/image/v2/BLRM_PRD/on/demandware.static/-/Sites-master-catalog-ocuk/default/dwc52c5050/images/data/product/2b/554f04/bfdcea9fa57508845623b4401057b70157b8b950.jpg?sw=500",
+    "matchedTitle": "Zotac GeForce RTX 5060 Twin Edge 8GB GDDR7 PCI-Express Graphics Card",
+    "retailer": "Overclockers UK"
+  },
+  "zotac-geforce-rtx-5070-solid-12gb": {
+    "name": "Zotac GeForce RTX 5070 Solid 12GB",
+    "file": "img/parts/zotac-geforce-rtx-5070-solid-12gb.webp",
+    "source": "https://www.overclockers.co.uk/dw/image/v2/BLRM_PRD/on/demandware.static/-/Sites-master-catalog-ocuk/default/dw731d7937/images/data/product/31/b96b4e/d991eda37cb72fbbc6b8b103499e7620dc691a15.jpg?sw=500",
+    "matchedTitle": "Zotac GeForce RTX 5070 Solid 12GB GDDR7 PCI-Express Graphics Card",
+    "retailer": "Overclockers UK"
+  },
+  "zotac-geforce-rtx-5080-solid-16gb": {
+    "name": "Zotac GeForce RTX 5080 Solid 16GB",
+    "file": "img/parts/zotac-geforce-rtx-5080-solid-16gb.webp",
+    "source": "https://www.overclockers.co.uk/dw/image/v2/BLRM_PRD/on/demandware.static/-/Sites-master-catalog-ocuk/default/dw20045393/images/data/product/71/ea0498/09a65300ff23e39f6907c4fec5001bfb8cdac860.jpg?sw=500",
+    "matchedTitle": "Zotac GeForce RTX 5080 Solid Core 16GB GDDR7 PCI-Express Graphics Card",
+    "retailer": "Overclockers UK"
+  }
+}
