@@ -400,6 +400,7 @@
     "file": "img/parts/asus-prime-h410m-a.webp",
     "matchedTitle": "PRIME H410M-A/CSM\uff5cMotherboards\uff5cASUS United Kingdom",
     "name": "ASUS Prime H410M-A",
+    "note": "Official ASUS page is the CSM version of the same H410M-A board.",
     "retailer": "ASUS",
     "source": "https://www.asus.com/media/global/gallery/fdwqqrqbudbtutbt_setting_xxx_0_90_end_2000.png"
   },
@@ -439,26 +440,12 @@
     "retailer": "Overclockers UK",
     "source": "https://www.overclockers.co.uk/dw/image/v2/BLRM_PRD/on/demandware.static/-/Sites-master-catalog-ocuk/default/dw544c3dd9/images/data/product/ff/1fb0c6/c967aaa2d75ee756d0ba2485f82770d5594859ea.png?sw=500"
   },
-  "asus-rog-azoth": {
-    "file": "img/parts/asus-rog-azoth.webp",
-    "matchedTitle": "ASUS ROG Azoth X 75% Custom Wireless Gaming Keyboard ROG NX Snow V2 Mechanical Switch UK Layout",
-    "name": "ASUS ROG Azoth",
-    "retailer": "Overclockers UK",
-    "source": "https://www.overclockers.co.uk/dw/image/v2/BLRM_PRD/on/demandware.static/-/Sites-master-catalog-ocuk/default/dw133fd4c4/images/data/product/07/740496/62d07657cb7359dfe00063f28d7302804e8361d2.jpg?sw=500"
-  },
   "asus-rog-crosshair-x870e-hero": {
     "file": "img/parts/asus-rog-crosshair-x870e-hero.webp",
     "matchedTitle": "Asus ROG Crosshair X870E Hero (Socket AM5) DDR5 ATX Motherboard",
     "name": "ASUS ROG Crosshair X870E Hero",
     "retailer": "Overclockers UK",
     "source": "https://www.overclockers.co.uk/dw/image/v2/BLRM_PRD/on/demandware.static/-/Sites-master-catalog-ocuk/default/dweb006c25/images/data/product/78/26b5de/ee04eb30ae6b997307e7685e393e31f7708504e5.png?sw=500"
-  },
-  "asus-rog-delta-s-wireless": {
-    "file": "img/parts/asus-rog-delta-s-wireless.webp",
-    "matchedTitle": "ASUS ROG Delta II Phantom Blade Zero Edition Wireless Gaming Headset",
-    "name": "ASUS ROG Delta S Wireless",
-    "retailer": "Overclockers UK",
-    "source": "https://www.overclockers.co.uk/dw/image/v2/BLRM_PRD/on/demandware.static/-/Sites-master-catalog-ocuk/default/dw3e028e84/images/data/product/33/946326/3e317e16116717fe9e1bce0e39b449d50d72f033.jpg?sw=500"
   },
   "asus-rog-gladius-iii-wireless-aimpoint": {
     "file": "img/parts/asus-rog-gladius-iii-wireless-aimpoint.webp",
@@ -482,13 +469,6 @@
     "retailer": "Overclockers UK",
     "source": "https://www.overclockers.co.uk/dw/image/v2/BLRM_PRD/on/demandware.static/-/Sites-master-catalog-ocuk/default/dwa08bf217/images/data/product/fe/55492b/9f67fd56f876319e2bc656178092268e4c3a54d7.jpg?sw=500"
   },
-  "asus-rog-strix-b550-f-gaming-wifi": {
-    "file": "img/parts/asus-rog-strix-b550-f-gaming-wifi.webp",
-    "matchedTitle": "Asus ROG Strix B550-F Gaming WIFI II (AMD AM4) B550 ATX Motherboard",
-    "name": "ASUS ROG Strix B550-F Gaming WiFi",
-    "retailer": "Overclockers UK",
-    "source": "https://www.overclockers.co.uk/dw/image/v2/BLRM_PRD/on/demandware.static/-/Sites-master-catalog-ocuk/default/dw724aef27/images/data/product/16/edbf81/5e3f456ea545372c74421bbcdcebbde6746c63c8.jpg?sw=500"
-  },
   "asus-rog-strix-b650e-i-gaming-wifi": {
     "file": "img/parts/asus-rog-strix-b650e-i-gaming-wifi.webp",
     "matchedTitle": "Asus ROG Strix B650E-I Gaming WIFI (Socket AM5) DDR5 Mini ITX Motherboard",
@@ -502,13 +482,6 @@
     "name": "ASUS ROG Strix B850-E Gaming WiFi",
     "retailer": "Overclockers UK",
     "source": "https://www.overclockers.co.uk/dw/image/v2/BLRM_PRD/on/demandware.static/-/Sites-master-catalog-ocuk/default/dwf36a3ca6/images/data/product/43/9edce9/3c39ddc1bd713d4222de0e4c690a6ddbbe96eb8f.png?sw=500"
-  },
-  "asus-rog-strix-helios": {
-    "file": "img/parts/asus-rog-strix-helios.webp",
-    "matchedTitle": "ASUS ROG STRIX Helios II GX601S Gaming Case - Black",
-    "name": "ASUS ROG Strix Helios",
-    "retailer": "Overclockers UK",
-    "source": "https://www.overclockers.co.uk/dw/image/v2/BLRM_PRD/on/demandware.static/-/Sites-master-catalog-ocuk/default/dw63cac66a/images/data/product/a7/42b38b/6c37dc62ac9c0a8aa84b6ff87f3b0f59b6b40e1e.jpg?sw=500"
   },
   "asus-rog-strix-scope-ii-96-wireless": {
     "file": "img/parts/asus-rog-strix-scope-ii-96-wireless.webp",
@@ -579,13 +552,6 @@
     "retailer": "Icecat",
     "source": "https://images.icecat.biz/img/gallery_mediums/40b239514481425f8d97f289c23580bcc34cfc7d.jpg"
   },
-  "asus-rog-thor-1000w-platinum-ii": {
-    "file": "img/parts/asus-rog-thor-1000w-platinum-ii.webp",
-    "matchedTitle": "Asus ROG THOR EQ 1000W ATX 3.1 PCIe 5.1 80 Plus Platinum Modular Power Supply",
-    "name": "ASUS ROG Thor 1000W Platinum II",
-    "retailer": "Overclockers UK",
-    "source": "https://www.overclockers.co.uk/dw/image/v2/BLRM_PRD/on/demandware.static/-/Sites-master-catalog-ocuk/default/dwa18588a5/images/data/product/19/476be0/7a93d4340a44f1b76af96ba76685d48f0da4fece.jpg?sw=500"
-  },
   "asus-tuf-b365m-plus-gaming": {
     "file": "img/parts/asus-tuf-b365m-plus-gaming.webp",
     "matchedTitle": "TUF B365M-PLUS GAMING\uff5cMotherboards\uff5cASUS United Kingdom",
@@ -599,13 +565,6 @@
     "name": "ASUS TUF B450-Plus Gaming",
     "retailer": "ASUS",
     "source": "https://www.asus.com/media/global/gallery/A1clByTxjWRQqSzX_setting_xxx_0_90_end_2000.png"
-  },
-  "asus-tuf-gaming-750w-gold": {
-    "file": "img/parts/asus-tuf-gaming-750w-gold.webp",
-    "matchedTitle": "Asus TUF Gaming Gold EVO 750W ATX 3.1 PCIe 5.1 80 Plus Gold Modular Power Supply",
-    "name": "ASUS TUF Gaming 750W Gold",
-    "retailer": "Overclockers UK",
-    "source": "https://www.overclockers.co.uk/dw/image/v2/BLRM_PRD/on/demandware.static/-/Sites-master-catalog-ocuk/default/dw3e77db46/images/data/product/75/be59eb/c6d6938cfcf36175a3b5dd4a78cf872015801087.jpg?sw=500"
   },
   "asus-tuf-gaming-b550-plus-wifi-ii": {
     "file": "img/parts/asus-tuf-gaming-b550-plus-wifi-ii.webp",
@@ -669,13 +628,6 @@
     "name": "ASUS TUF Gaming GT302 ARGB",
     "retailer": "Overclockers UK",
     "source": "https://www.overclockers.co.uk/dw/image/v2/BLRM_PRD/on/demandware.static/-/Sites-master-catalog-ocuk/default/dwe5551df5/images/data/product/91/83c803/5be3c4fde23ee711167dbc922a5bc2e3b95a68cc.jpg?sw=500"
-  },
-  "asus-tuf-gaming-gt502": {
-    "file": "img/parts/asus-tuf-gaming-gt502.webp",
-    "matchedTitle": "Asus TUF Gaming GT502 PLUS Midi Tower Black",
-    "name": "ASUS TUF Gaming GT502",
-    "retailer": "Overclockers UK",
-    "source": "https://www.overclockers.co.uk/dw/image/v2/BLRM_PRD/on/demandware.static/-/Sites-master-catalog-ocuk/default/dwd4a6d8b6/images/data/product/7e/794ab2/8a995db706e936dbcbdca795fe03aafb922f577f.jpg?sw=500"
   },
   "asus-tuf-gaming-h3-wireless": {
     "file": "img/parts/asus-tuf-gaming-h3-wireless.webp",
@@ -2210,20 +2162,6 @@
     "retailer": "Overclockers UK",
     "source": "https://www.overclockers.co.uk/dw/image/v2/BLRM_PRD/on/demandware.static/-/Sites-master-catalog-ocuk/default/dwecf09504/images/data/product/33/ba0150/68d3f2cc7445e527faff6ee52f3a636113eea67b.jpg?sw=500"
   },
-  "lian-li-edge-1000w-platinum": {
-    "file": "img/parts/lian-li-edge-1000w-platinum.webp",
-    "matchedTitle": "Lian Li EDGE V2 USB Hub 1000W ATX 3.1 PCIe 5.1 80 Plus Platinum Modular Power Supply",
-    "name": "Lian Li Edge 1000W Platinum",
-    "retailer": "Overclockers UK",
-    "source": "https://www.overclockers.co.uk/dw/image/v2/BLRM_PRD/on/demandware.static/-/Sites-master-catalog-ocuk/default/dwcc93cec8/images/data/product/3a/fbf64a/cfcb176f852b857da33ac8ba26a21b34b71cdec5.jpg?sw=500"
-  },
-  "lian-li-edge-850w-gold": {
-    "file": "img/parts/lian-li-edge-850w-gold.webp",
-    "matchedTitle": "Lian Li EDGE V2 850W ATX 3.1 PCIe 5.1 80 Plus Gold Modular Power Supply",
-    "name": "Lian Li Edge 850W Gold",
-    "retailer": "Overclockers UK",
-    "source": "https://www.overclockers.co.uk/dw/image/v2/BLRM_PRD/on/demandware.static/-/Sites-master-catalog-ocuk/default/dw80dbf0fb/images/data/product/6d/cf8f25/c3105dae6d5aa126b9f5e94a5510cfad2189c4b3.jpg?sw=500"
-  },
   "lian-li-lancool-207": {
     "file": "img/parts/lian-li-lancool-207.webp",
     "matchedTitle": "Lian Li Lancool 207 - White",
@@ -2369,14 +2307,6 @@
     "retailer": "Overclockers UK",
     "source": "https://www.overclockers.co.uk/dw/image/v2/BLRM_PRD/on/demandware.static/-/Sites-master-catalog-ocuk/default/dw1971781a/images/data/product/b0/7d10a9/e1d1308196781a181a43b28909061c940f0a2fe4.png?sw=500"
   },
-  "msi-geforce-rtx-5060-ti-ventus-2x-8gb": {
-    "file": "img/parts/msi-geforce-rtx-5060-ti-ventus-2x-8gb.webp",
-    "matchedTitle": "MSI GeForce RTX 5060 Ti Ventus 2x OC Plus 8GB GDDR7 PCI-Express Graphics Card",
-    "name": "MSI GeForce RTX 5060 Ti Ventus 2X 8GB",
-    "note": "Retail listing is the OC edition of this model; same product family.",
-    "retailer": "Overclockers UK",
-    "source": "https://www.overclockers.co.uk/dw/image/v2/BLRM_PRD/on/demandware.static/-/Sites-master-catalog-ocuk/default/dwda23f260/images/data/product/d1/662fb7/b5ab91e2f753863b0c6087b77017c4e7f27aa862.png?sw=500"
-  },
   "msi-geforce-rtx-5060-ti-ventus-3x-16gb": {
     "file": "img/parts/msi-geforce-rtx-5060-ti-ventus-3x-16gb.webp",
     "matchedTitle": "MSI GeForce RTX 5060 Ti Ventus 3x OC 16GB GDDR7 PCI-Express Graphics Card",
@@ -2446,13 +2376,6 @@
     "name": "MSI MAG A650BN 650W",
     "retailer": "Overclockers UK",
     "source": "https://www.overclockers.co.uk/dw/image/v2/BLRM_PRD/on/demandware.static/-/Sites-master-catalog-ocuk/default/dw68b56a2d/images/data/product/e9/2e3add/94dd96efcfe718dbedebfe66f704d256df3851c4.png?sw=500"
-  },
-  "msi-mag-a750bn-750w": {
-    "file": "img/parts/msi-mag-a750bn-750w.webp",
-    "matchedTitle": "MSI MAG A750BN PCIE5 II 750W ATX 3.1 PCIe 5.1 80 Plus Bronze Power Supply",
-    "name": "MSI MAG A750BN 750W",
-    "retailer": "Overclockers UK",
-    "source": "https://www.overclockers.co.uk/dw/image/v2/BLRM_PRD/on/demandware.static/-/Sites-master-catalog-ocuk/default/dw1a5e0b25/images/data/product/e9/3858a2/47799ea4a925b86cbdb39f1cb0cb6daee07638be.jpg?sw=500"
   },
   "msi-mag-a750gl-750w": {
     "file": "img/parts/msi-mag-a750gl-750w.webp",
@@ -2690,13 +2613,6 @@
     "retailer": "AWD-IT",
     "source": "https://www.awd-it.co.uk/media/catalog/product/1/7/1715908626-c1000-gold-psu-hero-black_1.png?optimize=high&bg-color=255,255,255&fit=bounds&height=426&width=426&canvas=426:426&format=jpeg"
   },
-  "nzxt-h5-flow": {
-    "file": "img/parts/nzxt-h5-flow.webp",
-    "matchedTitle": "NZXT H5 Flow (2024) Mid-Tower Case - All Black - CC-H52FB-01",
-    "name": "NZXT H5 Flow",
-    "retailer": "AWD-IT",
-    "source": "https://www.awd-it.co.uk/media/catalog/product/1/7/1723066589-h5-flow-hero-black.png?optimize=high&bg-color=255,255,255&fit=bounds&height=426&width=426&canvas=426:426&format=jpeg"
-  },
   "nzxt-h6-flow": {
     "file": "img/parts/nzxt-h6-flow.webp",
     "matchedTitle": "NZXT H6 Flow ATX PC Case - All Black - CC-H61FB-01",
@@ -2711,13 +2627,6 @@
     "page": "https://nzxt.com/products/h9-elite",
     "retailer": "NZXT",
     "source": "https://nzxt-media.fragile.co/media/17a4cc9eb70bcef5a1659f9cd9b65a5e19fcfa6de1714c61e9fe02a36acfd781"
-  },
-  "nzxt-h9-flow": {
-    "file": "img/parts/nzxt-h9-flow.webp",
-    "matchedTitle": "NZXT H9 Air Flow (2025) Large Dual-Chamber Black Mid Tower Case - CM-H92FB-01",
-    "name": "NZXT H9 Flow",
-    "retailer": "AWD-IT",
-    "source": "https://www.awd-it.co.uk/media/catalog/product/7/1/71qaxjbe85l._ac_sl1500_.jpg?optimize=high&bg-color=255,255,255&fit=bounds&height=426&width=426&canvas=426:426"
   },
   "nzxt-kraken-elite-360-rgb-liquid-cooler": {
     "file": "img/parts/nzxt-kraken-elite-360-rgb-liquid-cooler.webp",
@@ -2782,13 +2691,6 @@
     "name": "Phanteks Evolv Shift 2",
     "retailer": "Overclockers UK",
     "source": "https://www.overclockers.co.uk/dw/image/v2/BLRM_PRD/on/demandware.static/-/Sites-master-catalog-ocuk/default/dw4122c7b0/images/data/product/52/527322/129dba7faf18476d4f1365c1e0b5229adb9e5bfa.jpg?sw=500"
-  },
-  "phanteks-evolv-x": {
-    "file": "img/parts/phanteks-evolv-x.webp",
-    "matchedTitle": "Phanteks Enthoo Evolv X Digital Midi Tower Glass Gaming Case - Black",
-    "name": "Phanteks Evolv X",
-    "retailer": "Overclockers UK",
-    "source": "https://www.overclockers.co.uk/dw/image/v2/BLRM_PRD/on/demandware.static/-/Sites-master-catalog-ocuk/default/dwff1e4d0d/images/data/product/3b/afd416/0c769111dc81705402142ad414662d506cd089e5.jpg?sw=500"
   },
   "phanteks-nv5": {
     "file": "img/parts/phanteks-nv5.webp",
@@ -2901,13 +2803,6 @@
     "name": "Razer Huntsman V3 Pro",
     "retailer": "Overclockers UK",
     "source": "https://www.overclockers.co.uk/dw/image/v2/BLRM_PRD/on/demandware.static/-/Sites-master-catalog-ocuk/default/dw6e75cebb/images/data/product/a8/b8eea0/fddc98d14d027f36cd47702542536772c5fb647d.jpg?sw=500"
-  },
-  "razer-kraken-x": {
-    "file": "img/parts/razer-kraken-x.webp",
-    "matchedTitle": "Razer Kraken V4 X USB 7.1 Surround Gaming Headset (PER-RZR-03660)",
-    "name": "Razer Kraken X",
-    "retailer": "Overclockers UK",
-    "source": "https://www.overclockers.co.uk/dw/image/v2/BLRM_PRD/on/demandware.static/-/Sites-master-catalog-ocuk/default/dw245bed77/images/data/product/9b/c83ba9/d18e32482ae91ca3c33d003c436cb7beea90b84f.jpg?sw=500"
   },
   "razer-viper-v3-pro": {
     "file": "img/parts/razer-viper-v3-pro.webp",
@@ -3058,13 +2953,6 @@
     "name": "Seasonic Focus Plus Gold 750W",
     "retailer": "Overclockers UK",
     "source": "https://www.overclockers.co.uk/dw/image/v2/BLRM_PRD/on/demandware.static/-/Sites-master-catalog-ocuk/default/dwecffcb25/images/data/product/c6/d81826/2b82c8e9f2ad88022ae751edb65986b9c33aeb6f.jpg?sw=500"
-  },
-  "sony-inzone-h9-wireless": {
-    "file": "img/parts/sony-inzone-h9-wireless.webp",
-    "matchedTitle": "Sony INZONE H9 II Wireless Noise Cancelling Gaming Headset - Black",
-    "name": "Sony Inzone H9 Wireless",
-    "retailer": "Overclockers UK",
-    "source": "https://www.overclockers.co.uk/dw/image/v2/BLRM_PRD/on/demandware.static/-/Sites-master-catalog-ocuk/default/dw8101b072/images/data/product/12/60661e/6baebdfeb952c78cad9a79b6c72c76bca9c865d4.png?sw=500"
   },
   "ssupd-meshlicious": {
     "file": "img/parts/ssupd-meshlicious.webp",
@@ -3240,13 +3128,6 @@
     "name": "WD Green SN350 1TB NVMe SSD",
     "retailer": "AWD-IT",
     "source": "https://www.awd-it.co.uk/media/catalog/product/w/d/wd_green_sn350_1tb_nvme_01.jpg?optimize=high&bg-color=255,255,255&fit=bounds&height=426&width=426&canvas=426:426"
-  },
-  "wd-red-4tb-nas-hard-drive": {
-    "file": "img/parts/wd-red-4tb-nas-hard-drive.webp",
-    "matchedTitle": "WD 4TB Red Plus 5400rpm HDD 128MB Cache Internal NAS Hard Drive (WD40EFZZ)",
-    "name": "WD Red 4TB NAS Hard Drive",
-    "retailer": "Overclockers UK",
-    "source": "https://www.overclockers.co.uk/dw/image/v2/BLRM_PRD/on/demandware.static/-/Sites-master-catalog-ocuk/default/dw648e4e54/images/data/product/bf/8e01e2/b50c563509788b533f2dc12d25d5769835902c8c.jpg?sw=500"
   },
   "xfx-mercury-radeon-rx-9070-xt-16gb": {
     "file": "img/parts/xfx-mercury-radeon-rx-9070-xt-16gb.webp",
