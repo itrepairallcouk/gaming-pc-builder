@@ -476,6 +476,49 @@
     .presets { grid-template-columns: repeat(3, 1fr); }
     .steps { grid-template-columns: repeat(3, 1fr); }
   }
+
+  /* ---------- I.T Repair All shop stock ---------- */
+  .opt.shop { background: #f3fbf6; box-shadow: inset 0 0 0 1.5px #b9ecc9; }
+  .opt.shop.selected { background: #fff; box-shadow: none; }
+  .badge.stock { background: #0e7a3d; color: #fff; }
+  .badge.ask { background: #eef4f1; color: #33423c; }
+  .buy-link.shop { background: #0e7a3d; }
+  .buy-link.shop:hover { background: #0b5c2e; }
+  .shop-strip { padding: 14px 18px; margin-bottom: 14px; display: none; }
+  .shop-strip.show { display: block; }
+  .shop-strip .shop-head { font-weight: 800; font-size: 16px; }
+  .shop-strip .shop-sub { color: #54655f; font-size: 13.5px; margin: 3px 0 0; line-height: 1.45; }
+  .shop-strip a { font-weight: 800; color: #0b5c2e; }
+  .addons { display: none; margin: 8px 0 14px; padding: 16px 16px 14px; }
+  .addons.show { display: block; }
+  .addons h3 { margin: 0 0 4px; font-size: 18px; letter-spacing: -.01em; }
+  .addons .addons-sub { color: #54655f; font-size: 13.5px; line-height: 1.45; margin: 0 0 10px; }
+  .addons .addons-sub a { font-weight: 800; color: #0b5c2e; }
+  .addon-tools { display: flex; gap: 8px; margin-bottom: 10px; }
+  .addon-tools input[type="search"] { flex: 1; border: 2px solid #d7e2dd; border-radius: 999px; padding: 9px 16px; font-size: 15px; background: #f7faf8; min-width: 0; }
+  .addon-list { display: grid; gap: 8px; }
+  .addon { display: grid; grid-template-columns: 56px minmax(0, 1fr) auto; gap: 10px; align-items: center; background: #f7faf8; border-radius: 16px; padding: 8px; }
+  .addon.selected { background: #fff; box-shadow: inset 0 0 0 2.5px #0b100e; }
+  .addon img, .addon .addon-ph { width: 56px; height: 56px; border-radius: 12px; object-fit: contain; background: #fff; border: 1.5px solid #e3ece7; }
+  .addon .addon-ph { display: grid; place-items: center; color: #54655f; font-weight: 800; font-size: 12px; }
+  .addon .an { font-weight: 750; font-size: 14.5px; line-height: 1.25; }
+  .addon .as { color: #54655f; font-size: 12.5px; margin-top: 2px; }
+  .addon .ar { text-align: right; }
+  .addon .ap { font-weight: 800; font-size: 15px; }
+  .addon-actions { display: flex; flex-wrap: wrap; gap: 6px; justify-content: flex-end; margin-top: 6px; }
+  .addon-actions button, .addon-actions a { min-height: 34px; }
+  .shop-sum { display: none; margin-top: 14px; background: #f3fbf6; border-radius: 16px; padding: 12px 15px; }
+  .shop-sum.show { display: block; }
+  .shop-sum .row { display: flex; justify-content: space-between; gap: 10px; font-weight: 800; font-size: 15px; }
+  .shop-sum p { margin: 6px 0 0; color: #54655f; font-size: 13px; line-height: 1.4; }
+  .shop-sum a { font-weight: 800; color: #0b5c2e; }
+  @media (max-width: 560px) {
+    .addon { grid-template-columns: 48px minmax(0, 1fr); }
+    .addon .ar { grid-column: 1 / -1; text-align: left; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px; }
+    .addon-actions { justify-content: flex-start; }
+    .addon img, .addon .addon-ph { width: 48px; height: 48px; }
+  }
+
   @media (min-width: 980px) {
     body { padding-bottom: 30px; }
     .builder-grid { grid-template-columns: minmax(0, 1fr) 380px; gap: 20px; }
@@ -745,7 +788,7 @@
   <!-- Builder -->
   <section id="builder" aria-labelledby="builder-h">
     <h2 id="builder-h">Build your own</h2>
-    <p class="section-sub">Tap a part to choose it. Parts that clash with what you've already picked are flagged, just like the big PC part-picker sites. Every part has <strong>Buy</strong> buttons that open that exact model on UK retailer sites (Scan, Overclockers UK, Ebuyer, CCL, Amazon UK, Currys, Argos) so you can check the live price and buy it yourself. The database now includes <strong>hundreds of older secondhand parts</strong> (badged “Secondhand / eBay”, with used guide prices) alongside new parts — use the <strong>All / New / Secondhand</strong> filter above the categories. Every part also has an <strong>eBay used</strong> button — an eBay UK search for that exact model, used condition, UK sellers only, sorted by price + postage (see <a href="#ebay-h"><strong>Secondhand parts on eBay</strong></a> below) — or send the whole build to Paul and we'll supply, build and warranty it. Every part shows a representative photo of that part type/series, from the same brand wherever possible (a few show a generic photo of that part type; exact appearance can vary by model — check the retailer listing). First, tell us <strong>what OS you want to install</strong> in the drop-down below — Windows (licence keys priced and linked from Gamers-Outlet, checked 26 December 2026, with Microsoft ISO downloads kept separate), free Linux distros, Hackintosh macOS versions, or free Google OS (ChromeOS Flex &amp; Android), all with official download links — or <a href="https://www.itrepairall.co.uk/?linux-distros=1" target="_blank" rel="noopener"><strong>Browse all 558 Linux distros</strong></a> in our full catalogue. Prefer to chat it through? <a href="https://discord.gg/kVcKtAXje6" target="_blank" rel="noopener"><strong>Message us on Discord (I.T Game On)</strong></a>.</p>
+    <p class="section-sub">Tap a part to choose it. Parts that clash with what you've already picked are flagged, just like the big PC part-picker sites. If we have a part <strong>in stock at I.T Repair All</strong>, it is shown first in that category with our shop price and a <strong>Buy from our shop</strong> button. Every other part has <strong>Buy</strong> buttons that open that exact model on UK retailer sites (Scan, Overclockers UK, Ebuyer, CCL, Amazon UK, Currys, Argos) so you can check the live price and buy it yourself. The database now includes <strong>hundreds of older secondhand parts</strong> (badged “Secondhand / eBay”, with used guide prices) alongside new parts — use the <strong>All / New / Secondhand</strong> filter above the categories. Every part also has an <strong>eBay used</strong> button — an eBay UK search for that exact model, used condition, UK sellers only, sorted by price + postage (see <a href="#ebay-h"><strong>Secondhand parts on eBay</strong></a> below) — or send the whole build to Paul and we'll supply, build and warranty it. Every part shows a representative photo of that part type/series, from the same brand wherever possible (a few show a generic photo of that part type; exact appearance can vary by model — check the retailer listing). First, tell us <strong>what OS you want to install</strong> in the drop-down below — Windows (licence keys priced and linked from Gamers-Outlet, checked 26 December 2026, with Microsoft ISO downloads kept separate), free Linux distros, Hackintosh macOS versions, or free Google OS (ChromeOS Flex &amp; Android), all with official download links — or <a href="https://www.itrepairall.co.uk/?linux-distros=1" target="_blank" rel="noopener"><strong>Browse all 558 Linux distros</strong></a> in our full catalogue. Prefer to chat it through? <a href="https://discord.gg/kVcKtAXje6" target="_blank" rel="noopener"><strong>Message us on Discord (I.T Game On)</strong></a>.</p>
     <!-- OS choice step: asked during the build, before the parts -->
     <div class="card os-wizard" id="os-wizard" aria-labelledby="os-wizard-h"></div>
     <div class="builder-grid">
@@ -766,7 +809,19 @@
           <button type="button" class="pill-toggle danger" id="clear-all">Clear all</button>
         </div>
         <div class="compat-banner ok" id="compat-banner" role="status"></div>
+        <div class="card shop-strip" id="shop-strip" hidden>
+          <div class="shop-head">In stock at I.T Repair All</div>
+          <p class="shop-sub" id="shop-strip-sub">Parts we currently have in the shop are listed first in each category, at our price.</p>
+        </div>
         <div id="categories"></div>
+        <div class="card addons" id="addons" hidden>
+          <h3>Add-ons we stock</h3>
+          <p class="addons-sub">Cables, fans, Wi-Fi adapters and other extras from our shop. Search, then add any to this build. <a href="https://www.itrepairall.co.uk/shop-2" target="_blank" rel="noopener">Browse the full shop</a></p>
+          <div class="addon-tools">
+            <input type="search" id="addon-search" placeholder="Search add-ons we stock…" aria-label="Search add-ons we stock" />
+          </div>
+          <div class="addon-list" id="addon-list"></div>
+        </div>
         <p class="photo-note">Photos show the same brand and part type/series as the part named wherever possible; a few show a generic photo of that part type. Exact appearance can vary by model, so check the retailer listing for the precise item. If a photo can't load, an icon tile shows instead.</p>
       </div>
 
@@ -783,6 +838,10 @@
         <div class="grand">
           <div class="lbl">Guide total<small id="grand-sub">Parts only · final quote confirmed by Paul</small></div>
           <div class="amt" id="grand-total">£0</div>
+        </div>
+        <div class="shop-sum" id="shop-sum" hidden>
+          <div class="row"><span>In-stock parts in your build</span><span id="shop-sum-total">£0</span></div>
+          <p>These are parts we currently have in the shop, priced at our shop price. <a href="https://www.itrepairall.co.uk/shop-2" target="_blank" rel="noopener">See the full shop</a></p>
         </div>
         <div class="ctas">
           <a class="btn btn-black" id="email-btn" href="mailto:help@itrepairall.co.uk">Email this build for a quote <span class="arr">→</span></a>
@@ -1853,9 +1912,10 @@
   function thumbHTML(cat, p, cls) {
     if (cat === "os") return osLogoHTML(p.name, "part-thumb os-thumb" + (cls ? " " + cls : ""));
     var initial = esc(p.name.replace(/^(AMD|Intel|NVIDIA|ASUS|MSI|Gigabyte|ASRock|LG|WD)\s+/i, "").charAt(0).toUpperCase());
+    var src = p.shop && p.image ? p.image : ("assets/parts/" + partImageKey(cat, p) + ".webp");
     return '<span class="part-thumb' + (cls ? " " + cls : "") + '">' +
-      '<span class="thumb-fallback" aria-hidden="true">' + ICONS[cat] + "<span>" + initial + "</span></span>" +
-      '<img src="assets/parts/' + partImageKey(cat, p) + '.webp" alt="' + esc(p.name) + '" loading="lazy" decoding="async" width="360" height="360" />' +
+      '<span class="thumb-fallback" aria-hidden="true">' + (ICONS[cat] || ICONS.gpu) + "<span>" + initial + "</span></span>" +
+      (src ? '<img src="' + esc(src) + '" alt="' + esc(p.name) + '" loading="lazy" decoding="async" width="360" height="360" />' : "") +
       "</span>";
   }
   /* If a photo ever fails, the icon + initial tile behind it shows instead. */
@@ -2021,7 +2081,7 @@
   function drawWatts(s) {
     var cpu = part("cpu", s.cpu), gpu = part("gpu", s.gpu);
     if (!cpu && !gpu) return 0;
-    return (cpu ? cpu.tdp : 0) + (gpu ? gpu.tdp : 0) + 75; // board, RAM, drives, fans
+    return (cpu && cpu.tdp ? cpu.tdp : 0) + (gpu && gpu.tdp ? gpu.tdp : 0) + 75; // board, RAM, drives, fans
   }
   function recommendedPsu(s) {
     var d = drawWatts(s);
@@ -2043,44 +2103,44 @@
         cooler = part("cooler", s.cooler), kase = part("case", s.case),
         psu = part("psu", s.psu), storage = part("storage", s.storage),
         monitor = part("monitor", s.monitor);
-    if (cpu && mobo && cpu.socket !== mobo.socket)
+    if (cpu && mobo && cpu.socket && mobo.socket && cpu.socket !== mobo.socket)
       errors.push("CPU socket " + cpu.socket + " doesn't fit the motherboard's " + mobo.socket + " socket.");
-    if (ram && mobo && ram.type !== mobo.ram)
+    if (ram && mobo && ram.type && mobo.ram && ram.type !== mobo.ram)
       errors.push(ram.type + " memory won't fit a " + mobo.ram + " motherboard.");
-    if (mobo && kase && kase.supports.indexOf(mobo.form) === -1)
+    if (mobo && kase && mobo.form && kase.supports && kase.supports.indexOf(mobo.form) === -1)
       errors.push("The " + mobo.form + " motherboard won't fit in the " + kase.name + " (" + kase.supports.join(" / ") + " only).");
-    if (gpu && kase && gpu.length > kase.maxGpu)
+    if (gpu && kase && gpu.length && kase.maxGpu && gpu.length > kase.maxGpu)
       errors.push("Graphics card is about " + gpu.length + "mm long — the case fits up to " + kase.maxGpu + "mm.");
-    else if (gpu && kase && kase.maxGpu - gpu.length < 15)
+    else if (gpu && kase && gpu.length && kase.maxGpu && kase.maxGpu - gpu.length < 15)
       warnings.push("Graphics card will be a tight fit in this case (about " + (kase.maxGpu - gpu.length) + "mm spare) — we'll confirm the exact model.");
-    if (cooler && cpu && cooler.sockets.indexOf(cpu.socket) === -1)
+    if (cooler && cpu && cooler.sockets && cpu.socket && cooler.sockets.indexOf(cpu.socket) === -1)
       errors.push("This cooler doesn't support the " + cpu.socket + " socket.");
-    if (cooler && kase && cooler.height && cooler.height > kase.maxCooler)
+    if (cooler && kase && cooler.height && kase.maxCooler && cooler.height > kase.maxCooler)
       errors.push("Cooler is " + cooler.height + "mm tall — the case fits up to " + kase.maxCooler + "mm.");
-    if (cooler && kase && cooler.radiator && cooler.radiator > kase.maxRadiator)
+    if (cooler && kase && cooler.radiator && kase.maxRadiator != null && cooler.radiator > kase.maxRadiator)
       errors.push("The " + cooler.radiator + "mm liquid cooler needs a case with " + cooler.radiator + "mm radiator space — this case takes up to " + (kase.maxRadiator || "no") + "mm.");
-    if (psu && (cpu || gpu)) {
+    if (psu && psu.watts && (cpu || gpu)) {
       var d = drawWatts(s), rec = recommendedPsu(s);
       if (psu.watts < d)
         errors.push("Power supply is too small: estimated draw is about " + d + "W, PSU is " + psu.watts + "W.");
       else if (psu.watts < rec)
         warnings.push("Power supply works, but we'd recommend " + rec + "W or more for headroom and future upgrades.");
     }
-    if (gpu && gpu.tdp >= 300 && psu && psu.watts < 850)
+    if (gpu && gpu.tdp >= 300 && psu && psu.watts && psu.watts < 850)
       warnings.push("This flagship graphics card is happiest with an 850W+ power supply with the newer 12V-2x6 connector.");
     if (cooler && cooler.kind === "stock" && cpu && cpu.tdp >= 105)
       warnings.push("A stock cooler will struggle with this CPU — we'd recommend an aftermarket cooler.");
-    if (cpu && !cpu.igpu && !gpu && (mobo || ram || kase))
+    if (cpu && cpu.igpu === false && !gpu && (mobo || ram || kase))
       warnings.push("This CPU has no integrated graphics, so the build needs a graphics card to show a picture.");
     if (ram && ram.gb === 16)
       warnings.push("16GB RAM is fine for gaming today; 32GB gives more headroom for newer titles.");
     if (ram && ram.type === "DDR5" && ram.speed >= 6400)
       warnings.push("DDR5-" + ram.speed + " needs XMP/EXPO switched on and isn't guaranteed stable on every CPU — DDR5-6000 CL30 is the safe sweet spot.");
-    if (storage && /PCIe 5\.0/.test(storage.iface) && mobo && /^(B650|B760|H610|B550|A520|A620)$/.test(mobo.chipset))
+    if (storage && storage.iface && /PCIe 5\.0/.test(storage.iface) && mobo && mobo.chipset && /^(B650|B760|H610|B550|A520|A620)$/.test(mobo.chipset))
       warnings.push("This PCIe 5.0 SSD will run at PCIe 4.0 speed on a " + mobo.chipset + " board — still very fast, but a PCIe 4.0 drive may be better value.");
-    if (storage && /HDD/.test(storage.iface))
+    if (storage && storage.iface && /HDD/.test(storage.iface))
       warnings.push("A spinning hard drive is fine for bulk storage, but games and Windows belong on an SSD.");
-    if (monitor && gpu && resRank(monitor.res) > resRank(gpu.res))
+    if (monitor && gpu && monitor.res && gpu.res && resRank(monitor.res) > resRank(gpu.res))
       warnings.push("This " + monitor.res + " monitor asks more of the graphics card than its " + gpu.res + " target — expect to lower settings, or step up the GPU.");
     var osPart = part("os", s.os);
     if (osPart && osPart.osKind === "linux") {
@@ -2092,8 +2152,13 @@
       warnings.push("Hackintosh note: Apple's macOS licence is for Apple hardware, so this is unsupported by Apple and compatibility varies a lot by CPU, graphics card, Wi-Fi and motherboard — there is no guarantee this PC will run macOS well or keep working after updates. Send Paul your parts list and we'll check compatibility before you commit; a Windows or Linux dual-boot is the safe fallback.");
     if (osPart && (osPart.osKind === "chrome" || osPart.osKind === "android"))
       warnings.push("Google OS note: these are great for web, Android apps and reviving older PCs, but they won't run Windows PC games or most desktop software — for gaming keep Windows or Linux (dual-boot covers both). Check Wi-Fi, graphics and Play Store support for your exact hardware before installing; legacy Android builds get no security updates.");
-    if (mobo && !mobo.wifi && cpu)
+    if (mobo && mobo.wifi === false && cpu)
       warnings.push("This motherboard has no Wi-Fi — fine on a wired connection, or ask us about adding a Wi-Fi card.");
+    ["cpu","motherboard","gpu","ram","storage","cooler","case","psu","monitor","keyboard","mouse","headset"].forEach(function (cat) {
+      var sp = part(cat, s[cat]);
+      if (sp && sp.shop && sp.compatUnknown)
+        warnings.push("Check compatibility for " + sp.name + " — ask us and we will confirm it fits this build.");
+    });
     return { errors: errors, warnings: warnings };
   }
 
@@ -2113,10 +2178,11 @@
   function total(s, cats) {
     var t = 0;
     (cats || CATS).forEach(function (c) { var p = part(c.id, s[c.id]); if (p) t += p.price; });
+    if (!cats) t += addonTotal();
     return t;
   }
   function coreCount() { return CORE.filter(function (c) { return sel[c.id]; }).length; }
-  function extraCount() { return CATS.filter(function (c) { return !c.core && sel[c.id]; }).length; }
+  function extraCount() { return CATS.filter(function (c) { return !c.core && sel[c.id]; }).length + (sel.addons ? sel.addons.length : 0); }
 
   /* ---------- Rendering ---------- */
   var presetsEl = document.getElementById("presets");
@@ -2251,19 +2317,20 @@
 
   function badgesFor(cat, opt) {
     var b = [];
-    if (cat === "cpu") b.push(opt.socket, opt.cores + " cores", opt.tdp + "W");
-    if (cat === "motherboard") b.push(opt.socket, opt.chipset, opt.ram, opt.form);
-    if (cat === "gpu") b.push(opt.vram + "GB", opt.res + " gaming", "≈" + opt.length + "mm");
-    if (cat === "ram") b.push(opt.type + "-" + opt.speed, opt.gb + "GB", "CL" + opt.cl);
-    if (cat === "storage") b.push(opt.iface);
-    if (cat === "psu") b.push(opt.watts + "W", opt.rating);
-    if (cat === "case") b.push(opt.supports.join(" / "), "GPU ≤" + opt.maxGpu + "mm");
-    if (cat === "cooler" && opt.height) b.push(opt.height + "mm tall");
-    if (cat === "cooler" && opt.radiator) b.push(opt.radiator + "mm radiator");
-    if (cat === "monitor") b.push(opt.res, opt.hz + "Hz", opt.panel);
-    if (cat === "keyboard") b.push(opt.layout, opt.connection);
-    if (cat === "mouse") b.push("≈" + opt.weight + "g", opt.connection);
-    if (cat === "headset") b.push(opt.connection);
+    function add(x) { if (x !== undefined && x !== null && x !== "" && String(x).indexOf("undefined") === -1 && String(x).indexOf("NaN") === -1) b.push(x); }
+    if (cat === "cpu") { add(opt.socket); if (opt.cores) add(opt.cores + " cores"); if (opt.tdp) add(opt.tdp + "W"); }
+    if (cat === "motherboard") { add(opt.socket); add(opt.chipset); add(opt.ram); add(opt.form); }
+    if (cat === "gpu") { if (opt.vram) add(opt.vram + "GB"); if (opt.res) add(opt.res + " gaming"); if (opt.length) add("≈" + opt.length + "mm"); }
+    if (cat === "ram") { if (opt.type && opt.speed) add(opt.type + "-" + opt.speed); else add(opt.type); if (opt.gb) add(opt.gb + "GB"); if (opt.cl) add("CL" + opt.cl); }
+    if (cat === "storage") add(opt.iface);
+    if (cat === "psu") { if (opt.watts) add(opt.watts + "W"); add(opt.rating); }
+    if (cat === "case") { if (opt.supports) add(opt.supports.join(" / ")); if (opt.maxGpu) add("GPU ≤" + opt.maxGpu + "mm"); }
+    if (cat === "cooler" && opt.height) add(opt.height + "mm tall");
+    if (cat === "cooler" && opt.radiator) add(opt.radiator + "mm radiator");
+    if (cat === "monitor") { add(opt.res); if (opt.hz) add(opt.hz + "Hz"); add(opt.panel); }
+    if (cat === "keyboard") { add(opt.layout); add(opt.connection); }
+    if (cat === "mouse") { if (opt.weight) add("≈" + opt.weight + "g"); add(opt.connection); }
+    if (cat === "headset") add(opt.connection);
     if (cat === "os" && opt.osKind === "linux") b.push("Linux", "Free", "Install / dual-boot by us");
     if (cat === "os" && opt.osKind === "chrome") b.push("ChromeOS", "Free", "Install by us");
     if (cat === "os" && opt.osKind === "android") b.push("Android", "Free", "Install / dual-boot by us");
@@ -2280,7 +2347,7 @@
     if (q) {
       var terms = q.split(/\s+/);
       list = list.filter(function (o) {
-        var hay = (o.name + " " + o.spec + " " + o.brand + (o.used ? " secondhand used ebay" : " new")).toLowerCase();
+        var hay = (o.name + " " + o.spec + " " + o.brand + (o.used ? " secondhand used ebay" : " new") + (o.shop ? " in stock it repair all shop" : "")).toLowerCase();
         return terms.every(function (t) { return hay.indexOf(t) !== -1; });
       });
     }
@@ -2288,7 +2355,10 @@
     var mode = sortMode[cat] || 0;
     if (mode === 1) list.sort(function (a, b) { return a.price - b.price; });
     if (mode === 2) list.sort(function (a, b) { return b.price - a.price; });
-    if (compatOnly) list = list.filter(function (o) { return sel[cat] === o.id || optionFit(cat, o).ok; });
+    if (compatOnly) list = list.filter(function (o) { return sel[cat] === o.id || o.compatUnknown || optionFit(cat, o).ok; });
+    if ((sortMode[cat] || 0) === 0) {
+      list.sort(function (a, b) { return (b.shop ? 1 : 0) - (a.shop ? 1 : 0); });
+    }
     return list;
   }
 
@@ -2297,11 +2367,15 @@
     var shown = showAll[cat] ? list : list.slice(0, PAGE);
     var rows = shown.map(function (opt) {
       var fit = optionFit(cat, opt);
-      var badges = (opt.used ? '<span class="badge used">Secondhand / eBay</span>' : "") +
+      var badges = (opt.shop ? '<span class="badge stock">In stock at I.T Repair All</span>' : "") +
+        (opt.used ? '<span class="badge used">Secondhand / eBay</span>' : "") +
         badgesFor(cat, opt).map(function (x) { return '<span class="badge">' + esc(x) + "</span>"; }).join("");
-      badges += fit.ok
-        ? '<span class="badge fit">✓ Compatible</span>'
-        : '<span class="badge nofit">✕ ' + esc(fit.reason) + "</span>";
+      if (opt.shop && opt.compatUnknown)
+        badges += '<span class="badge ask">Check compatibility, ask us</span>';
+      else
+        badges += fit.ok
+          ? '<span class="badge fit">✓ Compatible</span>'
+          : '<span class="badge nofit">✕ ' + esc(fit.reason) + "</span>";
       var buy;
       if (cat === "os" && (opt.osKind === "linux" || opt.osKind === "chrome" || opt.osKind === "android")) {
         buy = '<span class="buy-lbl">Free download:</span>' +
@@ -2319,14 +2393,17 @@
           '<span class="buy-lbl">or we install &amp; activate it for you</span>';
       } else if (opt.price === 0 && (cat === "cooler" || cat === "os")) {
         buy = '<span class="buy-lbl">No purchase needed</span>';
+      } else if (opt.shop) {
+        buy = '<span class="buy-lbl">In stock at I.T Repair All:</span>' +
+          '<a class="buy-link shop" href="' + esc(opt.url) + '" target="_blank" rel="noopener" aria-label="Buy ' + esc(opt.name) + ' from our shop (opens in a new tab)">Buy from our shop ↗</a>';
       } else {
         buy = '<span class="buy-lbl">' + (opt.used ? "Secondhand / eBay:" : "Buy / live price:") + '</span>' + buyLinks(cat, opt, "buy-link");
       }
-      return '<div class="opt' + (sel[cat] === opt.id ? " selected" : "") + '">' +
+      return '<div class="opt' + (opt.shop ? " shop" : "") + (sel[cat] === opt.id ? " selected" : "") + '">' +
         '<button type="button" class="opt-main" data-cat="' + cat + '" data-part="' + opt.id + '" aria-pressed="' + (sel[cat] === opt.id) + '" aria-label="' + esc(opt.name) + '">' +
         thumbHTML(cat, opt) +
         '<span class="info"><span class="name">' + esc(opt.name) + '</span><span class="spec" style="display:block">' + esc(opt.spec) + '</span><span class="badges">' + badges + "</span></span>" +
-        '<span class="right"><span class="price">' + (cat === "os" ? osPriceLabel(opt) : opt.price ? money(opt.price) : "£0") + '</span><span class="guide">' + (cat === "os" && !opt.price ? (opt.osKind === "hackintosh" ? "no key to buy" : opt.osKind === "none" ? "supply your own" : "free download") : opt.used ? "used guide price" : "guide price") + '</span><span class="tick">✓</span></span></button>' +
+        '<span class="right"><span class="price">' + (cat === "os" ? osPriceLabel(opt) : opt.price ? money(opt.price) : "£0") + '</span><span class="guide">' + (cat === "os" && !opt.price ? (opt.osKind === "hackintosh" ? "no key to buy" : opt.osKind === "none" ? "supply your own" : "free download") : opt.shop ? "our shop price" : opt.used ? "used guide price" : "guide price") + '</span><span class="tick">✓</span></span></button>' +
         '<div class="buy-row">' + buy + "</div></div>";
     }).join("");
     if (!list.length) {
@@ -2552,7 +2629,7 @@
       html += '<div class="card cat' + (open ? " open" : "") + '" id="cat-' + c.id + '">' +
         '<button type="button" class="cat-head" data-head="' + c.id + '" aria-expanded="' + open + '">' +
           (p ? thumbHTML(c.id, p, "sm") : '<span class="cat-icon">' + ICONS[c.id] + "</span>") +
-          '<span class="meta"><span class="label">' + c.label + ' <span class="n">· ' + PARTS[c.id].length + " options</span></span>" +
+          '<span class="meta"><span class="label">' + c.label + ' <span class="n">· ' + PARTS[c.id].length + " options" + stockCountLabel(c.id) + "</span></span>" +
           '<span class="chosen' + (p ? "" : " empty") + '" style="display:block">' + (p ? esc(p.name) : c.choose) + "</span>" +
           (p ? '<span class="spec" style="display:block">' + esc(p.spec) + "</span>" : "") +
           "</span>" +
@@ -2624,7 +2701,7 @@
         lines.push("Operating system: not chosen yet — please ask me / advise (Windows, Linux, Hackintosh or Google OS)");
         return;
       }
-      lines.push(c.label + ": " + (p ? p.name + " (" + (c.id === "os" ? osPriceLabel(p) : p.price ? money(p.price) + (p.used ? " used guide, secondhand" : " guide") : "£0") + ")" : "not chosen yet — please advise"));
+      lines.push(c.label + ": " + (p ? p.name + " (" + (c.id === "os" ? osPriceLabel(p) : p.price ? money(p.price) + (p.shop ? " our shop price, in stock" : p.used ? " used guide, secondhand" : " guide") : "£0") + ")" : "not chosen yet — please advise"));
       if (p && c.id === "os" && (p.osKind === "linux" || p.osKind === "chrome" || p.osKind === "android")) {
         lines.push("  Official download: " + p.download);
         lines.push("  Please install / dual-boot this for me if possible.");
@@ -2638,6 +2715,8 @@
         lines.push("  Buy licence key at Gamers-Outlet: " + p.download);
         if (p.iso) lines.push("  Microsoft ISO download / support: " + p.iso);
         lines.push("  Please install & activate Windows for me if possible.");
+      } else if (p && p.shop) {
+        lines.push("  In stock at I.T Repair All: " + p.url);
       } else if (p && p.price > 0) {
         var q = searchQuery(p);
         retailerKeys(c.id).slice(0, 3).forEach(function (k) {
@@ -2646,10 +2725,18 @@
         if (c.id !== "os") lines.push("  eBay used search (UK, used, price+postage): " + ebayUsedUrl(p));
       }
     });
+    if (sel.addons && sel.addons.length) {
+      lines.push("Add-ons we stock:");
+      sel.addons.forEach(function (sku) {
+        var ap = addonBySku(sku);
+        if (ap) lines.push("  " + ap.name + " (" + money(ap.price) + " our shop price) — " + ap.url);
+      });
+    }
     var iss = issues(sel);
     lines.push("");
     lines.push("Guide total: " + money(total(sel)) + " (core parts " + money(total(sel, CORE)) +
       (extraCount() ? ", extras " + money(total(sel) - total(sel, CORE)) : "") + ")");
+    if (shopBuildTotal()) lines.push("In-stock parts in your build: " + money(shopBuildTotal()) + " — https://www.itrepairall.co.uk/shop-2");
     if (drawWatts(sel)) lines.push("Estimated power draw: about " + drawWatts(sel) + "W");
     lines.push("Compatibility: " + (iss.errors.length ? "has issues to sort — " + iss.errors.join(" ") : "all parts compatible"));
     lines.push("");
@@ -2700,15 +2787,29 @@
       else if (p && c.id === "os" && p.osKind === "hackintosh")
         buy = '<span class="sum-buy"><a href="' + p.download + '" target="_blank" rel="noopener">Guide / compatibility ↗</a>' +
           '<a href="https://dortania.github.io/OpenCore-Install-Guide/" target="_blank" rel="noopener">OpenCore guide ↗</a></span>';
+      else if (p && p.shop)
+        buy = '<span class="sum-buy"><a href="' + esc(p.url) + '" target="_blank" rel="noopener">Buy from our shop ↗</a></span>';
       else if (p && p.price > 0)
         buy = '<span class="sum-buy">' + buyLinks(c.id, p, "", 3) + "</span>";
       rows += '<li><span class="sum-left">' + (p ? thumbHTML(c.id, p, "xs") : "") +
         '<span class="k">' + c.short + '</span></span><span class="v' + (p ? "" : c.core || c.id === "os" ? " missing" : " optional") + '">' +
-        (p ? esc(p.name) + "<small>" + (c.id === "os" ? osPriceLabel(p) : p.price ? money(p.price) + (p.used ? " used guide · secondhand" : " guide") : "£0") + "</small>" + buy
+        (p ? esc(p.name) + "<small>" + (c.id === "os" ? osPriceLabel(p) : p.price ? money(p.price) + (p.shop ? " · in stock at I.T Repair All" : p.used ? " used guide · secondhand" : " guide") : "£0") + "</small>" + buy
            : c.id === "os" ? '<a href="#os-wizard">What OS do you want? Choose ↑</a>'
            : c.core ? "Not chosen" : "Optional") + "</span></li>";
     });
+    if (sel.addons && sel.addons.length) {
+      rows += '<li class="sum-group">Add-ons we stock</li>';
+      sel.addons.forEach(function (sku) {
+        var ap = addonBySku(sku);
+        if (!ap) return;
+        rows += '<li><span class="sum-left">' + addonThumb(ap) +
+          '<span class="k">Add-on</span></span><span class="v">' + esc(ap.name) +
+          "<small>" + money(ap.price) + " · in stock at I.T Repair All</small>" +
+          '<span class="sum-buy"><a href="' + esc(ap.url) + '" target="_blank" rel="noopener">Buy from our shop ↗</a></span></span></li>';
+      });
+    }
     document.getElementById("sum-rows").innerHTML = rows;
+    renderShopSummary();
 
     var gpu = chosen("gpu"), cpu = chosen("cpu"), monitor = chosen("monitor");
     var perf = document.getElementById("perf");
@@ -2758,6 +2859,7 @@
     renderUsedBuilds();
     renderOsWizard();
     renderCats();
+    renderAddons();
     renderSummary();
   }
 
@@ -2779,6 +2881,13 @@
     sel = {};
     renderAll();
   });
+  var addonSearchEl = document.getElementById("addon-search");
+  if (addonSearchEl) {
+    addonSearchEl.addEventListener("input", function () {
+      addonSearch = addonSearchEl.value;
+      renderAddons();
+    });
+  }
   document.getElementById("copy-btn").addEventListener("click", function () {
     var note = document.getElementById("copy-note");
     function done() { note.textContent = "✓ Build summary + buy links copied — paste it into an email or our Discord."; }
@@ -3045,10 +3154,292 @@
     }
   });
 
+
+  /* ---------- Shop stock: pc-parts-stock.json (overwritten daily) ---------- */
+  var SHOP_PAGE = "https://www.itrepairall.co.uk/shop-2";
+  var stockLoaded = false;
+  var stockAddons = [];
+  var addonSearch = "";
+  var SLOT_CATS = { cpu:1, cooler:1, motherboard:1, ram:1, storage:1, gpu:1, psu:1, case:1, monitor:1 };
+
+  function addonTotal() {
+    var t = 0;
+    (sel.addons || []).forEach(function (sku) {
+      var p = addonBySku(sku);
+      if (p) t += p.price;
+    });
+    return t;
+  }
+  function addonBySku(sku) {
+    for (var i = 0; i < stockAddons.length; i++) if (stockAddons[i].sku === sku) return stockAddons[i];
+    return null;
+  }
+  function shopBuildTotal() {
+    var t = 0;
+    CATS.forEach(function (c) {
+      var p = chosen(c.id);
+      if (p && p.shop) t += p.price;
+    });
+    return t + addonTotal();
+  }
+  function stockCountLabel(cat) {
+    var n = PARTS[cat].filter(function (o) { return o.shop; }).length;
+    return n ? " · " + n + " in stock" : "";
+  }
+  function addonThumb(p) {
+    if (p.image) return '<span class="part-thumb xs"><img src="' + esc(p.image) + '" alt="" loading="lazy" decoding="async" width="80" height="80" /></span>';
+    return '<span class="part-thumb xs"><span class="thumb-fallback" aria-hidden="true">' + (ICONS.headset) + "</span></span>";
+  }
+  function renderShopSummary() {
+    var box = document.getElementById("shop-sum");
+    if (!box) return;
+    var t = shopBuildTotal();
+    box.hidden = !stockLoaded;
+    box.classList.toggle("show", stockLoaded);
+    document.getElementById("shop-sum-total").textContent = money(t);
+  }
+  function renderAddons() {
+    var wrap = document.getElementById("addons");
+    var list = document.getElementById("addon-list");
+    var strip = document.getElementById("shop-strip");
+    if (strip) {
+      strip.hidden = !stockLoaded;
+      strip.classList.toggle("show", stockLoaded);
+      var sub = document.getElementById("shop-strip-sub");
+      if (sub && stockLoaded) {
+        var n = 0;
+        CATS.forEach(function (c) { n += PARTS[c.id].filter(function (o) { return o.shop; }).length; });
+        sub.innerHTML = n + " in-stock shop part" + (n === 1 ? "" : "s") + " are listed first in the matching categories, at our price. Add-ons are below. <a href=\"" + SHOP_PAGE + "\" target=\"_blank\" rel=\"noopener\">Browse the full shop</a>";
+      }
+    }
+    if (!wrap || !list) return;
+    wrap.hidden = !stockLoaded || !stockAddons.length;
+    wrap.classList.toggle("show", stockLoaded && stockAddons.length);
+    if (!stockLoaded) return;
+    var q = (addonSearch || "").toLowerCase().trim();
+    var terms = q ? q.split(/\s+/) : [];
+    var shown = stockAddons.filter(function (p) {
+      if (!terms.length) return true;
+      var hay = (p.name + " " + p.brand + " " + p.partType + " " + p.slot).toLowerCase();
+      return terms.every(function (term) { return hay.indexOf(term) !== -1; });
+    });
+    if (!shown.length) {
+      list.innerHTML = '<p class="no-results">No add-ons match that search.</p>';
+      return;
+    }
+    var selected = sel.addons || [];
+    list.innerHTML = shown.map(function (p) {
+      var on = selected.indexOf(p.sku) !== -1;
+      var img = p.image
+        ? '<img src="' + esc(p.image) + '" alt="" loading="lazy" decoding="async" width="56" height="56" />'
+        : '<span class="addon-ph" aria-hidden="true">+</span>';
+      return '<div class="addon' + (on ? " selected" : "") + '">' + img +
+        '<div><div class="an">' + esc(p.name) + '</div><div class="as">In stock at I.T Repair All · ' + esc(p.partType || p.slot) +
+        (p.condition ? " · " + esc(p.condition) : "") + "</div></div>" +
+        '<div class="ar"><div class="ap">' + money(p.price) + '</div><div class="addon-actions">' +
+        '<button type="button" class="pill-toggle" data-addon="' + esc(p.sku) + '" aria-pressed="' + on + '">' + (on ? "Added ✓" : "Add to build") + "</button>" +
+        '<a class="buy-link shop" href="' + esc(p.url) + '" target="_blank" rel="noopener">Buy from our shop ↗</a>' +
+        "</div></div></div>";
+    }).join("");
+    Array.prototype.forEach.call(list.querySelectorAll("[data-addon]"), function (btn) {
+      btn.addEventListener("click", function () {
+        var sku = btn.getAttribute("data-addon");
+        sel.addons = sel.addons || [];
+        var i = sel.addons.indexOf(sku);
+        if (i === -1) sel.addons.push(sku);
+        else sel.addons.splice(i, 1);
+        renderAll();
+      });
+    });
+  }
+
+  function normName(s) {
+    return String(s || "").toLowerCase().replace(/[^a-z0-9]+/g, " ").replace(/\s+/g, " ").trim();
+  }
+  function findCatalogueMatch(cat, name) {
+    var n = normName(name);
+    var best = null, bestLen = 0;
+    (PARTS[cat] || []).forEach(function (o) {
+      if (o.shop) return;
+      var on = normName(o.name);
+      if (on.length < 8) return;
+      if (n.indexOf(on) !== -1 || on.indexOf(n) !== -1) {
+        if (on.length > bestLen) { best = o; bestLen = on.length; }
+      }
+    });
+    if (best) return best;
+    var shopTokens = n.split(" ").filter(function (tok) { return /\d/.test(tok) || tok === "ti" || tok === "super" || tok === "xt"; });
+    var bestScore = 0;
+    (PARTS[cat] || []).forEach(function (o) {
+      if (o.shop) return;
+      var on = normName(o.name);
+      var catTokens = on.split(" ").filter(function (tok) { return /\d/.test(tok) || tok === "ti" || tok === "super" || tok === "xt"; });
+      if (!catTokens.length) return;
+      var hit = catTokens.every(function (tok) { return shopTokens.indexOf(tok) !== -1; }) &&
+        shopTokens.every(function (tok) { return catTokens.indexOf(tok) !== -1 || tok.length < 3; });
+      if (!hit) return;
+      if (catTokens.length > bestScore) { best = o; bestScore = catTokens.length; }
+    });
+    return bestScore >= 2 ? best : null;
+  }
+  function parseSocket(name) {
+    var n = name.toUpperCase();
+    if (/\bAM5\b/.test(n)) return "AM5";
+    if (/\bAM4\b/.test(n)) return "AM4";
+    if (/\bLGA\s*1851\b/.test(n) || /\b1851\b/.test(n)) return "LGA1851";
+    if (/\bLGA\s*1700\b/.test(n) || /\b1700\b/.test(n)) return "LGA1700";
+    if (/\bLGA\s*1200\b/.test(n) || /\b1200\b/.test(n)) return "LGA1200";
+    return "";
+  }
+  function parseForm(name) {
+    var n = name.toLowerCase();
+    if (/mini[-\s]?itx/.test(n)) return "Mini-ITX";
+    if (/micro[-\s]?atx|matx|m-atx/.test(n)) return "Micro-ATX";
+    if (/e-?atx/.test(n)) return "E-ATX";
+    if (/\batx\b/.test(n)) return "ATX";
+    return "";
+  }
+  function shopPartFromProduct(prod, cat) {
+    var name = prod.name || "";
+    var match = cat ? findCatalogueMatch(cat, name) : null;
+    var used = /used|second\s*hand|refurb/i.test(prod.condition || "");
+    var o = {
+      id: "shop-" + String(prod.sku || name).toLowerCase().replace(/[^a-z0-9]+/g, "-"),
+      name: name,
+      spec: (prod.partType || "Shop part") + (prod.condition ? " · " + prod.condition : "") + " · in stock at I.T Repair All",
+      price: Number(prod.price) || 0,
+      brand: prod.brand || brandOf(name),
+      shop: true,
+      sku: prod.sku || "",
+      url: prod.url || SHOP_PAGE,
+      image: prod.image || "",
+      partType: prod.partType || "",
+      condition: prod.condition || "New",
+      used: used,
+      compatUnknown: true
+    };
+    if (match) {
+      ["socket","cores","threads","boost","tdp","igpu","chipset","ram","form","wifi","vram","length","res","type","gb","speed","cl","rgb","iface","read","kind","sockets","height","radiator","supports","maxGpu","maxCooler","maxRadiator","watts","rating","modular","size","hz","panel","layout","switches","connection","weight","dpi","mic"].forEach(function (k) {
+        if (match[k] !== undefined) o[k] = match[k];
+      });
+      o.spec = match.spec + " · in stock at I.T Repair All";
+      o.compatUnknown = false;
+    }
+    if (cat === "cpu") {
+      o.socket = o.socket || parseSocket(name);
+      var cores = name.match(/(\d+)\s*-?\s*core/i); if (cores) o.cores = o.cores || +cores[1];
+      var tdp = name.match(/(\d+)\s*W\b/i); if (tdp) o.tdp = o.tdp || +tdp[1];
+      if (o.igpu === undefined) o.igpu = /graphics|g\b/i.test(name) && !/no heatsink|f\b/i.test(name);
+      o.compatUnknown = !o.socket;
+    }
+    if (cat === "motherboard") {
+      o.socket = o.socket || parseSocket(name);
+      o.ram = o.ram || ((/ddr5/i.test(name) && "DDR5") || (/ddr4/i.test(name) && "DDR4") || "");
+      o.form = o.form || parseForm(name);
+      if (o.wifi === undefined) o.wifi = /wi-?fi/i.test(name);
+      var chip = name.match(/\b([ABXZH]\d{3}E?)\b/i); if (chip) o.chipset = o.chipset || chip[1].toUpperCase();
+      o.compatUnknown = !(o.socket && o.ram);
+    }
+    if (cat === "ram") {
+      o.type = o.type || ((/ddr5/i.test(name) && "DDR5") || (/ddr4/i.test(name) && "DDR4") || "");
+      var gb = name.match(/(\d+)\s*GB/i); if (gb) o.gb = o.gb || +gb[1];
+      var spd = name.match(/ddr[45][-\s]?(\d{4})/i) || name.match(/(\d{4})\s*(?:mhz|mt)/i); if (spd) o.speed = o.speed || +spd[1];
+      var cl = name.match(/\bCL\s*(\d+)/i); if (cl) o.cl = o.cl || +cl[1];
+      o.compatUnknown = !o.type;
+    }
+    if (cat === "gpu") {
+      var vram = name.match(/(\d+)\s*GB/i); if (vram) o.vram = o.vram || +vram[1];
+      if (!o.res) o.res = (o.vram >= 16 ? "1440p" : o.vram >= 12 ? "1440p" : "1080p");
+      o.compatUnknown = !o.length;
+    }
+    if (cat === "storage") {
+      var cap = name.match(/(\d+(?:\.\d+)?)\s*TB/i); if (cap) o.gb = o.gb || Math.round(parseFloat(cap[1]) * 1000);
+      var gb2 = name.match(/(\d+)\s*GB/i); if (gb2) o.gb = o.gb || +gb2[1];
+      o.iface = o.iface || (/nvme|m\.2/i.test(name) ? "NVMe" : /hdd|hard drive/i.test(name) ? "HDD" : /sata/i.test(name) ? "SATA SSD" : "");
+      o.compatUnknown = false;
+    }
+    if (cat === "cooler") {
+      var rad = name.match(/(\d{3})\s*mm/i);
+      if (/liquid|aio|water/i.test(name) && rad) { o.kind = o.kind || "liquid"; o.radiator = o.radiator || +rad[1]; }
+      else o.kind = o.kind || "air";
+      if (!o.sockets) o.sockets = ALL_SOCKETS.slice();
+      o.compatUnknown = o.kind === "air" && !o.height;
+    }
+    if (cat === "case") {
+      if (!o.supports) {
+        var form = parseForm(name);
+        o.supports = form === "E-ATX" ? ["E-ATX","ATX","Micro-ATX","Mini-ITX"] : form === "ATX" ? ["ATX","Micro-ATX","Mini-ITX"] : form === "Micro-ATX" ? ["Micro-ATX","Mini-ITX"] : null;
+      }
+      o.compatUnknown = !o.supports || !o.maxGpu;
+    }
+    if (cat === "psu") {
+      var w = name.match(/(\d{3,4})\s*w/i); if (w) o.watts = o.watts || +w[1];
+      o.compatUnknown = !o.watts;
+    }
+    if (cat === "monitor") {
+      if (!o.res) o.res = /3840|4k|uhd/i.test(name) ? "4K" : /2560|1440|qhd/i.test(name) ? "1440p" : /1920|1080|fhd/i.test(name) ? "1080p" : "";
+      var hz = name.match(/(\d+)\s*Hz/i); if (hz) o.hz = o.hz || +hz[1];
+      o.compatUnknown = !o.res;
+    }
+    if (cat === "keyboard" || cat === "mouse" || cat === "headset") o.compatUnknown = false;
+    return o;
+  }
+  function peripheralCat(prod) {
+    var n = ((prod.name || "") + " " + (prod.partType || "")).toLowerCase();
+    var kb = /keyboard/.test(n), ms = /\bmouse\b/.test(n), hs = /headset|headphone/.test(n);
+    if (kb && ms) return null;
+    if (kb) return "keyboard";
+    if (ms) return "mouse";
+    if (hs) return "headset";
+    return null;
+  }
+  function applyShopStock(data) {
+    if (!data || !Array.isArray(data.products)) return;
+    stockAddons = [];
+    data.products.forEach(function (prod) {
+      if (!prod || prod.inStock === false) return;
+      var slot = prod.slot || "other";
+      var cat = SLOT_CATS[slot] ? slot : null;
+      if (slot === "peripherals") cat = peripheralCat(prod);
+      if (cat && PARTS[cat]) {
+        var partObj = shopPartFromProduct(prod, cat);
+        PARTS[cat] = PARTS[cat].filter(function (o) { return o.id !== partObj.id; });
+        PARTS[cat].unshift(partObj);
+      } else {
+        stockAddons.push({
+          sku: prod.sku || prod.url || prod.name,
+          name: prod.name || "Shop item",
+          price: Number(prod.price) || 0,
+          url: prod.url || SHOP_PAGE,
+          image: prod.image || "",
+          brand: prod.brand || "",
+          partType: prod.partType || slot,
+          slot: slot,
+          condition: prod.condition || ""
+        });
+      }
+    });
+    stockLoaded = true;
+    if (sel.addons) sel.addons = sel.addons.filter(function (sku) { return !!addonBySku(sku); });
+  }
+  function loadShopStock() {
+    if (!window.fetch) return;
+    fetch("pc-parts-stock.json", { cache: "no-store" })
+      .then(function (r) { if (!r.ok) throw new Error("stock " + r.status); return r.json(); })
+      .then(function (data) {
+        applyShopStock(data);
+        renderDbStrip();
+        renderAll();
+      })
+      .catch(function () { /* Builder keeps working if the stock file is missing. */ });
+  }
+
+
   /* Start with the mid preset loaded so the checker and total are live. */
   CORE.forEach(function (c) { sel[c.id] = PRESETS[1].parts[c.id]; });
   renderDbStrip();
   renderAll();
+  loadShopStock();
 })();
 </script>
 </body>
