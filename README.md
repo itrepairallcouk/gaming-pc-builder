@@ -35,3 +35,5 @@ Schema:
 `slot` must be one of: `cpu`, `cooler`, `motherboard`, `ram`, `storage`, `gpu`, `psu`, `case`, `monitor`, `peripherals`, `networking`, or `other`.
 
 Only products with `inStock` not set to `false` are shown. Core slots list matching shop parts first. `networking`, `other`, and peripherals that are not a keyboard, mouse or headset appear in **Add-ons we stock**. That add-on list is paged, and shop images lazy-load. A missing image shows a placeholder.
+
+Every hardware part also has **Compare prices online** search links (Amazon UK, Scan, Overclockers UK, CCL, Currys, eBay UK, Box and PriceSpy). Those URLs are built in one helper in `index.html`, so affiliate tags can be added later in `AFFILIATE`. The builder does not show live retailer prices.
