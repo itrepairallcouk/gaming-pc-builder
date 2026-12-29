@@ -265,13 +265,6 @@
     "matchedTitle": "Asus GeForce RTX 5090 ROG Astral 32GB GDDR7 PCI-Express Graphics Card",
     "retailer": "Overclockers UK"
   },
-  "asus-rog-azoth": {
-    "name": "ASUS ROG Azoth",
-    "file": "img/parts/asus-rog-azoth.webp",
-    "source": "https://www.overclockers.co.uk/dw/image/v2/BLRM_PRD/on/demandware.static/-/Sites-master-catalog-ocuk/default/dw514d8740/images/data/product/fb/ee3073/43da6404112c533cbb561e1b64c9cfb6dab976a3.jpg?sw=500",
-    "matchedTitle": "ASUS ROG Azoth 96 HE HFX v2 Switch 96% Wireless Analog Gaming Keyboard (90MP040H-BKEA20)",
-    "retailer": "Overclockers UK"
-  },
   "asus-rog-crosshair-x870e-hero": {
     "name": "ASUS ROG Crosshair X870E Hero",
     "file": "img/parts/asus-rog-crosshair-x870e-hero.webp",
@@ -326,13 +319,6 @@
     "file": "img/parts/asus-rog-strix-z890-e-gaming-wifi.webp",
     "source": "https://www.overclockers.co.uk/dw/image/v2/BLRM_PRD/on/demandware.static/-/Sites-master-catalog-ocuk/default/dwa7062969/images/data/product/b0/d7ff83/43ec99bf0a8fa71d0a4e6ad2300f538ac0889604.png?sw=500",
     "matchedTitle": "B GRADE Asus ROG Strix Z890-E Gaming WIFI (LGA 1851) DDR5 ATX Motherboard",
-    "retailer": "Overclockers UK"
-  },
-  "asus-rog-thor-1000w-platinum-ii": {
-    "name": "ASUS ROG Thor 1000W Platinum II",
-    "file": "img/parts/asus-rog-thor-1000w-platinum-ii.webp",
-    "source": "https://www.overclockers.co.uk/dw/image/v2/BLRM_PRD/on/demandware.static/-/Sites-master-catalog-ocuk/default/dw254887e3/images/data/product/30/51a3bb/1efb0130254e38423e0386973de9c49930bb1f31.png?sw=500",
-    "matchedTitle": "Asus ROG Thor 1000W ATX 3.1 PCIe 5.0 80 Plus Platinum Modular Power Supply",
     "retailer": "Overclockers UK"
   },
   "asus-tuf-gaming-750w-gold": {
