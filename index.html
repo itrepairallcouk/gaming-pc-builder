@@ -477,6 +477,28 @@
     .steps { grid-template-columns: repeat(3, 1fr); }
   }
 
+
+  /* ---------- Compare prices online ---------- */
+  .compare { margin-top: 8px; }
+  .compare > summary { cursor: pointer; font-weight: 800; font-size: 13px; color: #33423c; list-style: none; }
+  .compare > summary::-webkit-details-marker { display: none; }
+  .compare > summary::before { content: "▸ "; }
+  .compare[open] > summary::before { content: "▾ "; }
+  .compare-chips { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 8px; }
+  .compare-chips a { display: inline-flex; align-items: center; min-height: 32px; padding: 5px 10px; border-radius: 999px; background: #fff; color: #22302a; border: 1.5px solid #d7e2dd; text-decoration: none; font-size: 12.5px; font-weight: 750; }
+  .compare-chips a:hover { border-color: #0b100e; background: #eef4f1; }
+  .compare-note { margin: 6px 0 0; color: #7a8a84; font-size: 12px; line-height: 1.35; }
+  .guide-price { font-size: 12.5px; font-weight: 750; color: #54655f; }
+  .build-compare { margin-top: 14px; background: #f7faf8; border-radius: 16px; padding: 12px 14px; }
+  .build-compare h3 { margin: 0 0 4px; font-size: 15px; }
+  .build-compare p { margin: 0 0 8px; color: #54655f; font-size: 13px; line-height: 1.4; }
+  .build-compare .bc-part { padding: 8px 0; border-top: 1px solid #e3ece7; }
+  .build-compare .bc-name { font-weight: 750; font-size: 13.5px; line-height: 1.3; }
+  .sum-buy a.shop-buy { background: #0e7a3d; color: #fff; }
+  @media (max-width: 560px) {
+    .compare-chips a { font-size: 12px; padding: 5px 9px; }
+  }
+
   /* ---------- I.T Repair All shop stock ---------- */
   .opt.shop { background: #f3fbf6; box-shadow: inset 0 0 0 1.5px #b9ecc9; }
   .opt.shop.selected { background: #fff; box-shadow: none; }
@@ -789,7 +811,7 @@
   <!-- Builder -->
   <section id="builder" aria-labelledby="builder-h">
     <h2 id="builder-h">Build your own</h2>
-    <p class="section-sub">Tap a part to choose it. Parts that clash with what you've already picked are flagged, just like the big PC part-picker sites. If we have a part <strong>in stock at I.T Repair All</strong>, it is shown first in that category with our shop price and a <strong>Buy from our shop</strong> button. Every other part has <strong>Buy</strong> buttons that open that exact model on UK retailer sites (Scan, Overclockers UK, Ebuyer, CCL, Amazon UK, Currys, Argos) so you can check the live price and buy it yourself. The database now includes <strong>hundreds of older secondhand parts</strong> (badged “Secondhand / eBay”, with used guide prices) alongside new parts — use the <strong>All / New / Secondhand</strong> filter above the categories. Every part also has an <strong>eBay used</strong> button — an eBay UK search for that exact model, used condition, UK sellers only, sorted by price + postage (see <a href="#ebay-h"><strong>Secondhand parts on eBay</strong></a> below) — or send the whole build to Paul and we'll supply, build and warranty it. Every part shows a representative photo of that part type/series, from the same brand wherever possible (a few show a generic photo of that part type; exact appearance can vary by model — check the retailer listing). First, tell us <strong>what OS you want to install</strong> in the drop-down below — Windows (licence keys priced and linked from Gamers-Outlet, checked 26 December 2026, with Microsoft ISO downloads kept separate), free Linux distros, Hackintosh macOS versions, or free Google OS (ChromeOS Flex &amp; Android), all with official download links — or <a href="https://www.itrepairall.co.uk/?linux-distros=1" target="_blank" rel="noopener"><strong>Browse all 558 Linux distros</strong></a> in our full catalogue. Prefer to chat it through? <a href="https://discord.gg/kVcKtAXje6" target="_blank" rel="noopener"><strong>Message us on Discord (I.T Game On)</strong></a>.</p>
+    <p class="section-sub">Tap a part to choose it. Parts that clash with what you've already picked are flagged, just like the big PC part-picker sites. If we have a part <strong>in stock at I.T Repair All</strong>, it is shown first in that category with our shop price and a <strong>Buy from our shop</strong> button. Every part also has a <strong>Compare prices online</strong> section with search links to Amazon UK, Scan, Overclockers UK, CCL, Currys, eBay UK, Box and PriceSpy, so you can check today's prices yourself. Those links do not show a live price here. The database now includes <strong>hundreds of older secondhand parts</strong> (badged “Secondhand / eBay”, with used guide prices) alongside new parts — use the <strong>All / New / Secondhand</strong> filter above the categories. Secondhand parts use an <strong>eBay UK used</strong> search in Compare prices online — that exact model, used condition, UK sellers only, sorted by price + postage (see <a href="#ebay-h"><strong>Secondhand parts on eBay</strong></a> below) — or send the whole build to Paul and we'll supply, build and warranty it. Every part shows a representative photo of that part type/series, from the same brand wherever possible (a few show a generic photo of that part type; exact appearance can vary by model — check the retailer listing). First, tell us <strong>what OS you want to install</strong> in the drop-down below — Windows (licence keys priced and linked from Gamers-Outlet, checked 26 December 2026, with Microsoft ISO downloads kept separate), free Linux distros, Hackintosh macOS versions, or free Google OS (ChromeOS Flex &amp; Android), all with official download links — or <a href="https://www.itrepairall.co.uk/?linux-distros=1" target="_blank" rel="noopener"><strong>Browse all 558 Linux distros</strong></a> in our full catalogue. Prefer to chat it through? <a href="https://discord.gg/kVcKtAXje6" target="_blank" rel="noopener"><strong>Message us on Discord (I.T Game On)</strong></a>.</p>
     <!-- OS choice step: asked during the build, before the parts -->
     <div class="card os-wizard" id="os-wizard" aria-labelledby="os-wizard-h"></div>
     <div class="builder-grid">
@@ -844,6 +866,11 @@
           <div class="row"><span>In-stock parts in your build</span><span id="shop-sum-total">£0</span></div>
           <p>These are parts we currently have in the shop, priced at our shop price. <a href="https://www.itrepairall.co.uk/shop-2" target="_blank" rel="noopener">See the full shop</a></p>
         </div>
+        <div class="build-compare" id="build-compare" hidden>
+          <h3>Compare this build online</h3>
+          <p>Search links for each chosen part. We only show our shop price or the builder's guide price — not live retailer prices.</p>
+          <div id="build-compare-list"></div>
+        </div>
         <div class="ctas">
           <a class="btn btn-black" id="email-btn" href="mailto:help@itrepairall.co.uk">Email this build for a quote <span class="arr">→</span></a>
           <a class="btn btn-discord" href="https://discord.gg/kVcKtAXje6" target="_blank" rel="noopener"><svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.32 4.37a19.8 19.8 0 0 0-4.93-1.51 13.8 13.8 0 0 0-.64 1.28 18.3 18.3 0 0 0-5.5 0 13.8 13.8 0 0 0-.64-1.28h-.05A19.7 19.7 0 0 0 3.64 4.37C.53 9.05-.32 13.58.1 18.06a19.9 19.9 0 0 0 6.03 3.03c.24-.33.47-.67.67-1.03a12.9 12.9 0 0 1-1.04-.5c.09-.06.17-.13.26-.19a14.2 14.2 0 0 0 12.06 0c.09.06.17.13.25.19-.34.2-.68.37-1.03.5.2.36.43.7.67 1.03a19.8 19.8 0 0 0 6.03-3.03c.5-5.18-.84-9.68-3.68-13.69ZM8.02 15.33c-1.18 0-2.16-1.08-2.16-2.42s.96-2.42 2.16-2.42c1.21 0 2.18 1.1 2.16 2.42 0 1.34-.96 2.42-2.16 2.42Zm7.97 0c-1.18 0-2.15-1.08-2.15-2.42s.95-2.42 2.15-2.42c1.22 0 2.18 1.1 2.16 2.42 0 1.34-.95 2.42-2.16 2.42Z"/></svg> Message us on Discord to build your custom PC</a>
@@ -860,7 +887,7 @@
   <section aria-labelledby="ebay-h">
     <div class="card ebay-card">
       <h2 id="ebay-h">Secondhand parts on eBay <span class="ebay-tag">Save money</span></h2>
-      <p class="section-sub" style="margin-bottom:0">Older secondhand parts are now in the builder database itself — filter by <strong>Secondhand / eBay</strong> to see them, each with a used guide price and compatibility data. Every part in the builder also has an <strong>eBay used</strong> button next to the new-retailer Buy buttons. It opens an eBay UK search for that exact model, filtered to <strong>used condition, UK sellers only, sorted by price + postage</strong> — a search link, not a live price, so check the listings themselves for today's deals. Secondhand graphics cards, CPUs, RAM and cases can save a serious chunk of a build budget.</p>
+      <p class="section-sub" style="margin-bottom:0">Older secondhand parts are now in the builder database itself — filter by <strong>Secondhand / eBay</strong> to see them, each with a used guide price and compatibility data. Secondhand parts include an <strong>eBay UK used</strong> link inside <strong>Compare prices online</strong>. It opens an eBay UK search for that exact model, filtered to <strong>used condition, UK sellers only, sorted by price + postage</strong> — a search link, not a live price, so check the listings themselves for today's deals. Secondhand graphics cards, CPUs, RAM and cases can save a serious chunk of a build budget.</p>
       <div class="ebay-grid">
         <div class="ebay-point"><h3>Check the seller</h3><p>Look at seller feedback and how long they've been trading, read the full description and photos, and confirm the exact model — “RTX 4070” and “RTX 4070 Ti” are different cards at different prices.</p></div>
         <div class="ebay-point"><h3>Returns &amp; protection</h3><p>Prefer listings with returns accepted, pay through eBay (never bank transfer or off-platform), and keep the packaging until you've tested the part.</p></div>
@@ -868,7 +895,7 @@
         <div class="ebay-point"><h3>We can test &amp; fit for you</h3><p>Bought secondhand and not sure? Bring the parts to I.T Repair All in Renfrew — we can test secondhand parts, fit them into your build, and flag anything faulty before it goes in.</p></div>
       </div>
       <div class="ebay-ctas">
-        <a class="btn btn-black" href="#builder">Find parts, then tap eBay used <span class="arr">→</span></a>
+        <a class="btn btn-black" href="#builder">Find parts, then compare prices <span class="arr">→</span></a>
         <a class="btn btn-white" href="https://www.itrepairall.co.uk/book-online" target="_blank" rel="noopener">Book a test / fitting</a>
       </div>
     </div>
@@ -1933,50 +1960,71 @@
     }
   }, true);
 
-  /* ---------- Buy links: retailer search for the exact model ---------- */
+  /* ---------- Buy / compare links ----------
+     Every retailer and price-comparison URL is built here, so affiliate
+     tags can be added later in one place. These are search links, not
+     live prices. */
   function searchQuery(part) {
-    return part.name
+    return String(part.name || "")
       .replace(/\s*\((?:\d+x\d+GB|included[^)]*)\)/gi, "")
       .replace(/\s+/g, " ").trim();
   }
-  var RETAILERS = {
-    scan: { name: "Scan", url: function (q) { return "https://www.scan.co.uk/search?q=" + encodeURIComponent(q); } },
-    ocuk: { name: "Overclockers UK", url: function (q) { return "https://www.overclockers.co.uk/search?sSearch=" + encodeURIComponent(q); } },
-    ebuyer: { name: "Ebuyer", url: function (q) { return "https://www.ebuyer.com/search?q=" + encodeURIComponent(q); } },
-    ccl: { name: "CCL", url: function (q) { return "https://www.cclonline.com/search/?q=" + encodeURIComponent(q); } },
-    amazon: { name: "Amazon UK", url: function (q) { return "https://www.amazon.co.uk/s?k=" + encodeURIComponent(q); } },
-    currys: { name: "Currys", url: function (q) { return "https://www.currys.co.uk/search?q=" + encodeURIComponent(q); } },
-    argos: { name: "Argos", url: function (q) { return "https://www.argos.co.uk/search/" + slug(q) + "/"; } }
-  };
-  function retailerKeys(cat) {
-    if (cat === "monitor" || cat === "keyboard" || cat === "mouse" || cat === "headset")
-      return ["scan", "ocuk", "amazon", "currys", "argos"];
-    if (cat === "os") return ["amazon", "currys", "scan", "ebuyer", "argos"];
-    return ["scan", "ocuk", "ebuyer", "ccl", "amazon"];
+  /* Fill a value later, e.g. amazon: "tag=yourtag-21". Leave blank until then. */
+  var AFFILIATE = { amazon: "", scan: "", ocuk: "", ccl: "", currys: "", ebay: "", box: "", pricespy: "" };
+  var COMPARE_SHOPS = [
+    { key: "amazon", name: "Amazon UK" },
+    { key: "scan", name: "Scan" },
+    { key: "ocuk", name: "Overclockers UK" },
+    { key: "ccl", name: "CCL" },
+    { key: "currys", name: "Currys" },
+    { key: "ebay", name: "eBay UK" },
+    { key: "box", name: "Box" },
+    { key: "pricespy", name: "PriceSpy" }
+  ];
+  function withAffiliate(url, key) {
+    var tag = AFFILIATE[key];
+    if (!tag) return url;
+    return url + (url.indexOf("?") >= 0 ? "&" : "?") + tag;
   }
-  /* eBay secondhand: search link (not a live price) — exact model, used
-     condition (3000), UK sellers only (LH_PrefLoc=1), price + postage (_sop=15). */
+  function retailerSearchUrl(key, query, used) {
+    var q = encodeURIComponent(query);
+    var url = "";
+    if (key === "amazon") url = "https://www.amazon.co.uk/s?k=" + q;
+    else if (key === "scan") url = "https://www.scan.co.uk/search?q=" + q;
+    else if (key === "ocuk") url = "https://www.overclockers.co.uk/search?sSearch=" + q;
+    else if (key === "ccl") url = "https://www.cclonline.com/search/?q=" + q;
+    else if (key === "currys") url = "https://www.currys.co.uk/search?q=" + q;
+    else if (key === "ebay") {
+      url = "https://www.ebay.co.uk/sch/i.html?_nkw=" + q;
+      if (used) url += "&LH_ItemCondition=3000&LH_PrefLoc=1&_sop=15";
+    }
+    else if (key === "box") url = "https://www.box.co.uk/catalogsearch/result/?q=" + q;
+    else if (key === "pricespy") url = "https://pricespy.co.uk/search?search=" + q;
+    return withAffiliate(url, key);
+  }
   function ebayUsedUrl(part) {
-    return "https://www.ebay.co.uk/sch/i.html?_nkw=" + encodeURIComponent(searchQuery(part)) +
-      "&LH_ItemCondition=3000&LH_PrefLoc=1&_sop=15";
+    return retailerSearchUrl("ebay", searchQuery(part), true);
+  }
+  function shopBuyLink(part, cls) {
+    return '<a class="' + (cls || "buy-link shop") + '" href="' + esc(part.url) +
+      '" target="_blank" rel="noopener" aria-label="Buy ' + esc(part.name) + ' from our shop (opens in a new tab)">Buy from our shop ↗</a>';
+  }
+  function compareLinksHTML(part, used) {
+    var q = searchQuery(part);
+    return COMPARE_SHOPS.map(function (shop) {
+      var label = shop.key === "ebay" && used ? "eBay UK used" : shop.name;
+      return '<a href="' + esc(retailerSearchUrl(shop.key, q, used && shop.key === "ebay")) +
+        '" target="_blank" rel="sponsored noopener" aria-label="Search ' + esc(label) + ' for ' + esc(part.name) + ' (opens in a new tab)">' +
+        esc(label) + "</a>";
+    }).join("");
+  }
+  function compareBlockHTML(part, used) {
+    return '<details class="compare"><summary>Compare prices online</summary>' +
+      '<div class="compare-chips">' + compareLinksHTML(part, used) + "</div>" +
+      '<p class="compare-note">Search links only. Live retailer prices are not shown here.</p></details>';
   }
   function buyLinks(cat, part, cls, limit) {
-    var q = searchQuery(part);
-    var keys = retailerKeys(cat);
-    if (limit) keys = keys.slice(0, limit);
-    var links = keys.map(function (k, i) {
-      var r = RETAILERS[k];
-      return '<a class="' + cls + (i > 0 && cls === "buy-link" ? " alt" : "") + '" href="' + r.url(q) +
-        '" target="_blank" rel="noopener" aria-label="Buy ' + esc(part.name) + ' at ' + r.name + ' (retailer search, opens in new tab)">' +
-        r.name + " ↗</a>";
-    }).join("");
-    if (cat !== "os") {
-      var ebay = '<a class="' + cls + ' ebay" href="' + ebayUsedUrl(part) +
-        '" target="_blank" rel="noopener" aria-label="Search eBay UK for a used ' + esc(part.name) +
-        ' (used condition, UK sellers only, sorted by price plus postage; opens in new tab)">eBay used ↗</a>';
-      links = part.used ? ebay + links : links + ebay;
-    }
-    return links;
+    return compareLinksHTML(part, !!part.used);
   }
 
   /* Presets reference parts by exact name so they always resolve. */
@@ -2262,8 +2310,8 @@
         if (!p) return "";
         var isNew = c.id === "case" || c.id === "psu";
         var link = isNew
-          ? '<a href="' + RETAILERS.scan.url(searchQuery(p)) + '" target="_blank" rel="noopener" aria-label="Buy new ' + esc(p.name) + ' at Scan (retailer search, opens in new tab)">Buy new ↗</a>'
-          : '<a href="' + ebayUsedUrl(p) + '" target="_blank" rel="noopener" aria-label="Search eBay UK for a used ' + esc(p.name) + ' (used condition, UK sellers only, sorted by price plus postage; opens in new tab)">eBay used ↗</a>';
+          ? '<a href="' + esc(retailerSearchUrl("scan", searchQuery(p), false)) + '" target="_blank" rel="sponsored noopener" aria-label="Search Scan for a new ' + esc(p.name) + ' (opens in new tab)">Scan ↗</a>'
+          : '<a href="' + esc(ebayUsedUrl(p)) + '" target="_blank" rel="sponsored noopener" aria-label="Search eBay UK for a used ' + esc(p.name) + ' (used condition, UK sellers only, sorted by price plus postage; opens in new tab)">eBay used ↗</a>';
         return '<li><span class="k">' + labels[c.id] + '</span><span class="v">' + esc(p.name) +
           ' <span class="cond ' + (isNew ? "new" : "used") + '">' + (isNew ? "NEW" : "Used") + "</span></span>" +
           '<span class="pr">' + money(p.price) + link + "</span></li>";
@@ -2403,10 +2451,11 @@
       } else if (opt.price === 0 && (cat === "cooler" || cat === "os")) {
         buy = '<span class="buy-lbl">No purchase needed</span>';
       } else if (opt.shop) {
-        buy = '<span class="buy-lbl">In stock at I.T Repair All:</span>' +
-          '<a class="buy-link shop" href="' + esc(opt.url) + '" target="_blank" rel="noopener" aria-label="Buy ' + esc(opt.name) + ' from our shop (opens in a new tab)">Buy from our shop ↗</a>';
+        buy = '<span class="buy-lbl">In stock at I.T Repair All:</span>' + shopBuyLink(opt) + compareBlockHTML(opt, !!opt.used);
+      } else if (opt.price > 0) {
+        buy = '<span class="guide-price">' + (opt.used ? "Used guide price" : "Guide price") + " " + money(opt.price) + "</span>" + compareBlockHTML(opt, !!opt.used);
       } else {
-        buy = '<span class="buy-lbl">' + (opt.used ? "Secondhand / eBay:" : "Buy / live price:") + '</span>' + buyLinks(cat, opt, "buy-link");
+        buy = compareBlockHTML(opt, !!opt.used);
       }
       return '<div class="opt' + (opt.shop ? " shop" : "") + (sel[cat] === opt.id ? " selected" : "") + '">' +
         '<button type="button" class="opt-main" data-cat="' + cat + '" data-part="' + opt.id + '" aria-pressed="' + (sel[cat] === opt.id) + '" aria-label="' + esc(opt.name) + '">' +
@@ -2724,21 +2773,24 @@
         lines.push("  Buy licence key at Gamers-Outlet: " + p.download);
         if (p.iso) lines.push("  Microsoft ISO download / support: " + p.iso);
         lines.push("  Please install & activate Windows for me if possible.");
-      } else if (p && p.shop) {
-        lines.push("  In stock at I.T Repair All: " + p.url);
-      } else if (p && p.price > 0) {
-        var q = searchQuery(p);
-        retailerKeys(c.id).slice(0, 3).forEach(function (k) {
-          lines.push("  Buy at " + RETAILERS[k].name + ": " + RETAILERS[k].url(q));
+      } else if (p && c.id !== "os") {
+        if (p.shop) lines.push("  In stock at I.T Repair All: " + p.url);
+        lines.push("  Compare prices online:");
+        COMPARE_SHOPS.forEach(function (shop) {
+          lines.push("    " + shop.name + ": " + retailerSearchUrl(shop.key, searchQuery(p), !!p.used && shop.key === "ebay"));
         });
-        if (c.id !== "os") lines.push("  eBay used search (UK, used, price+postage): " + ebayUsedUrl(p));
       }
     });
     if (sel.addons && sel.addons.length) {
       lines.push("Add-ons we stock:");
       sel.addons.forEach(function (sku) {
         var ap = addonBySku(sku);
-        if (ap) lines.push("  " + ap.name + " (" + money(ap.price) + " our shop price) — " + ap.url);
+        if (ap) {
+          lines.push("  " + ap.name + " (" + money(ap.price) + " our shop price) — " + ap.url);
+          COMPARE_SHOPS.forEach(function (shop) {
+            lines.push("    " + shop.name + ": " + retailerSearchUrl(shop.key, searchQuery(ap), false));
+          });
+        }
       });
     }
     var iss = issues(sel);
@@ -2797,9 +2849,7 @@
         buy = '<span class="sum-buy"><a href="' + p.download + '" target="_blank" rel="noopener">Guide / compatibility ↗</a>' +
           '<a href="https://dortania.github.io/OpenCore-Install-Guide/" target="_blank" rel="noopener">OpenCore guide ↗</a></span>';
       else if (p && p.shop)
-        buy = '<span class="sum-buy"><a href="' + esc(p.url) + '" target="_blank" rel="noopener">Buy from our shop ↗</a></span>';
-      else if (p && p.price > 0)
-        buy = '<span class="sum-buy">' + buyLinks(c.id, p, "", 3) + "</span>";
+        buy = '<span class="sum-buy"><a class="shop-buy" href="' + esc(p.url) + '" target="_blank" rel="noopener">Buy from our shop ↗</a></span>';
       rows += '<li><span class="sum-left">' + (p ? thumbHTML(c.id, p, "xs") : "") +
         '<span class="k">' + c.short + '</span></span><span class="v' + (p ? "" : c.core || c.id === "os" ? " missing" : " optional") + '">' +
         (p ? esc(p.name) + "<small>" + (c.id === "os" ? osPriceLabel(p) : p.price ? money(p.price) + (p.shop ? " · in stock at I.T Repair All" : p.used ? " used guide · secondhand" : " guide") : "£0") + "</small>" + buy
@@ -2814,11 +2864,12 @@
         rows += '<li><span class="sum-left">' + addonThumb(ap) +
           '<span class="k">Add-on</span></span><span class="v">' + esc(ap.name) +
           "<small>" + money(ap.price) + " · in stock at I.T Repair All</small>" +
-          '<span class="sum-buy"><a href="' + esc(ap.url) + '" target="_blank" rel="noopener">Buy from our shop ↗</a></span></span></li>';
+          '<span class="sum-buy"><a class="shop-buy" href="' + esc(ap.url) + '" target="_blank" rel="noopener">Buy from our shop ↗</a></span></span></li>';
       });
     }
     document.getElementById("sum-rows").innerHTML = rows;
     renderShopSummary();
+    renderBuildCompare();
 
     var gpu = chosen("gpu"), cpu = chosen("cpu"), monitor = chosen("monitor");
     var perf = document.getElementById("perf");
@@ -3210,6 +3261,27 @@
     box.classList.toggle("show", stockLoaded);
     document.getElementById("shop-sum-total").textContent = money(t);
   }
+  function renderBuildCompare() {
+    var wrap = document.getElementById("build-compare");
+    var list = document.getElementById("build-compare-list");
+    if (!wrap || !list) return;
+    var items = [];
+    CATS.forEach(function (c) {
+      if (c.id === "os") return;
+      var p = chosen(c.id);
+      if (p) items.push(p);
+    });
+    (sel.addons || []).forEach(function (sku) {
+      var ap = addonBySku(sku);
+      if (ap) items.push(ap);
+    });
+    wrap.hidden = !items.length;
+    list.innerHTML = items.map(function (p) {
+      return '<div class="bc-part"><div class="bc-name">' + esc(p.name) + "</div>" +
+        (p.shop || p.url ? '<div class="compare-chips" style="margin-top:6px">' + shopBuyLink(p, "shop-buy") + "</div>" : "") +
+        compareBlockHTML(p, !!p.used) + "</div>";
+    }).join("");
+  }
   function renderAddons() {
     var wrap = document.getElementById("addons");
     var list = document.getElementById("addon-list");
@@ -3252,7 +3324,7 @@
         '<div class="ar"><div class="ap">' + money(p.price) + '</div><div class="addon-actions">' +
         '<button type="button" class="pill-toggle" data-addon="' + esc(p.sku) + '" aria-pressed="' + on + '">' + (on ? "Added ✓" : "Add to build") + "</button>" +
         '<a class="buy-link shop" href="' + esc(p.url) + '" target="_blank" rel="noopener">Buy from our shop ↗</a>' +
-        "</div></div></div>";
+        "</div>" + compareBlockHTML(p, false) + "</div></div>";
     }).join("");
     if (shown.length > addonShown) {
       list.innerHTML += '<button type="button" class="show-more" id="addon-more">Show more add-ons (' + (shown.length - addonShown) + " left)</button>";
