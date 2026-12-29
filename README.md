@@ -37,3 +37,7 @@ Schema:
 Only products with `inStock` not set to `false` are shown. Core slots list matching shop parts first. `networking`, `other`, and peripherals that are not a keyboard, mouse or headset appear in **Add-ons we stock**. That add-on list is paged, and shop images lazy-load. A missing image shows a placeholder.
 
 Every hardware part also has **Compare prices online** search links (Amazon UK, Scan, Overclockers UK, CCL, Currys, eBay UK, Box and PriceSpy). Those URLs are built in one helper in `index.html`, so affiliate tags can be added later in `AFFILIATE`. The builder does not show live retailer prices.
+
+## Catalogue photos
+
+Catalogue parts use a local photo only when the source title or product page matches that model. Photos are `img/parts/<id>.webp`, the runtime lookup is `img/parts/index.json`, and each source URL is recorded in `img/parts/sources.json`. A part with no trustworthy photo keeps the icon fallback. Shop stock parts still use the image URL from `pc-parts-stock.json`.
